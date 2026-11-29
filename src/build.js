@@ -5,7 +5,25 @@ import { fileURLToPath } from "node:url";
 import { config, photos, activities, tents, packages, transfers, gallery } from "./data.js";
 import { posts } from "./blog.js";
 import { privacyText } from "./privacy-text.js";
-const privacyPath = (lang) => (lang === "es" ? "/es/privacidad/" : "/privacy/");
+import fr from "./i18n/fr.js";
+import de from "./i18n/de.js";
+import it from "./i18n/it.js";
+import nl from "./i18n/nl.js";
+import pt from "./i18n/pt.js";
+import pl from "./i18n/pl.js";
+import zh from "./i18n/zh.js";
+
+// ---------- idiomas ----------
+// Para añadir un idioma: crea src/i18n/<código>.js (copia fr.js) y añádelo aquí.
+const TR = { fr, de, it, nl, pt, pl, zh };
+const LANGS = ["en", "es", ...Object.keys(TR)];
+const META = {
+  en: { hreflang: "en", label: "English", short: "EN" },
+  es: { hreflang: "es", label: "Español", short: "ES" },
+  ...Object.fromEntries(Object.entries(TR).map(([k, v]) => [k, v.meta])),
+};
+const privacyPath = (lang) => R[lang].privacy;
+const privacyLang = (lang) => T[lang].lang.toLowerCase();
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const out = path.join(root, "site");
@@ -51,6 +69,8 @@ const T = {
     actsPageDesc: "All activities in Merzouga desert: quad biking, dune buggy, 4x4 tours, enduro motorbike, camel trek, sandboarding, stargazing and cultural tours.",
     contactPageTitle: "Contact & Booking | Morocco Luxury Tents Merzouga",
     contactPageDesc: "Book your luxury tent and desert activities in Merzouga. Contact us on WhatsApp or by email for a personalised proposal.",
+    waHello: "Hello, I would like information about the luxury camp in Merzouga.", waInterest: "Hello, I am interested in: ", waBook: "Hello, I would like to book: ",
+    datesPh: "e.g. 12–14 March", addressLabel: "Address", langMenu: "Language",
   },
   es: {
     lang: "es", locale: "es_ES",
@@ -89,14 +109,61 @@ const T = {
     actsPageDesc: "Todas las actividades en el desierto de Merzouga: quads, buggies, tours en 4x4, moto enduro, dromedarios, sandboard, estrellas y tours culturales.",
     contactPageTitle: "Contacto y reservas | Morocco Luxury Tents Merzouga",
     contactPageDesc: "Reserva tu jaima de lujo y tus actividades en Merzouga. Contáctanos por WhatsApp o email para una propuesta personalizada.",
+    waHello: "Hola, me gustaría información sobre el campamento de lujo en Merzouga.", waInterest: "Hola, me interesa: ", waBook: "Hola, quiero reservar: ",
+    datesPh: "ej. 12–14 marzo", addressLabel: "Dirección", langMenu: "Idioma",
   },
 };
 
-// rutas por idioma
-const R = {
-  en: { home: "/", camp: "/luxury-camp/", acts: "/activities/", act: s => `/activities/${s}/`, contact: "/contact/", transfers: "/airport-transfers/", blog: "/blog/", post: p => `/blog/${p.slug}/` },
-  es: { home: "/es/", camp: "/es/campamento/", acts: "/es/actividades/", act: s => `/es/actividades/${s}/`, contact: "/es/contacto/", transfers: "/es/traslados/", blog: "/es/blog/", post: p => `/es/blog/${p.slugEs}/` },
+// ---------- rutas por idioma ----------
+const BASE = {
+  en: { home: "/", camp: "/luxury-camp/", acts: "/activities/", contact: "/contact/", transfers: "/airport-transfers/", blog: "/blog/", privacy: "/privacy/" },
+  es: { home: "/es/", camp: "/es/campamento/", acts: "/es/actividades/", contact: "/es/contacto/", transfers: "/es/traslados/", blog: "/es/blog/", privacy: "/es/privacidad/" },
+  ...Object.fromEntries(Object.entries(TR).map(([k, v]) => [k, v.routes])),
 };
+// slugs de actividades y artículos en cada idioma (en/es usan el slug inglés de siempre)
+activities.forEach(a => { a.slugs = { en: a.slug, es: a.slug }; });
+posts.forEach(p => { p.slugs = { en: p.slug, es: p.slugEs }; });
+const R = Object.fromEntries(LANGS.map(l => [l, {
+  ...BASE[l],
+  act: s => `${BASE[l].acts}${activities.find(a => a.slug === s).slugs[l]}/`,
+  post: p => `${BASE[l].blog}${p.slugs[l]}/`,
+}]));
+
+// enlaces internos en los textos traducidos: {act:slug} {post:slug} {acts} {contact} {camp} {transfers} {blog}
+const links = (lang, html) => html
+  .replace(/\{act:([a-z0-9-]+)\}/g, (_, s) => R[lang].act(s))
+  .replace(/\{post:([a-z0-9-]+)\}/g, (_, s) => R[lang].post(posts.find(p => p.slug === s)))
+  .replace(/\{(acts|contact|camp|transfers|blog|home)\}/g, (_, k) => R[lang][k]);
+
+// ---------- cargar traducciones ----------
+for (const [lang, tr] of Object.entries(TR)) {
+  T[lang] = { ...tr.ui, lang: tr.meta.htmlLang, locale: tr.meta.locale };
+  activities.forEach(a => {
+    const d = tr.activities[a.slug];
+    if (!d) throw new Error(`Falta la actividad ${a.slug} en ${lang}.js`);
+    a[lang] = d; a.slugs[lang] = d.slug || a.slug;
+  });
+  tents.forEach((x, i) => { x[lang] = tr.tents[i]; });
+  packages.forEach((x, i) => { x[lang] = tr.packages[i]; });
+  transfers[lang] = tr.transfers;
+  posts.forEach(p => {
+    const d = tr.posts[p.slug];
+    if (!d) throw new Error(`Falta el artículo ${p.slug} en ${lang}.js`);
+    p[lang] = d; p.slugs[lang] = d.slug;
+  });
+}
+// resolver enlaces después de conocer todos los slugs
+for (const lang of Object.keys(TR)) posts.forEach(p => { p[lang] = { ...p[lang], body: links(lang, p[lang].body) }; });
+// comprobación: todas las claves de interfaz existen en cada idioma
+for (const l of LANGS) for (const k of Object.keys(T.en)) if (T[l][k] === undefined) throw new Error(`Falta "${k}" en ${l}`);
+
+// ruta de cada página en cada idioma (clave → ruta)
+function pathFor(key, lang) {
+  const [k, s] = key.split(":");
+  if (k === "act") return R[lang].act(s);
+  if (k === "post") return R[lang].post(posts.find(p => p.slug === s));
+  return R[lang][k];
+}
 
 // ---------- utilidades ----------
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -105,7 +172,8 @@ function img(key, alt, w = 1200, cls = "", eager = false) {
   const p = photos[key];
   return `<img class="${cls}" src="/images/${p.file}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${unsplash(p.unsplash, w)}'}else{this.style.opacity=0}">`;
 }
-const wa = (lang, text) => `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(text || (lang === "es" ? "Hola, me gustaría información sobre el campamento de lujo en Merzouga." : "Hello, I would like information about the luxury camp in Merzouga."))}`;
+const wa = (lang, text) => `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(text || T[lang].waHello)}`;
+const shortName = d => d.menu || d.name.split(" (")[0].split(" in the")[0].split(" en las")[0];
 
 const ICONS = {
   quad: '<path d="M5 17a3 3 0 1 0 0-.01M19 17a3 3 0 1 0 0-.01M8 17h8M7 11l2-4h5l3 4M4 13l3-2h11l2 2"/>',
@@ -150,11 +218,14 @@ const trackingTags = (lang) => trackingOn
   : "";
 
 // ---------- layout ----------
-function layout({ lang, title, desc, pathname, alt, body, schema, ogImage = "hero" }) {
+function layout({ lang, title, desc, key, body, schema, ogImage = "hero", noindex = false }) {
   const t = T[lang], r = R[lang];
-  const other = lang === "en" ? "es" : "en";
+  const pathname = key === "404" ? "/404.html" : pathFor(key, lang);
   const url = config.domain + pathname;
   const navLink = (href, label) => `<a href="${href}"${href === pathname ? ' aria-current="page"' : ""}>${label}</a>`;
+  const alts = key === "404" ? [] : LANGS.map(l => [l, pathFor(key, l)]);
+  const hreflangs = alts.length ? alts.map(([l, p]) => `<link rel="alternate" hreflang="${META[l].hreflang}" href="${config.domain + p}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${config.domain + pathFor(key, "en")}">` : "";
+  const langMenu = `<details class="langs"><summary aria-label="${esc(t.langMenu)}">${META[lang].short}</summary><ul>${(alts.length ? alts : LANGS.map(l => [l, R[l].home])).map(([l, p]) => `<li><a href="${p}" hreflang="${META[l].hreflang}" lang="${T[l].lang}"${l === lang ? ' aria-current="true"' : ""}>${META[l].label}</a></li>`).join("")}</ul></details>`;
   return `<!DOCTYPE html>
 <html lang="${t.lang}">
 <head>
@@ -162,15 +233,15 @@ function layout({ lang, title, desc, pathname, alt, body, schema, ogImage = "her
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${url}">
-<link rel="alternate" hreflang="${lang}" href="${url}">
-<link rel="alternate" hreflang="${other}" href="${config.domain + alt}">
-<link rel="alternate" hreflang="x-default" href="${config.domain + (lang === "en" ? pathname : alt)}">
+${noindex ? '<meta name="robots" content="noindex">\n' : ""}<link rel="canonical" href="${url}">
+${hreflangs}
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="${config.brand}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:locale" content="${t.locale}">
+${LANGS.filter(l => l !== lang).map(l => `<meta property="og:locale:alternate" content="${T[l].locale}">`).join("\n")}
 <meta property="og:image" content="${unsplash(photos[ogImage].unsplash, 1200)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c140d">
@@ -197,7 +268,7 @@ ${trackingTags(lang)}
       <a href="${r.home}#experiences">${t.nav.exp}</a>
       ${navLink(r.blog, "Blog")}
       ${navLink(r.contact, t.nav.contact)}
-      <a class="lang" href="${alt}" hreflang="${other}" lang="${other}">${other.toUpperCase()}</a>
+      ${langMenu}
       <a class="btn btn-gold btn-sm" href="${wa(lang)}" target="_blank" rel="noopener">${t.book}</a>
     </nav>
     <button class="menu-btn" aria-label="Menu" aria-controls="nav" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">${icon("menu")}</button>
@@ -214,7 +285,7 @@ ${body}
     </div>
     <div>
       <h4>${t.nav.acts}</h4>
-      <ul>${activities.filter(a => a.featured).map(a => `<li><a href="${r.act(a.slug)}">${a[lang].name.split(" (")[0].split(" in the")[0].split(" en las")[0]}</a></li>`).join("")}</ul>
+      <ul>${activities.filter(a => a.featured).map(a => `<li><a href="${r.act(a.slug)}">${shortName(a[lang])}</a></li>`).join("")}</ul>
     </div>
     <div>
       <h4>${t.nav.contact}</h4>
@@ -226,13 +297,15 @@ ${body}
       </ul>
     </div>
   </div>
-  <div class="wrap footer-bottom">© ${new Date().getFullYear()} ${config.brand} · ${t.rights} · <a href="${privacyPath(lang)}">${privacyText(lang, { site: "", email: "" }).title}</a></div>
+  <div class="wrap footer-bottom">© ${new Date().getFullYear()} ${config.brand} · ${t.rights} · <a href="${privacyPath(lang)}">${privacyText(privacyLang(lang), { site: "", email: "" }).title}</a></div>
+  <nav class="wrap footer-langs" aria-label="${esc(t.langMenu)}">${LANGS.map(l => `<a href="${R[l].home}" hreflang="${META[l].hreflang}" lang="${T[l].lang}">${META[l].label}</a>`).join("")}</nav>
 </footer>
 <a class="wa-float" href="${wa(lang)}" target="_blank" rel="noopener" aria-label="${t.whatsapp}">${icon("wa", 28)}</a>
 <script>
 var h=document.querySelector('.site-header');function s(){h.classList.toggle('scrolled',window.scrollY>40)}s();addEventListener('scroll',s,{passive:true});
 var io='IntersectionObserver'in window&&new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+document.addEventListener('click',function(e){document.querySelectorAll('details.langs[open]').forEach(function(d){if(!d.contains(e.target))d.open=false})});
 </script>
 </body>
 </html>`;
@@ -327,15 +400,15 @@ const faqSchema = lang => ({
 
 // ---------- páginas ----------
 const pages = [];
-const add = (pathname, html) => pages.push([pathname, html]);
+const add = (pathname, lang, key, html) => pages.push([pathname, html, lang, key]);
 
-for (const lang of ["en", "es"]) {
-  const t = T[lang], r = R[lang], o = R[lang === "en" ? "es" : "en"];
+for (const lang of LANGS) {
+  const t = T[lang], r = R[lang];
 
   // HOME
-  add(r.home, layout({
-    lang, title: t.homeTitle, desc: t.homeDesc, pathname: r.home, alt: o.home,
-    schema: [businessSchema(lang), faqSchema(lang)],
+  add(r.home, lang, "home", layout({
+    lang, title: t.homeTitle, desc: t.homeDesc, key: "home",
+    schema: [businessSchema(lang), faqSchema(lang), { "@context": "https://schema.org", "@type": "WebSite", name: config.brand, url: config.domain + r.home, inLanguage: META[lang].hreflang }],
     body: `
 <section class="hero">
   <div class="hero-bg">${img("hero", t.heroKicker, 2000, "", true)}</div>
@@ -384,7 +457,7 @@ ${galleryBlock(lang, 6)}
 <section class="section" id="experiences">
   <div class="wrap">
     <div class="head reveal"><p class="kicker kdark">${t.expKicker}</p><h2>${t.expTitle}</h2><p>${t.expText}</p></div>
-    <div class="grid-3">${packages.map(p => `<article class="pack reveal"><div class="pack-img">${img(p.photo, p[lang].name, 900)}</div><div class="pack-body"><h3>${p[lang].name}</h3><ul>${p[lang].items.map(i => `<li>${icon("check", 16)} ${i}</li>`).join("")}</ul><a class="btn btn-dark btn-sm" href="${wa(lang, (lang === "es" ? "Hola, me interesa la experiencia: " : "Hello, I am interested in: ") + p[lang].name)}" target="_blank" rel="noopener">${t.enquire}</a></div></article>`).join("")}</div>
+    <div class="grid-3">${packages.map(p => `<article class="pack reveal"><div class="pack-img">${img(p.photo, p[lang].name, 900)}</div><div class="pack-body"><h3>${p[lang].name}</h3><ul>${p[lang].items.map(i => `<li>${icon("check", 16)} ${i}</li>`).join("")}</ul><a class="btn btn-dark btn-sm" href="${wa(lang, t.waInterest + p[lang].name)}" target="_blank" rel="noopener">${t.enquire}</a></div></article>`).join("")}</div>
   </div>
 </section>
 
@@ -415,8 +488,8 @@ ${cta(lang)}`,
   }));
 
   // CAMP
-  add(r.camp, layout({
-    lang, title: t.campPageTitle, desc: t.campPageDesc, pathname: r.camp, alt: o.camp, schema: [businessSchema(lang)],
+  add(r.camp, lang, "camp", layout({
+    lang, title: t.campPageTitle, desc: t.campPageDesc, key: "camp", schema: [businessSchema(lang)],
     body: `${pageHero("tent4", t.heroKicker, t.campTitle, t.campText)}
 <section class="section">
   <div class="wrap split">
@@ -426,7 +499,7 @@ ${cta(lang)}`,
 </section>
 <section class="section sand">
   <div class="wrap">
-    ${tents.map((x, i) => `<article class="tent-row reveal${i % 2 ? " rev" : ""}"><div class="tent-row-img">${img(x.photo, x[lang].name, 1200)}</div><div class="tent-row-body"><h2>${x[lang].name}</h2><p>${x[lang].text}</p><div class="tags">${x[lang].tags.map(g => `<span>${g}</span>`).join("")}</div><a class="btn btn-dark btn-sm" href="${wa(lang, (lang === "es" ? "Hola, me interesa: " : "Hello, I am interested in: ") + x[lang].name)}" target="_blank" rel="noopener">${t.enquire}</a></div></article>`).join("")}
+    ${tents.map((x, i) => `<article class="tent-row reveal${i % 2 ? " rev" : ""}"><div class="tent-row-img">${img(x.photo, x[lang].name, 1200)}</div><div class="tent-row-body"><h2>${x[lang].name}</h2><p>${x[lang].text}</p><div class="tags">${x[lang].tags.map(g => `<span>${g}</span>`).join("")}</div><a class="btn btn-dark btn-sm" href="${wa(lang, t.waInterest + x[lang].name)}" target="_blank" rel="noopener">${t.enquire}</a></div></article>`).join("")}
   </div>
 </section>
 <section class="section">
@@ -447,8 +520,8 @@ ${cta(lang)}`,
   }));
 
   // ACTIVITIES LIST
-  add(r.acts, layout({
-    lang, title: t.actsPageTitle, desc: t.actsPageDesc, pathname: r.acts, alt: o.acts, ogImage: "quad",
+  add(r.acts, lang, "acts", layout({
+    lang, title: t.actsPageTitle, desc: t.actsPageDesc, key: "acts", ogImage: "quad",
     schema: [{ "@context": "https://schema.org", "@type": "ItemList", itemListElement: activities.map((a, i) => ({ "@type": "ListItem", position: i + 1, url: config.domain + r.act(a.slug), name: a[lang].name })) }],
     body: `${pageHero("quad", t.actsKicker, t.actsTitle, t.actsText)}
 <section class="section sand">
@@ -461,8 +534,8 @@ ${cta(lang)}`,
   activities.forEach((a, idx) => {
     const d = a[lang];
     const related = [1, 2, 3].map(k => activities[(idx + k) % activities.length]);
-    add(r.act(a.slug), layout({
-      lang, title: `${d.name} | Merzouga — ${config.brand}`, desc: `${d.short} ${t.actCtaText}`.slice(0, 160), pathname: r.act(a.slug), alt: o.act(a.slug), ogImage: a.photo,
+    add(r.act(a.slug), lang, `act:${a.slug}`, layout({
+      lang, title: d.title || `${d.name} | Merzouga — ${config.brand}`, desc: d.desc || `${d.short} ${t.actCtaText}`.slice(0, 160), key: `act:${a.slug}`, ogImage: a.photo,
       schema: [{ "@context": "https://schema.org", "@type": "TouristTrip", name: d.name, description: d.short, touristType: d.level, itinerary: { "@type": "Place", name: "Erg Chebbi, Merzouga, Morocco" }, provider: { "@type": "Organization", name: config.brand, url: config.domain } },
         { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: t.nav.home, item: config.domain + r.home }, { "@type": "ListItem", position: 2, name: t.nav.acts, item: config.domain + r.acts }, { "@type": "ListItem", position: 3, name: d.name }] }],
       body: `${pageHero(a.photo, `<a href="${r.acts}">${t.nav.acts}</a> · Merzouga`, d.name, d.short)}
@@ -479,7 +552,7 @@ ${cta(lang)}`,
       <span class="act-icon big">${icon(a.icon, 30)}</span>
       <h3>${t.actCta}</h3>
       <p>${t.actCtaText}</p>
-      <a class="btn btn-gold full" href="${wa(lang, (lang === "es" ? "Hola, quiero reservar: " : "Hello, I would like to book: ") + d.name)}" target="_blank" rel="noopener">${icon("wa", 20)} WhatsApp</a>
+      <a class="btn btn-gold full" href="${wa(lang, t.waBook + d.name)}" target="_blank" rel="noopener">${icon("wa", 20)} WhatsApp</a>
       <a class="btn btn-dark full" href="${r.contact}">${t.nav.contact}</a>
     </aside>
   </div>
@@ -492,8 +565,8 @@ ${cta(lang)}`,
   });
 
   // TRANSFERS
-  add(r.transfers, layout({
-    lang, title: `${transfers[lang].title} | ${config.brand}`, desc: transfers[lang].text.slice(0, 158), pathname: r.transfers, alt: o.transfers, ogImage: "transfer",
+  add(r.transfers, lang, "transfers", layout({
+    lang, title: transfers[lang].pageTitle || `${transfers[lang].title} | ${config.brand}`, desc: transfers[lang].pageDesc || transfers[lang].text.slice(0, 158), key: "transfers", ogImage: "transfer",
     schema: [{ "@context": "https://schema.org", "@type": "Service", serviceType: "Airport transfer", name: transfers[lang].title, description: transfers[lang].text, areaServed: "Morocco", provider: { "@type": "Organization", name: config.brand, url: config.domain } }],
     body: `${pageHero("transfer", transfers[lang].kicker, transfers[lang].title, transfers[lang].text)}
 ${transferBlock(lang, true)}
@@ -501,8 +574,8 @@ ${cta(lang)}`,
   }));
 
   // BLOG
-  add(r.blog, layout({
-    lang, title: t.blogPageTitle, desc: t.blogPageDesc, pathname: r.blog, alt: o.blog, ogImage: "camel",
+  add(r.blog, lang, "blog", layout({
+    lang, title: t.blogPageTitle, desc: t.blogPageDesc, key: "blog", ogImage: "camel",
     schema: [{ "@context": "https://schema.org", "@type": "Blog", name: t.blogTitle, url: config.domain + r.blog, blogPost: posts.map(p => ({ "@type": "BlogPosting", headline: p[lang].title, url: config.domain + r.post(p) })) }],
     body: `${pageHero("camel", t.blogKicker, t.blogTitle, t.blogText)}
 <section class="section sand"><div class="wrap"><div class="grid-3">${posts.map(p => postCard(p, lang)).join("")}</div></div></section>
@@ -511,9 +584,9 @@ ${cta(lang)}`,
   posts.forEach((p, i) => {
     const d = p[lang];
     const others = posts.filter(x => x !== p).slice(0, 3);
-    add(r.post(p), layout({
-      lang, title: `${d.title} | ${config.brand}`, desc: d.desc, pathname: r.post(p), alt: o.post(p), ogImage: p.photo,
-      schema: [{ "@context": "https://schema.org", "@type": "BlogPosting", headline: d.title, description: d.desc, datePublished: p.date, dateModified: p.date, inLanguage: lang, image: unsplash(photos[p.photo].unsplash, 1200), mainEntityOfPage: config.domain + r.post(p), author: { "@type": "Organization", name: config.brand }, publisher: { "@type": "Organization", name: config.brand, url: config.domain } },
+    add(r.post(p), lang, `post:${p.slug}`, layout({
+      lang, title: `${d.title} | ${config.brand}`, desc: d.desc, key: `post:${p.slug}`, ogImage: p.photo,
+      schema: [{ "@context": "https://schema.org", "@type": "BlogPosting", headline: d.title, description: d.desc, datePublished: p.date, dateModified: p.date, inLanguage: META[lang].hreflang, image: unsplash(photos[p.photo].unsplash, 1200), mainEntityOfPage: config.domain + r.post(p), author: { "@type": "Organization", name: config.brand }, publisher: { "@type": "Organization", name: config.brand, url: config.domain } },
         { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: t.nav.home, item: config.domain + r.home }, { "@type": "ListItem", position: 2, name: "Blog", item: config.domain + r.blog }, { "@type": "ListItem", position: 3, name: d.title }] }],
       body: `${pageHero(p.photo, `<a href="${r.blog}">Blog</a> · Merzouga`, d.title, d.intro)}
 <section class="section"><article class="wrap narrow prose reveal">${d.body}
@@ -525,8 +598,8 @@ ${cta(lang)}`,
 
   // CONTACT
   const f = t.form;
-  add(r.contact, layout({
-    lang, title: t.contactPageTitle, desc: t.contactPageDesc, pathname: r.contact, alt: o.contact, schema: [businessSchema(lang)],
+  add(r.contact, lang, "contact", layout({
+    lang, title: t.contactPageTitle, desc: t.contactPageDesc, key: "contact", schema: [businessSchema(lang)],
     body: `${pageHero("camel3", t.heroKicker, t.contactTitle, t.contactText)}
 <section class="section">
   <div class="wrap contact-grid">
@@ -535,7 +608,7 @@ ${cta(lang)}`,
       <p hidden><label>Bot <input name="bot-field"></label></p>
       <div class="row"><label>${f.name}<input name="name" required autocomplete="name"></label><label>${f.email}<input type="email" name="email" required autocomplete="email"></label></div>
       <div class="row"><label>${f.phone}<input name="phone" autocomplete="tel"></label><label>${f.guests}<input type="number" min="1" name="guests"></label></div>
-      <label>${f.dates}<input name="dates" placeholder="${lang === "es" ? "ej. 12–14 marzo" : "e.g. 12–14 March"}"></label>
+      <label>${f.dates}<input name="dates" placeholder="${esc(t.datesPh)}"></label>
       <fieldset><legend>${f.interest}</legend><div class="chips">${activities.map(a => `<label class="chip"><input type="checkbox" name="activities" value="${esc(a[lang].name)}"><span>${a[lang].name.split(" (")[0]}</span></label>`).join("")}</div></fieldset>
       <label>${f.message}<textarea name="message" rows="5"></textarea></label>
       <button class="btn btn-gold" type="submit">${f.send}</button>
@@ -546,7 +619,7 @@ ${cta(lang)}`,
       <ul>
         <li><b>WhatsApp</b><a href="${wa(lang)}" target="_blank" rel="noopener">${config.whatsappDisplay}</a></li>
         <li><b>Email</b><a href="mailto:${config.email}">${config.email}</a></li>
-        <li><b>${lang === "es" ? "Dirección" : "Address"}</b>${config.address}</li>
+        <li><b>${t.addressLabel}</b>${config.address}</li>
       </ul>
       <iframe title="Merzouga map" loading="lazy" src="https://www.google.com/maps?q=Erg+Chebbi+Merzouga&z=11&output=embed"></iframe>
     </aside>
@@ -556,9 +629,9 @@ ${cta(lang)}`,
   }));
 
   // PRIVACY
-  const pv = privacyText(lang, { site: "moroccoluxurytents.com", email: config.email });
-  add(privacyPath(lang), layout({
-    lang, title: `${pv.title} | ${config.brand}`, desc: pv.intro, pathname: privacyPath(lang), alt: privacyPath(o === R.es ? "es" : "en"),
+  const pv = privacyText(privacyLang(lang), { site: "moroccoluxurytents.com", email: config.email });
+  add(privacyPath(lang), lang, "privacy", layout({
+    lang, title: `${pv.title} | ${config.brand}`, desc: pv.intro, key: "privacy",
     body: `<section class="section"><div class="wrap" style="max-width:820px">
 <h1>${esc(pv.title)}</h1><p>${esc(pv.intro)}</p>
 ${pv.sections.map(x => `<h2>${esc(x.h)}</h2>${x.p.map(y => `<p>${esc(y)}</p>`).join("")}`).join("\n")}
@@ -583,6 +656,8 @@ fs.writeFileSync(path.join(out, "images/README.txt"), "Pon aquí tus fotos con e
 fs.writeFileSync(path.join(out, "favicon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="8" fill="#1c140d"/><path d="M6 31 L20 9 L34 31 Z M20 9 V31 M14.5 31 L20 23 L25.5 31" fill="none" stroke="#c9a25a" stroke-width="2"/></svg>`);
 fs.writeFileSync(path.join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${config.domain}/sitemap.xml\n`);
 const today = new Date().toISOString().slice(0, 10);
-fs.writeFileSync(path.join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(([p]) => `  <url><loc>${config.domain + p}</loc><lastmod>${today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
-fs.writeFileSync(path.join(out, "404.html"), layout({ lang: "en", title: "Page not found | " + config.brand, desc: "Page not found", pathname: "/404.html", alt: "/es/", body: pageHero("dunes", "404", "Lost in the dunes?", `<a class="btn btn-gold" href="/">Home</a>`) }));
+// sitemap con las versiones de cada idioma (hreflang), como recomienda Google
+const sitemapUrl = ([p, , , key]) => `  <url>\n    <loc>${config.domain + p}</loc>\n    <lastmod>${today}</lastmod>\n${LANGS.map(l => `    <xhtml:link rel="alternate" hreflang="${META[l].hreflang}" href="${config.domain + pathFor(key, l)}"/>`).join("\n")}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${config.domain + pathFor(key, "en")}"/>\n  </url>`;
+fs.writeFileSync(path.join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${pages.map(sitemapUrl).join("\n")}\n</urlset>\n`);
+fs.writeFileSync(path.join(out, "404.html"), layout({ lang: "en", title: "Page not found | " + config.brand, desc: "Page not found", key: "404", noindex: true, body: pageHero("dunes", "404", "Lost in the dunes?", `<a class="btn btn-gold" href="/">Home</a>`) }));
 console.log("Pages:", pages.length);

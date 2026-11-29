@@ -113,6 +113,66 @@ const T = {
     ],
   }),
 };
+T.fr = (s, e) => ({
+  title: 'Politique de confidentialité et de cookies',
+  intro: `Cette politique explique quelles données personnelles ${s} collecte et comment nous les utilisons.`,
+  updated: `Dernière mise à jour : ${UPDATED}`,
+  cookiesBtn: 'Paramètres des cookies',
+  sections: [
+    { h: 'Qui sommes-nous', p: [`${s} est un site de ${COMPANY}, ${ADDRESS.replace('Morocco', 'Maroc')}. Contact : ${e}.`] },
+    { h: 'Données collectées', p: ['Les données que vous nous envoyez par le formulaire, WhatsApp ou e-mail : nom, e-mail, téléphone, dates, nombre de voyageurs et détails de votre voyage.', 'Des données de navigation (pages vues, appareil, pays approximatif) au moyen de cookies, uniquement si vous les acceptez lorsque la loi l\'exige.'] },
+    { h: 'Pourquoi nous les utilisons', p: ['Pour répondre à votre demande, préparer votre devis et organiser votre voyage.', 'Pour mesurer les visites du site et l\'efficacité de nos publicités (Google Analytics, Google Ads et Meta).'] },
+    { h: 'Avec qui nous les partageons', p: ['Uniquement avec les prestataires nécessaires à votre voyage (hébergements, guides, transport) et avec les services techniques que nous utilisons : Netlify (hébergement du site), Google et Meta (statistiques et publicité) et WhatsApp. Nous ne vendons jamais vos données.'] },
+    { h: 'Cookies', p: ['Nous utilisons les cookies de Google Analytics, Google Ads et du Pixel Meta pour les statistiques et la publicité. Nous demandons le consentement des visiteurs d\'Europe avant de les activer. Vous pouvez modifier votre choix à tout moment avec le bouton ci-dessous ou en supprimant les cookies de votre navigateur.'] },
+    { h: 'Durée de conservation', p: ['Données de votre demande : le temps nécessaire pour organiser votre voyage et respecter nos obligations légales. Données des cookies : 26 mois maximum.'] },
+    { h: 'Vos droits', p: [`Vous pouvez demander l'accès, la rectification ou la suppression de vos données, vous opposer à leur utilisation ou retirer votre consentement en écrivant à ${e}. Nous traitons les données conformément à la loi marocaine 09-08 et, pour les visiteurs de l'Union européenne, au Règlement général sur la protection des données (RGPD).`] },
+  ],
+});
+T.it = (s, e) => ({
+  title: 'Informativa sulla privacy e sui cookie',
+  intro: `Questa informativa spiega quali dati personali raccoglie ${s} e come li utilizziamo.`,
+  updated: `Ultimo aggiornamento: ${UPDATED}`,
+  cookiesBtn: 'Impostazioni cookie',
+  sections: [
+    { h: 'Chi siamo', p: [`${s} è un sito di ${COMPANY}, ${ADDRESS.replace('Morocco', 'Marocco')}. Contatto: ${e}.`] },
+    { h: 'Quali dati raccogliamo', p: ['I dati che ci invii tramite il modulo, WhatsApp o email: nome, email, telefono, date, numero di viaggiatori e i dettagli del tuo viaggio.', 'Dati di navigazione (pagine visitate, dispositivo, paese approssimativo) tramite cookie, solo se li accetti quando la legge lo richiede.'] },
+    { h: 'Perché li usiamo', p: ['Per rispondere alla tua richiesta, preparare il preventivo e organizzare il tuo viaggio.', 'Per misurare le visite al sito e l\'efficacia dei nostri annunci (Google Analytics, Google Ads e Meta).'] },
+    { h: 'Con chi li condividiamo', p: ['Solo con i fornitori necessari per il tuo viaggio (alloggi, guide, trasporti) e con i servizi tecnici che usiamo: Netlify (hosting del sito), Google e Meta (statistiche e pubblicità) e WhatsApp. Non vendiamo mai i tuoi dati.'] },
+    { h: 'Cookie', p: ['Usiamo i cookie di Google Analytics, Google Ads e del Pixel di Meta per statistiche e pubblicità. Ai visitatori dall\'Europa chiediamo il consenso prima di attivarli. Puoi cambiare la tua scelta in qualsiasi momento con il pulsante qui sotto o cancellando i cookie dal browser.'] },
+    { h: 'Per quanto tempo li conserviamo', p: ['Dati della richiesta: per il tempo necessario a gestire il viaggio e rispettare i nostri obblighi di legge. Dati dei cookie: al massimo 26 mesi.'] },
+    { h: 'I tuoi diritti', p: [`Puoi chiedere l'accesso, la rettifica o la cancellazione dei tuoi dati, opporti al loro utilizzo o revocare il consenso scrivendo a ${e}. Trattiamo i dati secondo la legge marocchina 09-08 e, per i visitatori dell'Unione europea, secondo il Regolamento generale sulla protezione dei dati (GDPR).`] },
+  ],
+});
+T.nl = (s, e) => ({
+  title: 'Privacy- en cookiebeleid',
+  intro: `Dit beleid legt uit welke persoonsgegevens ${s} verzamelt en hoe we die gebruiken.`,
+  updated: `Laatst bijgewerkt: ${UPDATED}`,
+  cookiesBtn: 'Cookie-instellingen',
+  sections: [
+    { h: 'Wie we zijn', p: [`${s} is een website van ${COMPANY}, ${ADDRESS.replace('Morocco', 'Marokko')}. Contact: ${e}.`] },
+    { h: 'Welke gegevens we verzamelen', p: ['De gegevens die u ons stuurt via het formulier, WhatsApp of e-mail: naam, e-mail, telefoon, data, aantal reizigers en de details van uw reis.', 'Surfgegevens (bekeken pagina\'s, apparaat, globaal land) via cookies, alleen als u daarmee instemt waar de wet dat vereist.'] },
+    { h: 'Waarvoor we ze gebruiken', p: ['Om uw aanvraag te beantwoorden, uw offerte op te stellen en uw reis te organiseren.', 'Om websitebezoeken en het resultaat van onze advertenties te meten (Google Analytics, Google Ads en Meta).'] },
+    { h: 'Met wie we ze delen', p: ['Alleen met de leveranciers die nodig zijn voor uw reis (accommodaties, gidsen, vervoer) en met de technische diensten die we gebruiken: Netlify (hosting van de website), Google en Meta (statistieken en advertenties) en WhatsApp. We verkopen uw gegevens nooit.'] },
+    { h: 'Cookies', p: ['We gebruiken cookies van Google Analytics, Google Ads en de Meta Pixel voor statistieken en advertenties. Bezoekers uit Europa vragen we om toestemming voordat we ze activeren. U kunt uw keuze altijd wijzigen met de knop hieronder of door de cookies in uw browser te verwijderen.'] },
+    { h: 'Hoe lang we ze bewaren', p: ['Gegevens van uw aanvraag: zo lang als nodig is om uw reis te regelen en aan onze wettelijke verplichtingen te voldoen. Cookiegegevens: maximaal 26 maanden.'] },
+    { h: 'Uw rechten', p: [`U kunt inzage, correctie of verwijdering van uw gegevens vragen, bezwaar maken tegen het gebruik ervan of uw toestemming intrekken door te schrijven naar ${e}. We verwerken gegevens volgens de Marokkaanse wet 09-08 en, voor bezoekers uit de Europese Unie, de Algemene verordening gegevensbescherming (AVG).`] },
+  ],
+});
+T.pt = (s, e) => ({
+  title: 'Política de privacidade e cookies',
+  intro: `Esta política explica que dados pessoais ${s} recolhe e como os utilizamos.`,
+  updated: `Última atualização: ${UPDATED}`,
+  cookiesBtn: 'Definições de cookies',
+  sections: [
+    { h: 'Quem somos', p: [`${s} é um site de ${COMPANY}, ${ADDRESS.replace('Morocco', 'Marrocos')}. Contacto: ${e}.`] },
+    { h: 'Que dados recolhemos', p: ['Os dados que nos envia através do formulário, WhatsApp ou email: nome, email, telefone, datas, número de viajantes e os detalhes da sua viagem.', 'Dados de navegação (páginas vistas, dispositivo, país aproximado) através de cookies, apenas se os aceitar quando a lei o exige.'] },
+    { h: 'Para que os usamos', p: ['Para responder ao seu pedido, preparar o seu orçamento e organizar a sua viagem.', 'Para medir as visitas ao site e a eficácia dos nossos anúncios (Google Analytics, Google Ads e Meta).'] },
+    { h: 'Com quem os partilhamos', p: ['Apenas com os fornecedores necessários para a sua viagem (alojamentos, guias, transporte) e com os serviços técnicos que utilizamos: Netlify (alojamento do site), Google e Meta (estatísticas e publicidade) e WhatsApp. Nunca vendemos os seus dados.'] },
+    { h: 'Cookies', p: ['Usamos cookies do Google Analytics, Google Ads e do Pixel da Meta para estatísticas e publicidade. Aos visitantes da Europa pedimos consentimento antes de os ativar. Pode alterar a sua escolha a qualquer momento com o botão abaixo ou apagando os cookies do seu navegador.'] },
+    { h: 'Durante quanto tempo os guardamos', p: ['Dados do pedido: o tempo necessário para gerir a sua viagem e cumprir as nossas obrigações legais. Dados dos cookies: no máximo 26 meses.'] },
+    { h: 'Os seus direitos', p: [`Pode pedir o acesso, a retificação ou o apagamento dos seus dados, opor-se à sua utilização ou retirar o consentimento escrevendo para ${e}. Tratamos os dados de acordo com a lei marroquina 09-08 e, para visitantes da União Europeia, com o Regulamento Geral sobre a Proteção de Dados (RGPD).`] },
+  ],
+});
 T['es-mx'] = T.es;
 
 export function privacyText(lang, { site, email }) {

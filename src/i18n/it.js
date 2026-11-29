@@ -1,0 +1,352 @@
+// ITALIANO — testi della versione italiana.
+// Link interni negli articoli: {act:slug-inglese} {contact} {acts} {camp} {transfers} {blog}
+export default {
+  meta: { hreflang: "it", htmlLang: "it", locale: "it_IT", label: "Italiano", short: "IT" },
+  routes: { home: "/it/", camp: "/it/campo-tendato-di-lusso/", acts: "/it/attivita/", contact: "/it/contatti/", transfers: "/it/trasferimenti/", blog: "/it/blog/", privacy: "/it/privacy/" },
+  ui: {
+    nav: { home: "Home", camp: "Il campo", acts: "Attività", exp: "Esperienze", contact: "Contatti" },
+    book: "Prenota", whatsapp: "Scrivici su WhatsApp", enquire: "Richiedi info", discover: "Scopri", all: "Vedi tutte le attività",
+    heroKicker: "Campo di lusso nel deserto · Merzouga · Erg Chebbi",
+    heroTitle: "Dormi nel lusso<br>sotto le stelle del Sahara",
+    heroText: "Tende di lusso private nel cuore delle dune dell'Erg Chebbi, con quad, buggy, tour in 4x4, cammelli e notti indimenticabili nel deserto del Marocco.",
+    introKicker: "Benvenuti nel Sahara",
+    introTitle: "Un campo di lusso tra le dune dorate di Merzouga",
+    introText: ["Morocco Luxury Tents è un campo boutique nel deserto, tra le dune più alte dell'Erg Chebbi, il mare di sabbia più bello del Marocco. Qui il silenzio del Sahara incontra il comfort di un hotel a cinque stelle.", "Ogni tenda ha il proprio bagno privato con doccia a pioggia, letti veri e aria condizionata. Il nostro staff berbero, nato a Merzouga, cura ogni dettaglio: dal giro in cammello al tramonto alla cena davanti al fuoco, fino alle avventure più emozionanti nel deserto."],
+    stats: [["150 m", "di altezza delle dune dell'Erg Chebbi"], ["15+", "attività nel deserto"], ["100%", "privato e su misura"], ["24/7", "staff locale al campo"]],
+    campTitle: "Le nostre tende di lusso", campText: "Il comfort di un hotel, l'anima del deserto.",
+    amenTitle: "Incluso nel soggiorno",
+    amen: ["Bagno privato con doccia a pioggia", "Aria condizionata in ogni tenda", "Doppio lavabo, asciugacapelli e set cortesia", "Letti comodi e biancheria di qualità", "Cena e colazione nella nostra tenda ristorante", "Musica berbera intorno al fuoco", "Asciugamani e coperte calde", "Prelievo al villaggio di Merzouga"],
+    actsKicker: "Avventura e cultura", actsTitle: "Attività nel Sahara", actsText: "Quad, buggy, 4x4, moto, cammelli e incontri autentici: tutto privato e organizzato dal nostro staff locale.",
+    expKicker: "Esperienze nel deserto", expTitle: "I nostri soggiorni esclusivi", expText: "Ogni soggiorno è su misura. Dicci le tue date e prepariamo la tua esperienza perfetta nel deserto.",
+    whyTitle: "Perché Morocco Luxury Tents",
+    why: [["Staff berbero locale", "Siamo nati a Merzouga. Conosciamo ogni duna, ogni famiglia e ogni segreto del deserto."], ["Privato ed esclusivo", "Attività private, campo piccolo, attenzione personale: mai turismo di massa."], ["Prima di tutto la sicurezza", "Veicoli moderni, caschi, guide esperte e assistenza 24 ore su 24."], ["Su misura", "Proposte di matrimonio, viaggi di nozze, famiglie, fotografi, gruppi: adattiamo tutto."]],
+    faqTitle: "Domande frequenti",
+    faq: [["Come si arriva al campo?", "Ti veniamo a prendere al villaggio di Merzouga e ti portiamo al campo in 4x4 o a dorso di cammello. Organizziamo anche trasferimenti privati dagli aeroporti di Errachidia, Ouarzazate, Marrakech, Fès, Casablanca e da qualsiasi città del Marocco."], ["Qual è il periodo migliore per venire?", "Da ottobre a maggio il clima è perfetto. In estate fa caldo di giorno ma le notti sono meravigliose, ed è la stagione del tradizionale bagno di sabbia."], ["Posso prenotare solo le attività senza dormire al campo?", "Sì. Tutte le nostre attività — quad, buggy, 4x4, moto, cammelli — si possono prenotare separatamente."], ["Quali sono i prezzi?", "Ogni soggiorno è privato e su misura, per questo prepariamo un preventivo personalizzato. Scrivici su WhatsApp e riceverai una risposta in poco tempo."]],
+    ctaTitle: "La tua notte nel Sahara inizia qui", ctaText: "Scrivici su WhatsApp o invia la tua richiesta: il nostro staff risponde rapidamente.",
+    galTitle: "Dentro il nostro campo", galText: "Foto reali delle nostre tende, dei bagni e del ristorante.", restTitle: "La nostra tenda ristorante", restText: "Cena e colazione sono servite nella nostra tenda ristorante climatizzata, arredata con mobili berberi intagliati a mano e finestre affacciate sulle dune. Cucina marocchina preparata ogni giorno dai nostri cuochi locali: harira, tajine, cuscus, insalate, frutta e tè alla menta.",
+    duration: "Durata", level: "Livello", highlights: "Punti forti", related: "Altre attività",
+    actCta: "Prenota questa attività", actCtaText: "Attività privata — prezzo su richiesta. Indicaci la data e il numero di persone.",
+    contactTitle: "Contatti e prenotazioni", contactText: "Indicaci le tue date, il numero di persone e le attività che ti interessano. Ti invieremo una proposta personalizzata.",
+    form: { name: "Nome e cognome", email: "Email", phone: "WhatsApp / telefono", dates: "Date del viaggio", guests: "Numero di persone", interest: "Attività che ti interessano", message: "Il tuo messaggio", send: "Invia richiesta", thanks: "Grazie! Ti risponderemo molto presto." },
+    footer: "Campo di lusso e attività nelle dune dell'Erg Chebbi, Merzouga, Marocco.",
+    rights: "Tutti i diritti riservati.",
+    blogKicker: "Guida di viaggio", blogTitle: "Guida e consigli per il Sahara", blogText: "Consigli pratici del nostro staff locale a Merzouga per preparare il tuo viaggio nel deserto.", readMore: "Leggi di più",
+    blogPageTitle: "Blog di viaggio su Merzouga e il Sahara | Morocco Luxury Tents", blogPageDesc: "Consigli per Merzouga e il Sahara: periodo migliore, come arrivare, quali attività scegliere e cosa mettere in valigia.",
+    homeTitle: "Campo tendato di lusso a Merzouga, Sahara | Morocco Luxury Tents",
+    homeDesc: "Campo di lusso nel deserto a Merzouga, Erg Chebbi: tende private con bagno, quad, buggy, tour in 4x4, giri in cammello e una notte nel deserto del Sahara.",
+    campPageTitle: "Tende di lusso a Merzouga, il nostro campo | Morocco Luxury Tents",
+    campPageDesc: "Scopri le nostre tende di lusso tra le dune dell'Erg Chebbi a Merzouga: bagno privato, letti grandi, cena davanti al fuoco e il cielo stellato del Sahara.",
+    actsPageTitle: "Attività a Merzouga: quad, buggy, 4x4, cammello | Morocco Luxury Tents",
+    actsPageDesc: "Tutte le attività nel deserto di Merzouga: quad, buggy, tour in 4x4, moto enduro, giro in cammello, sandboard, notte stellata e tour culturali.",
+    contactPageTitle: "Contatti e prenotazioni | Campo di lusso Merzouga",
+    contactPageDesc: "Prenota la tua tenda di lusso e le attività nel deserto a Merzouga. Contattaci su WhatsApp o via email per un preventivo personalizzato.",
+    waHello: "Buongiorno, vorrei informazioni sul campo di lusso a Merzouga.", waInterest: "Buongiorno, mi interessa: ", waBook: "Buongiorno, vorrei prenotare: ",
+    datesPh: "es. 12–14 marzo", addressLabel: "Indirizzo", langMenu: "Lingua",
+  },
+
+  activities: {
+    "quad-atv-merzouga": {
+      slug: "quad-merzouga", menu: "Quad",
+      title: "Escursione in quad a Merzouga, dune dell'Erg Chebbi | Morocco Luxury Tents",
+      desc: "Quad a Merzouga: 1 ora, 2 ore o giro al tramonto tra le dune dell'Erg Chebbi, con guida privata, casco e tè alla menta.",
+      name: "Quad tra le dune dell'Erg Chebbi",
+      short: "Guida quad potenti sulle dune dorate più alte del Sahara marocchino.",
+      duration: "1 h · 2 h · al tramonto",
+      level: "Tutti i livelli",
+      body: [
+        "Senti l'adrenalina alla guida di un quad moderno tra le dune dell'Erg Chebbi, dove la sabbia arriva fino a 150 metri. Le nostre guide ti portano su percorsi sicuri e spettacolari, con soste sulle creste per foto e silenzio.",
+        "Scegli un'introduzione di un'ora, un giro di due ore intorno alla grande duna o il magico tour al tramonto, che termina con un tè alla menta in cima alle dune. Casco, occhiali e turbante inclusi.",
+      ],
+      highlights: ["Quad recenti da 250–450 cc, cambio automatico", "Guida privata per il tuo gruppo", "Casco, occhiali e turbante berbero inclusi", "Sosta al tramonto con tè alla menta", "Partenza dal campo"],
+    },
+    "buggy-merzouga": {
+      slug: "buggy-merzouga", menu: "Buggy",
+      title: "Buggy nel deserto di Merzouga (Polaris e Can-Am) | Morocco Luxury Tents",
+      desc: "Guida un buggy da 2 o 4 posti nel deserto di Merzouga: ideale per coppie e famiglie. 1 ora, 2 ore o mezza giornata con guida privata.",
+      name: "Avventura in buggy tra le dune (Polaris e Can-Am)",
+      short: "Guida un buggy da 2 o 4 posti tra le dune: perfetto per coppie e famiglie.",
+      duration: "1 h · 2 h · mezza giornata",
+      level: "Patente richiesta per chi guida",
+      body: [
+        "Siediti accanto al partner, agli amici o ai figli e guida un potente buggy fuoristrada nel mare di sabbia dell'Erg Chebbi. I buggy sono più sicuri e comodi dei quad, con roll-bar e cinture di sicurezza.",
+        "Il percorso di mezza giornata attraversa le dune fino al deserto nero, agli accampamenti nomadi e ai vecchi villaggi minerari: una giornata fuoristrada indimenticabile nel Sahara.",
+      ],
+      highlights: ["Buggy da 2 e 4 posti", "Roll-bar, cinture e caschi", "Ideale per coppie e famiglie", "Guida privata in quad o in 4x4", "Soste per foto e video"],
+    },
+    "4x4-desert-tour-merzouga": {
+      slug: "tour-4x4-merzouga", menu: "Tour in 4x4",
+      title: "Tour privato in 4x4 intorno a Merzouga | Morocco Luxury Tents",
+      desc: "Tour privato in 4x4 a Merzouga: famiglia nomade, musica gnawa a Khamlia, lago del deserto, deserto nero e fossili. Mezza giornata o giornata intera.",
+      name: "Tour privato in 4x4 intorno al deserto dell'Erg Chebbi",
+      short: "Una giornata in 4x4: nomadi, il villaggio di Khamlia, il lago del deserto, fossili e il deserto nero.",
+      duration: "Mezza giornata · giornata intera",
+      level: "Facile — per tutti",
+      body: [
+        "Scopri tutti i dintorni di Merzouga a bordo di un Toyota Land Cruiser privato con un autista locale esperto. È il modo migliore per capire il deserto e le persone che lo abitano.",
+        "Il tour visita una famiglia nomade per il tè berbero, il villaggio gnawa di Khamlia con la sua musica dal vivo, il lago stagionale Dayet Srji con i fenicotteri, le vecchie miniere di Mifis, il deserto nero e i giacimenti di fossili. Pranzo in una casa locale o picnic tra le dune.",
+      ],
+      highlights: ["Land Cruiser privato con autista locale", "Visita a una famiglia nomade e tè berbero", "Musica gnawa a Khamlia", "Lago del deserto, deserto nero e fossili", "Pranzo o picnic incluso"],
+    },
+    "enduro-motorbike-merzouga": {
+      slug: "moto-enduro-merzouga", menu: "Moto enduro",
+      title: "Moto enduro e fuoristrada a Merzouga, Sahara | Morocco Luxury Tents",
+      desc: "Moto enduro KTM nel deserto di Merzouga con guida esperta: sabbia, piste e dune dell'Erg Chebbi, percorsi adatti al tuo livello.",
+      name: "Moto enduro e fuoristrada nel Sahara",
+      short: "Moto enduro KTM e piste guidate per chi vuole vivere il vero spirito della Dakar.",
+      duration: "2 h · mezza giornata · giornata intera",
+      level: "Esperienza in moto richiesta",
+      body: [
+        "Merzouga è una delle tappe leggendarie dei rally nel deserto. Guida una moto enduro o trail KTM con una guida esperta su sabbia, piste e dune, secondo il tuo livello.",
+        "I principianti possono allenarsi sulla sabbia morbida intorno al campo; i più esperti possono spingersi fino al deserto nero, a Ouzina o a Taouz. Abbigliamento protettivo completo disponibile.",
+      ],
+      highlights: ["Moto enduro e trail KTM", "Percorsi adatti al tuo livello", "Casco, stivali e protezioni disponibili", "Guida esperta di rally", "Veicolo d'appoggio sui percorsi lunghi"],
+    },
+    "camel-trek-sunset-merzouga": {
+      slug: "giro-in-cammello-merzouga", menu: "Giro in cammello",
+      title: "Giro in cammello a Merzouga al tramonto | Morocco Luxury Tents",
+      desc: "Escursione in cammello tra le dune dell'Erg Chebbi al tramonto o all'alba, con un cammelliere berbero. Privata o in piccolo gruppo.",
+      name: "Giro in cammello al tramonto e all'alba",
+      short: "Il modo senza tempo di attraversare le dune, con un cammelliere berbero, all'ora d'oro.",
+      duration: "1 h 30 · 2 h",
+      level: "Facile — per tutti",
+      body: [
+        "Niente è più iconico di una carovana di cammelli che attraversa le dune dell'Erg Chebbi al tramonto. Il tuo cammelliere berbero apre la strada mentre la sabbia passa dall'oro al rosso e al viola.",
+        "Sali a piedi sulla duna per la vista migliore, poi torna al campo per la cena. Preferisci il mattino presto? Il giro all'alba è più tranquillo e altrettanto magico.",
+      ],
+      highlights: ["Carovana privata o in piccolo gruppo", "Cammelliere berbero come guida", "Al tramonto o all'alba", "Sosta foto sulla cresta della duna", "Abbinabile alla cena tra le dune"],
+    },
+    "sandboarding-merzouga": {
+      slug: "sandboard-merzouga", menu: "Sandboard",
+      title: "Sandboard sulle dune di Merzouga | Morocco Luxury Tents",
+      desc: "Sandboard sulle grandi dune dell'Erg Chebbi a Merzouga, accanto al campo: tavole incluse, divertimento per bambini e adulti.",
+      name: "Sandboard sulle grandi dune",
+      short: "Scivola lungo i pendii dorati dell'Erg Chebbi: divertente per bambini e adulti.",
+      duration: "1 h · 2 h",
+      level: "Tutti i livelli",
+      body: [
+        "Prendi una tavola e scivola sulle dune morbide proprio accanto al campo. Il nostro staff ti insegna le basi: in piedi per i più coraggiosi, seduti per i bambini.",
+        "Abbinalo al quad, al buggy o al giro in cammello per un pomeriggio intero di divertimento nel deserto.",
+      ],
+      highlights: ["Tavole e cera incluse", "Pendii facili e grandi dune", "Perfetto per le famiglie", "Accanto al campo"],
+    },
+    "stargazing-sahara": {
+      slug: "notte-stellata-sahara", menu: "Notte stellata",
+      title: "Notte stellata nel Sahara a Merzouga | Morocco Luxury Tents",
+      desc: "Osservare le stelle nel deserto di Merzouga: la Via Lattea sopra le dune, coperte, tè e costellazioni spiegate da una guida locale.",
+      name: "Notte stellata nel Sahara",
+      short: "Uno dei cieli più bui del pianeta: la Via Lattea sopra le dune.",
+      duration: "1 h 30 dopo cena",
+      level: "Facile — per tutti",
+      body: [
+        "Lontano da qualsiasi luce cittadina, il cielo del Sahara sopra Merzouga si riempie di migliaia di stelle. Dopo cena camminiamo fino a una duna tranquilla con coperte, cuscini e tè caldo.",
+        "La nostra guida ti mostra le costellazioni e le storie nomadi che le accompagnano. Su richiesta, sessione con telescopio e fotografia del cielo notturno.",
+      ],
+      highlights: ["Coperte, cuscini e tè sulla duna", "Costellazioni spiegate da una guida locale", "Consigli di fotografia notturna", "Telescopio su richiesta"],
+    },
+    "private-dinner-dunes": {
+      slug: "cena-privata-dune", menu: "Cena privata tra le dune",
+      title: "Cena romantica privata tra le dune di Merzouga | Morocco Luxury Tents",
+      desc: "Cena privata a lume di candela tra le dune del Sahara: ideale per una proposta di matrimonio, un viaggio di nozze o un anniversario a Merzouga.",
+      name: "Cena privata tra le dune",
+      short: "Un tavolo a lume di candela per due in mezzo alla sabbia: ideale per proposte di matrimonio e viaggi di nozze.",
+      duration: "Sera",
+      level: "Romantico",
+      body: [
+        "Allestiamo un tavolo privato su una duna con lanterne, tappeti e candele. Una cena marocchina — tajine, cuscus, grigliate e dolci — viene servita solo per voi sotto le stelle.",
+        "Stai preparando una proposta di matrimonio, un viaggio di nozze o un anniversario? Ci occupiamo noi di fiori, musica, fotografo e di ogni dettaglio.",
+      ],
+      highlights: ["Tavolo privato con lanterne e tappeti", "Menù marocchino gourmet", "Proposte di matrimonio e anniversari", "Musica dal vivo e fotografo su richiesta"],
+    },
+    "gnawa-music-khamlia": {
+      slug: "musica-gnawa-khamlia", menu: "Musica gnawa",
+      title: "Musica gnawa nel villaggio di Khamlia, Merzouga | Morocco Luxury Tents",
+      desc: "Ritmi gnawa dal vivo e tè alla menta a Khamlia, vicino a Merzouga: scopri la cultura gnawa del deserto insieme ai musicisti del villaggio.",
+      name: "Musica gnawa nel villaggio di Khamlia",
+      short: "Ritmi gnawa dal vivo e tè alla menta nel famoso villaggio di Khamlia.",
+      duration: "1 h 30",
+      level: "Culturale",
+      body: [
+        "Khamlia è un piccolo villaggio a sud di Merzouga, casa della comunità gnawa e della sua musica ipnotica di tamburi e nacchere di ferro.",
+        "Siediti con i musicisti, condividi un tè alla menta e scopri la storia di questa cultura unica. Il nostro campo può anche ospitare una serata gnawa privata intorno al fuoco.",
+      ],
+      highlights: ["Concerto gnawa dal vivo", "Tè alla menta con i musicisti", "Storia del popolo gnawa", "Serata privata al campo su richiesta"],
+    },
+    "nomad-family-visit": {
+      slug: "visita-famiglia-nomade", menu: "Visita a una famiglia nomade",
+      title: "Visita a una famiglia nomade a Merzouga | Morocco Luxury Tents",
+      desc: "Un incontro autentico e rispettoso con una famiglia nomade berbera vicino a Merzouga: pane cotto nella sabbia, tè e vita in tenda.",
+      name: "Visita a una famiglia nomade",
+      short: "Condividi pane e tè con una famiglia nomade berbera che vive nel deserto.",
+      duration: "1 h · 2 h",
+      level: "Culturale",
+      body: [
+        "Un incontro rispettoso e autentico con una famiglia nomade che vive nella sua tenda tradizionale. Scopri come si cuoce il pane nella sabbia e come si organizza la vita nel deserto.",
+        "Una parte di ogni visita va direttamente alla famiglia. Si può fare in 4x4, quad, buggy o in cammello.",
+      ],
+      highlights: ["Autentica tenda nomade", "Pane cotto nella sabbia e tè", "Guida locale come interprete", "Visita equa e rispettosa"],
+    },
+    "fossils-minerals-tour": {
+      slug: "tour-fossili-minerali", menu: "Fossili e minerali",
+      title: "Tour di fossili e minerali a Merzouga ed Erfoud | Morocco Luxury Tents",
+      desc: "Trilobiti, ammoniti e minerali: tour geologico intorno a Merzouga ed Erfoud, con giacimenti di fossili, laboratorio del marmo e miniere di Mifis.",
+      name: "Tour geologico di fossili e minerali",
+      short: "Trilobiti, ammoniti e minerali: il Tafilalet è un paradiso per gli appassionati di geologia.",
+      duration: "Mezza giornata · giornata intera",
+      level: "Facile",
+      body: [
+        "La zona di Merzouga ed Erfoud è una delle più ricche di fossili al mondo: trilobiti di 400 milioni di anni, orthoceras e ammoniti giacciono nella roccia.",
+        "Visita i giacimenti di fossili, un laboratorio tradizionale dove i fossili nel marmo vengono tagliati e lucidati, e le vecchie miniere di Mifis. Imperdibile per famiglie e collezionisti.",
+      ],
+      highlights: ["Veri giacimenti di fossili nel deserto", "Laboratorio dei fossili a Erfoud", "Vecchie miniere di Mifis", "Guida locale esperta"],
+    },
+    "sand-bath-merzouga": {
+      slug: "bagno-di-sabbia-merzouga", menu: "Bagno di sabbia",
+      title: "Bagno di sabbia tradizionale a Merzouga | Morocco Luxury Tents",
+      desc: "Il bagno di sabbia di Merzouga, antico rituale estivo: sepolti nella sabbia calda del Sahara con uno specialista locale, da giugno a settembre.",
+      name: "Bagno di sabbia tradizionale",
+      short: "L'antico rituale di benessere di Merzouga: sepolti nella sabbia calda del Sahara.",
+      duration: "Mattina · stagione estiva",
+      level: "Benessere",
+      body: [
+        "Ogni estate si viene a Merzouga per il tradizionale bagno di sabbia che, secondo la gente del posto, allevia i dolori articolari e muscolari. Si resta sepolti fino al collo nella sabbia calda per alcuni minuti, poi si riposa in una tenda all'ombra con un tè.",
+        "Organizzato con uno specialista locale, meglio da giugno a settembre. Se hai problemi di salute, chiedi prima al tuo medico.",
+      ],
+      highlights: ["Antica tradizione locale", "Con uno specialista locale", "Tenda di riposo e tè dopo", "Da giugno a settembre"],
+    },
+    "rissani-market-tour": {
+      slug: "souk-rissani", menu: "Souk di Rissani",
+      title: "Souk e ksar di Rissani, escursione da Merzouga | Morocco Luxury Tents",
+      desc: "Visita di Rissani vicino a Merzouga: souk autentico, «parcheggio degli asini», ksar Abbar, mausoleo di Moulay Ali Cherif e degustazione di madfouna.",
+      name: "Souk e ksar di Rissani",
+      short: "La storica città mercato del Tafilalet: spezie, «parcheggio degli asini» e antiche kasbah.",
+      duration: "Mezza giornata",
+      level: "Culturale",
+      body: [
+        "Rissani, culla della dinastia alawide, ospita uno dei mercati più autentici del sud del Marocco, famoso per il suo «parcheggio degli asini», i datteri e le spezie.",
+        "Visita il souk, l'antico ksar Abbar e il mausoleo di Moulay Ali Cherif, poi assaggia la famosa «pizza berbera» (madfouna).",
+      ],
+      highlights: ["Souk locale autentico", "Visita dello ksar e del mausoleo", "Degustazione di madfouna (pizza berbera)", "Auto e guida private"],
+    },
+    "sunrise-photography-tour": {
+      slug: "tour-fotografico-alba-merzouga", menu: "Tour fotografico all'alba",
+      title: "Tour fotografico e drone all'alba a Merzouga | Morocco Luxury Tents",
+      desc: "I punti panoramici più belli dell'Erg Chebbi all'alba: luce morbida, ombre sulle dune e carovane. Fotografo professionista su richiesta.",
+      name: "Tour fotografico e con drone all'alba",
+      short: "La luce più bella del Sahara, con una guida che conosce ogni duna.",
+      duration: "2 h all'alba",
+      level: "Tutti i livelli",
+      body: [
+        "Ti portiamo prima dell'alba nei migliori punti panoramici dell'Erg Chebbi per la luce morbida del mattino, le ombre sulle dune e le carovane di cammelli.",
+        "Ideale per fotografi, influencer e coppie che vogliono foto uniche. Su richiesta può accompagnarvi un fotografo professionista.",
+      ],
+      highlights: ["I migliori punti panoramici all'alba", "In 4x4, quad o a piedi", "Fotografo professionista su richiesta", "Caffè e colazione tra le dune"],
+    },
+  },
+
+  tents: [
+    { name: "Suite del deserto", text: "La nostra tenda più grande: un letto matrimoniale e due letti singoli, un salotto con sedie berbere intagliate e pouf in pelle, una scrivania e un ampio bagno privato con doccia e pavimento in pietra. Climatizzata.", tags: ["Fino a 4 persone", "Salotto e scrivania", "Aria condizionata"] },
+    { name: "Tenda di lusso", text: "Ampia tenda berbera con letto matrimoniale e letto aggiuntivo, angolo salotto e un grande bagno privato: doccia a pioggia, doppio lavabo, WC e asciugacapelli. Climatizzata per l'estate e l'inverno.", tags: ["2–3 persone", "Bagno privato", "Aria condizionata"] },
+    { name: "Tenda familiare", text: "Una tenda accogliente con letto matrimoniale e letto singolo, testiere in legno artigianali, tessuti berberi e bagno privato. Perfetta per famiglie o amici che viaggiano insieme.", tags: ["Fino a 3–4 persone", "Bagno privato", "Famiglie"] },
+    { name: "Tenda tripla", text: "Tre comodi letti singoli, tappeti marocchini, zona lavabo e bagno privati. Ideale per amici, piccoli gruppi o bambini in viaggio con i genitori.", tags: ["3 persone", "Letti singoli", "Bagno privato"] },
+  ],
+
+  packages: [
+    { name: "Sahara classico — 1 notte", items: ["Giro in cammello al tramonto", "Tenda di lusso con bagno privato", "Cena e colazione", "Musica berbera intorno al fuoco"] },
+    { name: "Avventura nel deserto — 2 notti", items: ["Giro in quad o in buggy", "Tour privato in 4x4 dell'Erg Chebbi", "Cammello e sandboard", "Pensione completa al campo"] },
+    { name: "Sahara romantico — viaggio di nozze", items: ["Tenda di lusso con bagno privato", "Cena privata tra le dune", "Giro in cammello all'alba per due", "Fiori, torta e fotografo"] },
+  ],
+
+  transfers: {
+    pageTitle: "Trasferimenti privati a Merzouga da Marrakech e Fès | Morocco Luxury Tents",
+    pageDesc: "Trasferimenti privati al nostro campo di Merzouga da Marrakech, Fès, Errachidia, Ouarzazate e da tutti gli aeroporti del Marocco, con autista professionista.",
+    kicker: "Trasferimenti privati",
+    title: "Trasferimenti da aeroporti e città a Merzouga",
+    text: "Organizziamo trasferimenti privati al nostro campo da tutti gli aeroporti e le città del Marocco, con autista professionista, veicolo comodo e climatizzato e soste dove preferisci.",
+    points: ["Accoglienza nella sala arrivi dell'aeroporto", "Veicolo moderno climatizzato (4x4 o minivan)", "Autista professionista che parla inglese o spagnolo", "Soste per foto, pranzo e visite lungo il percorso", "Itinerari di più giorni nella valle del Dadès, nelle gole del Todra o nella valle dello Ziz", "Trasferimento di ritorno verso qualsiasi città o aeroporto"],
+    airportsTitle: "Aeroporti serviti",
+    timeLabel: "Tempo di guida fino a Merzouga",
+    note: "Tempi indicativi. I viaggi lunghi possono diventare un tour privato di 2 o 3 giorni con una notte lungo il percorso.",
+  },
+
+  posts: {
+    "best-time-to-visit-merzouga": {
+      slug: "periodo-migliore-merzouga",
+      title: "Quando andare a Merzouga e sulle dune dell'Erg Chebbi",
+      desc: "Quando andare a Merzouga: il clima mese per mese, la stagione migliore per quad, cammelli e stelle, e consigli per una notte in un campo di lusso.",
+      intro: "Merzouga si può visitare tutto l'anno, ma ogni stagione offre un deserto diverso. Ecco la nostra guida locale per scegliere il momento perfetto per la tua notte nel Sahara.",
+      body: `
+<h2>Primavera (da marzo a maggio): la stagione preferita</h2>
+<p>Giornate tiepide, notti fresche e cieli limpidi fanno della primavera il periodo più amato per visitare Merzouga. È perfetta per tutte le attività: <a href="{act:quad-atv-merzouga}">quad</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:camel-trek-sunset-merzouga}">giro in cammello al tramonto</a> e lunghi <a href="{act:4x4-desert-tour-merzouga}">tour in 4x4</a>. Dopo un inverno piovoso, il lago stagionale Dayet Srji può persino riempirsi d'acqua e attirare i fenicotteri. Prenota in anticipo: Pasqua e maggio sono alta stagione.</p>
+<h2>Autunno (ottobre e novembre): luce dorata e calma</h2>
+<p>L'autunno è la nostra stagione preferita. Il caldo dell'estate è passato, la luce è morbida e dorata e il campo è più tranquillo che in primavera. Le notti sono fresche ma molto piacevoli intorno al fuoco, e il cielo è ideale per una <a href="{act:stargazing-sahara}">notte stellata</a>.</p>
+<h2>Inverno (da dicembre a febbraio): giornate di sole, notti fredde</h2>
+<p>Le giornate invernali nel Sahara sono soleggiate e miti, spesso intorno ai 18–20 °C, ma di notte la temperatura può scendere vicino a 0 °C. In una tenda di lusso con coperte spesse e doccia calda starai comodo, e il cielo stellato è più nitido che mai. Natale e Capodanno sono molto richiesti: prenota con diverse settimane di anticipo.</p>
+<h2>Estate (da giugno a settembre): giornate calde, notti magiche</h2>
+<p>L'estate è calda, con pomeriggi oltre i 40 °C. Il segreto è vivere come i nomadi: attività all'alba e al tramonto, riposo durante il giorno. È anche la stagione del famoso <a href="{act:sand-bath-merzouga}">bagno di sabbia tradizionale</a>, quando molte famiglie marocchine arrivano a Merzouga per questo antico rituale.</p>
+<h2>Il nostro consiglio</h2>
+<p>Per il miglior equilibrio tra clima e atmosfera, scegli <strong>da marzo a maggio</strong> oppure <strong>ottobre e novembre</strong>. Resta almeno due notti: la prima sera per arrivare e goderti il tramonto, il secondo giorno intero per avventura e cultura. <a href="{contact}">Dicci le tue date</a> e prepareremo il programma perfetto.</p>`,
+    },
+    "how-to-get-to-merzouga": {
+      slug: "come-arrivare-a-merzouga",
+      title: "Come arrivare a Merzouga da Marrakech, Fès o Errachidia",
+      desc: "Tutti i modi per arrivare a Merzouga e al nostro campo di lusso: autista privato da Marrakech o Fès, voli per Errachidia, autobus e consigli per chi guida.",
+      intro: "Merzouga è lontana dalle grandi città, ed è proprio per questo che il deserto è così puro. Ecco i modi migliori per arrivare, dal più comodo al più economico.",
+      body: `
+<h2>Da Marrakech (circa 560 km)</h2>
+<p>Il percorso classico attraversa l'Alto Atlante per il passo del Tizi n'Tichka, Aït Ben Haddou, Ouarzazate, la valle del Dadès e le gole del Todra. Senza soste servono circa 9–10 ore, per questo consigliamo un <strong>tour privato di 3 giorni e 2 notti</strong>, dormendo nella valle del Dadès e poi nel nostro campo. Così il viaggio diventa parte dell'avventura.</p>
+<h2>Da Fès (circa 470 km)</h2>
+<p>Da Fès la strada attraversa le foreste di cedri di Ifrane e Azrou, la città di Midelt e la splendida valle dello Ziz con i suoi palmeti. Servono circa 7–8 ore. È il modo più rapido per raggiungere il deserto dal nord del Marocco ed è perfetto per un viaggio di 2 giorni.</p>
+<h2>In aereo fino a Errachidia</h2>
+<p>Errachidia (aeroporto Moulay Ali Cherif) è l'aeroporto più vicino, a circa 2 ore di auto da Merzouga. Royal Air Maroc opera voli da Casablanca e talvolta esistono collegamenti da altre città. Possiamo venirti a prendere in aeroporto con un autista privato.</p>
+<h2>In autobus</h2>
+<p>Supratours e CTM hanno autobus per Merzouga da Marrakech e Fès. È l'opzione più economica, ma i viaggi sono lunghi e avrai meno flessibilità. Se arrivi in autobus, ti veniamo a prendere al villaggio di Merzouga.</p>
+<h2>Con la tua auto</h2>
+<p>Le strade sono buone e completamente asfaltate fino a Merzouga. L'ultimo tratto fino al campo è nella sabbia: lascia l'auto al sicuro a Merzouga e ti portiamo al campo in <a href="{act:4x4-desert-tour-merzouga}">4x4</a> o in <a href="{act:camel-trek-sunset-merzouga}">cammello</a>.</p>
+<h2>Il nostro consiglio</h2>
+<p>Per un'esperienza di lusso, scegli un <strong>autista privato</strong> da Marrakech o Fès, con soste dove vuoi. Organizziamo <a href="{transfers}">trasferimenti da tutte le città e gli aeroporti del Marocco</a>: <a href="{contact}">chiedici il tuo itinerario su misura</a>.</p>`,
+    },
+    "quad-vs-buggy-vs-4x4-merzouga": {
+      slug: "quad-buggy-o-4x4-merzouga",
+      title: "Quad, buggy o 4x4 a Merzouga: quale avventura scegliere?",
+      desc: "Quad, buggy, tour in 4x4 o moto enduro a Merzouga? Confronta le esperienze e scegli l'avventura nel deserto più adatta a te.",
+      intro: "Le dune dell'Erg Chebbi sono un parco giochi naturale per gli amanti dei motori. Ma quale veicolo fa per te? Ecco un semplice confronto delle nostre guide locali.",
+      body: `
+<h2>Quad: pura adrenalina</h2>
+<p>Il <a href="{act:quad-atv-merzouga}">quad</a> è la scelta più popolare. Guidi da solo (o con un passeggero), senti il vento e affronti le dune con le tue mani. I quad automatici sono facili da usare e le nostre guide adattano il percorso al tuo livello. <strong>Ideale per:</strong> viaggiatori avventurosi, gruppi di amici, chi viaggia da solo.</p>
+<h2>Buggy: comfort e divertimento insieme</h2>
+<p>Il <a href="{act:buggy-merzouga}">buggy</a> è una piccola auto fuoristrada da 2 o 4 posti, con roll-bar e cinture di sicurezza. Condividi l'esperienza fianco a fianco, dà più sicurezza del quad ed è più comodo sui percorsi lunghi. <strong>Ideale per:</strong> coppie, famiglie con bambini, principianti.</p>
+<h2>Tour in 4x4: scoprire tutto intorno alle dune</h2>
+<p>Il <a href="{act:4x4-desert-tour-merzouga}">tour in 4x4</a> non è velocità ma scoperta: famiglie nomadi, musica gnawa a Khamlia, il lago del deserto, il deserto nero, fossili e vecchie miniere. Ti rilassi mentre un autista locale esperto ti mostra il deserto. <strong>Ideale per:</strong> amanti della cultura, fotografi, tutti.</p>
+<h2>Moto enduro: lo spirito della Dakar</h2>
+<p>Per i motociclisti esperti, una <a href="{act:enduro-motorbike-merzouga}">moto enduro KTM</a> su sabbia e piste è la sfida definitiva: Merzouga è una meta leggendaria dei rally. <strong>Ideale per:</strong> motociclisti con esperienza fuoristrada.</p>
+<h2>Si possono combinare?</h2>
+<p>Certo! Una giornata perfetta può iniziare con un tour in 4x4 al mattino, quad o buggy nel pomeriggio e un <a href="{act:camel-trek-sunset-merzouga}">giro in cammello al tramonto</a> prima della cena al campo. <a href="{acts}">Vedi tutte le nostre attività</a> o <a href="{contact}">chiedici un programma su misura</a>.</p>`,
+    },
+    "what-to-pack-sahara-desert-camp": {
+      slug: "cosa-portare-campo-deserto-sahara",
+      title: "Cosa portare per una notte in un campo nel deserto del Sahara",
+      desc: "Cosa mettere in valigia per un campo di lusso a Merzouga: abbigliamento per ogni stagione, protezione solare, consigli per le foto e cosa non serve.",
+      intro: "Passare una notte nel Sahara è più semplice di quanto pensi, soprattutto in un campo di lusso. Ecco la nostra lista semplice, preparata dal nostro staff a Merzouga.",
+      body: `
+<h2>Porta una borsa piccola</h2>
+<p>Lascia la valigia grande in auto o in hotel e porta una borsa piccola per una o due notti. Il trasferimento al campo, in <a href="{act:4x4-desert-tour-merzouga}">4x4</a> o in <a href="{act:camel-trek-sunset-merzouga}">cammello</a>, sarà molto più facile.</p>
+<h2>Abbigliamento</h2>
+<ul>
+<li><strong>Vestiti leggeri e lunghi</strong> per il giorno: proteggono dal sole e dalla sabbia.</li>
+<li><strong>Una giacca calda o un pile</strong>: anche in primavera e in autunno le notti nel deserto sono fresche. In inverno porta un vero cappotto caldo.</li>
+<li><strong>Scarpe comode o sandali</strong>. Camminare scalzi sulle dune è meraviglioso, ma nei pomeriggi d'estate la sabbia scotta.</li>
+<li>Una <strong>sciarpa o un turbante berbero</strong> (possiamo dartene uno) contro il vento e per i giri in quad o buggy.</li>
+</ul>
+<h2>Sole e salute</h2>
+<ul>
+<li>Occhiali da sole, crema solare ad alta protezione e burrocacao.</li>
+<li>Una borraccia riutilizzabile: la riempiamo al campo.</li>
+<li>I tuoi farmaci personali.</li>
+</ul>
+<h2>Per le foto</h2>
+<p>Un telefono o una fotocamera con batterie cariche e un power bank. Proteggi la fotocamera dalla sabbia con un sacchetto di plastica quando cambi obiettivo. Per fotografare le <a href="{act:stargazing-sahara}">stelle</a>, un piccolo treppiede fa una grande differenza.</p>
+<h2>Cosa non serve</h2>
+<p>In una tenda di lusso hai letti veri, asciugamani, coperte, set cortesia e un bagno privato con doccia calda. Non servono sacco a pelo né attrezzatura da campeggio: porta solo te stesso e la tua curiosità. Domande? <a href="{contact}">Scrivici</a>.</p>`,
+    },
+  },
+};

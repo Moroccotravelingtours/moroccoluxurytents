@@ -157,11 +157,12 @@
     de: ['Wir verwenden Cookies, um Besuche zu messen und unsere Werbung zu verbessern.', 'Akzeptieren', 'Ablehnen'],
     pl: ['Używamy plików cookie do mierzenia odwiedzin i ulepszania naszych reklam.', 'Akceptuję', 'Odrzucam'],
     pt: ['Usamos cookies para medir as visitas e melhorar os nossos anúncios.', 'Aceitar', 'Recusar'],
+    nl: ['We gebruiken cookies om bezoeken te meten en onze advertenties te verbeteren.', 'Accepteren', 'Weigeren'],
     ja: ['当サイトでは、アクセス解析と広告の改善のためにCookieを使用しています。', '同意する', '拒否する'],
     zh: ['我们使用 Cookie 来统计访问量并改进我们的广告。', '接受', '拒绝'],
     en: ['We use cookies to measure visits and improve our ads.', 'Accept', 'Decline']
   };
-  var MORE = { es: 'Más información', it: 'Maggiori informazioni', fr: 'En savoir plus', de: 'Mehr erfahren', pl: 'Więcej informacji', pt: 'Saber mais', ja: '詳細', zh: '了解更多', en: 'Learn more' };
+  var MORE = { es: 'Más información', it: 'Maggiori informazioni', fr: 'En savoir plus', de: 'Mehr erfahren', pl: 'Więcej informacji', pt: 'Saber mais', nl: 'Meer informatie', ja: '詳細', zh: '了解更多', en: 'Learn more' };
 
   function showBanner(force) {
     if (!force && !needsBanner) return;

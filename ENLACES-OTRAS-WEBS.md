@@ -49,10 +49,20 @@ Dónde: en la página de tours por el desierto.
 <a href="https://moroccoluxurytents.com/luxury-camp/">luxury tents in Erg Chebbi</a>.</p>
 ```
 
+## 6. Enlaces a las versiones en otros idiomas
+luxurymoroccopackages.com y moroccotripjoy.com tienen páginas en otros idiomas. Pon el enlace a la versión del mismo idioma de moroccoluxurytents.com:
+
+- Alemán: `<a href="https://moroccoluxurytents.com/de/">Luxus-Wüstencamp in Merzouga</a>`
+- Polaco: `<a href="https://moroccoluxurytents.com/pl/">luksusowy obóz na pustyni w Merzoudze</a>`
+- Chino: `<a href="https://moroccoluxurytents.com/zh/">梅尔祖卡豪华沙漠营地</a>`
+- Francés: `<a href="https://moroccoluxurytents.com/fr/">campement de luxe à Merzouga</a>`
+- Italiano: `<a href="https://moroccoluxurytents.com/it/">campo tendato di lusso a Merzouga</a>`
+- Portugués: `<a href="https://moroccoluxurytents.com/pt/">acampamento de luxo em Merzouga</a>`
+- Neerlandés: `<a href="https://moroccoluxurytents.com/nl/">luxe woestijnkamp in Merzouga</a>`
+
 ---
 
 ## Además (fuera de tus webs)
-- **Google Search Console:** añade moroccoluxurytents.com y envía `https://moroccoluxurytents.com/sitemap.xml`
-- **Google Business:** crea la ficha "Morocco Luxury Tents" en Merzouga con fotos reales y el enlace a la web
+- **Google Search Console:** añade moroccoluxurytents.com y envía `https://moroccoluxurytents.com/sitemap.xml` (incluye todas las páginas en los 9 idiomas). Vuelve a enviarlo después de añadir idiomas.- **Google Business:** crea la ficha "Morocco Luxury Tents" en Merzouga con fotos reales y el enlace a la web
 - **Redes sociales:** pon el enlace en la biografía de Instagram, Facebook y TikTok
 - **Directorios gratis:** TripAdvisor (alojamiento + actividades), Glamping Hub y Booking/Airbnb, siempre con el enlace a la web
