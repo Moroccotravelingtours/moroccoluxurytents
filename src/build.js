@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { config, photos, activities, tents, packages, transfers, gallery } from "./data.js";
 import { posts } from "./blog.js";
 import { privacyText } from "./privacy-text.js";
+import { COLLAB } from "./collab-text.js";
 import fr from "./i18n/fr.js";
 import de from "./i18n/de.js";
 import it from "./i18n/it.js";
@@ -128,6 +129,8 @@ const R = Object.fromEntries(LANGS.map(l => [l, {
   act: s => `${BASE[l].acts}${activities.find(a => a.slug === s).slugs[l]}/`,
   post: p => `${BASE[l].blog}${p.slugs[l]}/`,
 }]));
+// página de colaboraciones con bloggers (src/collab-text.js)
+for (const l of LANGS) R[l].collab = COLLAB[l].path;
 
 // enlaces internos en los textos traducidos: {act:slug} {post:slug} {acts} {contact} {camp} {transfers} {blog}
 const links = (lang, html) => html
@@ -294,6 +297,7 @@ ${body}
         <li><a href="mailto:${config.email}">${config.email}</a></li>
         <li>${config.address}</li>
         <li><a href="${r.transfers}">${transfers[lang].title}</a></li>
+        <li><a href="${r.collab}">${COLLAB[lang].nav}</a></li>
       </ul>
     </div>
   </div>
@@ -626,6 +630,21 @@ ${cta(lang)}`,
   </div>
 </section>
 <script>if(location.search.indexOf('sent=1')>-1){document.getElementById('thanks').hidden=false}</script>`,
+  }));
+
+  // COLABORACIONES CON BLOGGERS
+  const cb = COLLAB[lang];
+  const cbMail = `mailto:${config.email}?subject=${encodeURIComponent(cb.subject)}`;
+  const cbWa = wa(lang, cb.waMsg);
+  add(r.collab, lang, "collab", layout({
+    lang, title: cb.metaTitle, desc: cb.metaDesc, key: "collab",
+    body: `${pageHero("dunes", esc(cb.kicker), esc(cb.title), esc(cb.intro))}
+<section class="section"><div class="wrap" style="max-width:820px">
+${cb.sections.map(x => `<h2>${esc(x.h)}</h2><${x.ol ? "ol" : "ul"}>${x.items.map(y => `<li>${esc(y)}</li>`).join("")}</${x.ol ? "ol" : "ul"}>`).join("\n")}
+<h2>${esc(cb.contactH)}</h2>
+<p>${esc(cb.contact).replace("{email}", `<a href="${cbMail}">${config.email}</a>`).replace("{wa}", `<a href="${cbWa}" target="_blank" rel="noopener">${config.whatsappDisplay}</a>`)}</p>
+<p><a class="btn btn-gold" href="${cbWa}" target="_blank" rel="noopener">${icon("wa", 20)} WhatsApp</a></p>
+</div></section>`,
   }));
 
   // PRIVACY
