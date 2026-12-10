@@ -24,6 +24,7 @@ export default {
     faq: [["Comment rejoindre le campement ?", "Nous venons vous chercher au village de Merzouga et vous conduisons au campement en 4x4 ou à dos de dromadaire. Nous organisons aussi des transferts privés depuis les aéroports d'Errachidia, Ouarzazate, Marrakech, Fès, Casablanca et toute ville du Maroc."], ["Quelle est la meilleure période pour venir ?", "D'octobre à mai, le climat est idéal. L'été, il fait chaud la journée mais les nuits sont magnifiques, et c'est la saison du bain de sable traditionnel."], ["Puis-je réserver seulement des activités sans dormir au campement ?", "Oui. Toutes nos activités — quad, buggy, 4x4, moto, dromadaires — peuvent être réservées séparément."], ["Quels sont vos prix ?", "Chaque séjour est privé et sur mesure, c'est pourquoi nous préparons un devis personnalisé. Écrivez-nous sur WhatsApp et vous recevrez une réponse rapidement."]],
     ctaTitle: "Votre nuit dans le Sahara commence ici", ctaText: "Écrivez-nous sur WhatsApp ou envoyez votre demande — notre équipe répond rapidement.",
     galTitle: "Dans notre campement", galText: "Photos réelles de nos tentes, salles de bain et restaurant.", restTitle: "Notre tente-restaurant", restText: "Le dîner et le petit-déjeuner sont servis dans notre tente-restaurant climatisée, décorée de meubles berbères sculptés à la main et de fenêtres face aux dunes. Cuisine marocaine préparée chaque jour par nos cuisiniers locaux : harira, tajines, couscous, salades, fruits et thé à la menthe.",
+    actInfoTitle: "Bon à savoir avant de réserver", actInfo: ["Toutes les activités sont privées : seulement vous et vos compagnons de voyage, avec un guide local de Merzouga qui connaît par cœur les dunes de l'Erg Chebbi.", "Les activités partent de notre campement de luxe à Merzouga : vous pouvez les combiner avec votre nuit dans le désert sans transfert supplémentaire.", "De juin à septembre, nous organisons les activités au lever du soleil ou en fin d'après-midi pour éviter la chaleur ; d'octobre à mai, elles sont agréables à toute heure.", "Prévoyez des chaussures fermées, des vêtements longs et légers, des lunettes de soleil et un chèche contre le soleil et le sable. En hiver, ajoutez une veste chaude pour le soir.", "Vous pouvez combiner plusieurs activités dans la même journée, par exemple un buggy le matin et une balade à dromadaire au coucher du soleil. Écrivez-nous sur WhatsApp : nous préparons votre programme et votre prix."],
     duration: "Durée", level: "Niveau", highlights: "Points forts", related: "Autres activités",
     actCta: "Réserver cette activité", actCtaText: "Activité privée — prix sur demande. Indiquez-nous votre date et le nombre de personnes.",
     contactTitle: "Contact et réservation", contactText: "Indiquez-nous vos dates, le nombre de voyageurs et les activités qui vous intéressent. Nous vous enverrons une proposition personnalisée.",
@@ -269,6 +270,28 @@ export default {
   },
 
   posts: {
+    "how-to-choose-luxury-desert-camp-merzouga": {
+      slug: "choisir-campement-de-luxe-merzouga",
+      title: "Comment choisir un campement de luxe à Merzouga",
+      desc: "Comment choisir un campement de luxe à Merzouga : emplacement dans les dunes, salle de bain privée, lits, repas, confort, transferts et questions à poser.",
+      intro: "Autour des dunes de l'Erg Chebbi, il existe des dizaines de campements, et en photo ils se ressemblent tous. Voici ce qui fait vraiment la différence, expliqué par notre équipe à Merzouga.",
+      body: `
+<h2>1. L'emplacement : vraiment dans les dunes ?</h2>
+<p>La magie d'une nuit dans le désert, c'est le silence et la vue sur les dunes au lever du soleil. Demandez à quelle distance se trouve le campement des grandes dunes de l'Erg Chebbi et comment on y arrive : en 4x4, à dromadaire ou en voiture sur une piste. Nous venons vous chercher au village de Merzouga et vous conduisons au campement en 4x4 ou à dromadaire, au choix.</p>
+<h2>2. Une salle de bain privée dans la tente</h2>
+<p>C'est la grande différence entre un campement standard et un campement de luxe : votre propre salle de bain avec douche chaude, lavabo et toilettes, et non un bloc commun à l'extérieur. Toutes les <a href="{camp}">tentes de notre campement</a> ont une salle de bain privée avec douche à l'italienne.</p>
+<h2>3. De vrais lits et du confort en toute saison</h2>
+<p>En hiver, les nuits peuvent descendre près de 0 °C, et en été elles restent chaudes. Vérifiez que les tentes ont de vrais lits avec un bon matelas, des couvertures épaisses et la climatisation. Nos tentes de luxe ont des lits king size et la climatisation réversible.</p>
+<h2>4. Dîner, petit-déjeuner et ambiance</h2>
+<p>Le dîner et le petit-déjeuner sont généralement inclus. Demandez où ils sont servis : sous une tente restaurant confortable ou en plein air, et ce qui se passe en cas de vent. Chez nous, les repas sont servis sous une tente restaurant climatisée face aux dunes, et la soirée se termine en musique autour du feu.</p>
+<h2>5. Les activités au départ du campement</h2>
+<p>Un bon campement est aussi la base de vos aventures : <a href="{act:camel-trek-sunset-merzouga}">dromadaire au coucher du soleil</a>, <a href="{act:quad-atv-merzouga}">quad</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:4x4-desert-tour-merzouga}">excursions en 4x4</a> et <a href="{act:stargazing-sahara}">nuits sous les étoiles</a>. Demandez si elles sont privées et si les guides sont de la région.</p>
+<h2>6. Transferts et accès</h2>
+<p>Merzouga est loin des grandes villes : demandez si le campement peut organiser votre transport. Nous proposons des <a href="{transfers}">transferts privés</a> depuis Errachidia, Ouarzazate, Marrakech, Fès et d'autres villes.</p>
+<h2>Les questions à poser avant de réserver</h2>
+<ul><li>Les photos sont-elles de vraies photos de ce campement ?</li><li>Chaque tente a-t-elle une salle de bain privée avec eau chaude ?</li><li>Y a-t-il chauffage ou climatisation ?</li><li>Qu'est-ce qui est inclus : dîner, petit-déjeuner, dromadaire, transferts ?</li><li>Combien de tentes y a-t-il, et le campement est-il intime ?</li></ul>
+<p>Vous voulez voir nos tentes et nos prix pour vos dates ? <a href="{contact}">Écrivez-nous</a>, nous répondons rapidement.</p>`,
+    },
     "best-time-to-visit-merzouga": {
       slug: "meilleure-periode-merzouga",
       title: "Quand partir à Merzouga et dans les dunes de l'Erg Chebbi ?",

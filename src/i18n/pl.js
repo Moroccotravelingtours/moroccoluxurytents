@@ -24,6 +24,7 @@ export default {
     faq: [["Jak dotrzeć do obozu?", "Odbieramy Cię z wioski Merzouga i zawozimy do obozu samochodem 4x4 lub na wielbłądzie. Organizujemy też prywatne transfery z lotnisk w Errachidii, Warzazacie, Marrakeszu, Fezie, Casablance i z każdego miasta w Maroku."], ["Kiedy najlepiej przyjechać?", "Od października do maja pogoda jest idealna. Latem w dzień jest gorąco, ale noce są cudowne – to także sezon tradycyjnych kąpieli piaskowych."], ["Czy mogę zarezerwować same atrakcje bez noclegu w obozie?", "Tak. Wszystkie nasze atrakcje – quady, buggy, 4x4, motocykle, wielbłądy – można zarezerwować osobno."], ["Jakie są ceny?", "Każdy pobyt jest prywatny i szyty na miarę, dlatego przygotowujemy indywidualną wycenę. Napisz do nas na WhatsApp, a szybko otrzymasz odpowiedź."]],
     ctaTitle: "Twoja noc na Saharze zaczyna się tutaj", ctaText: "Napisz do nas na WhatsApp lub wyślij zapytanie – nasz zespół odpowiada szybko.",
     galTitle: "Wnętrza naszego obozu", galText: "Prawdziwe zdjęcia naszych namiotów, łazienek i restauracji.", restTitle: "Nasz namiot-restauracja", restText: "Kolacja i śniadanie podawane są w klimatyzowanym namiocie-restauracji, urządzonym ręcznie rzeźbionymi meblami berberyjskimi, z oknami wychodzącymi na wydmy. Kuchnia marokańska przygotowywana codziennie przez naszych lokalnych kucharzy: harira, tadżin, kuskus, sałatki, owoce i herbata miętowa.",
+    actInfoTitle: "Warto wiedzieć przed rezerwacją", actInfo: ["Wszystkie atrakcje są prywatne: tylko Ty i Twoi towarzysze podróży, z lokalnym przewodnikiem z Merzougi, który zna wydmy Erg Chebbi na pamięć.", "Atrakcje zaczynają się w naszym luksusowym obozie w Merzoudze, więc można je połączyć z nocą na pustyni bez dodatkowych transferów.", "Od czerwca do września organizujemy atrakcje o wschodzie słońca lub późnym popołudniem, aby uniknąć upału; od października do maja są przyjemne o każdej porze dnia.", "Załóż zakryte buty, lekkie długie ubrania i okulary przeciwsłoneczne, a także zabierz chustę na słońce i piasek. Zimą przyda się wieczorem ciepła kurtka.", "Możesz połączyć kilka atrakcji w jeden dzień, na przykład buggy rano i przejażdżkę na wielbłądzie o zachodzie słońca. Napisz do nas na WhatsApp, a przygotujemy program i cenę."],
     duration: "Czas trwania", level: "Poziom", highlights: "Najważniejsze", related: "Inne atrakcje",
     actCta: "Zarezerwuj tę atrakcję", actCtaText: "Prywatna atrakcja – cena na zapytanie. Podaj datę i liczbę osób.",
     contactTitle: "Kontakt i rezerwacje", contactText: "Podaj nam swoje daty, liczbę osób i atrakcje, które Cię interesują. Wyślemy Ci indywidualną propozycję.",
@@ -269,6 +270,28 @@ export default {
   },
 
   posts: {
+    "how-to-choose-luxury-desert-camp-merzouga": {
+      slug: "jak-wybrac-luksusowy-oboz-merzouga",
+      title: "Jak wybrać luksusowy obóz na pustyni w Merzoudze",
+      desc: "Jak wybrać luksusowy obóz w Merzoudze: położenie wśród wydm, prywatna łazienka, łóżka, posiłki, komfort, transfery i pytania przed rezerwacją.",
+      intro: "Wokół wydm Erg Chebbi są dziesiątki obozów i na zdjęciach wszystkie wyglądają podobnie. Nasz zespół z Merzougi wyjaśnia, co naprawdę robi różnicę.",
+      body: `
+<h2>1. Położenie: naprawdę wśród wydm?</h2>
+<p>Magia nocy na pustyni to cisza i widok wydm o wschodzie słońca. Zapytaj, jak daleko obóz leży od wysokich wydm Erg Chebbi i jak się tam dociera: samochodem 4x4, na wielbłądzie czy autem po szutrowej drodze. My odbieramy Cię z wioski Merzouga i zawozimy do obozu samochodem 4x4 lub na wielbłądzie, jak wolisz.</p>
+<h2>2. Prywatna łazienka w namiocie</h2>
+<p>To największa różnica między zwykłym a luksusowym obozem: własna łazienka z ciepłym prysznicem, umywalką i toaletą, a nie wspólny blok sanitarny na zewnątrz. Wszystkie <a href="{camp}">namioty naszego obozu</a> mają prywatną łazienkę z prysznicem deszczownicą.</p>
+<h2>3. Prawdziwe łóżka i komfort o każdej porze roku</h2>
+<p>Zimą noce mogą być bliskie 0 °C, a latem pozostają ciepłe. Sprawdź, czy namioty mają prawdziwe łóżka z dobrym materacem, grube koce i klimatyzację. Nasze luksusowe namioty mają łóżka king size i klimatyzację na lato i zimę.</p>
+<h2>4. Kolacja, śniadanie i atmosfera</h2>
+<p>Kolacja i śniadanie są zwykle w cenie. Zapytaj, gdzie są podawane: w wygodnym namiocie restauracyjnym czy na zewnątrz, i co się dzieje, gdy wieje wiatr. U nas posiłki podajemy w klimatyzowanym namiocie restauracyjnym z widokiem na wydmy, a wieczór kończy się muzyką przy ognisku.</p>
+<h2>5. Atrakcje organizowane z obozu</h2>
+<p>Dobry obóz to także baza Twoich przygód: <a href="{act:camel-trek-sunset-merzouga}">wielbłąd o zachodzie słońca</a>, <a href="{act:quad-atv-merzouga}">quady</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:4x4-desert-tour-merzouga}">wycieczki 4x4</a> i <a href="{act:stargazing-sahara}">noce pod gwiazdami</a>. Zapytaj, czy są prywatne i czy przewodnicy pochodzą z okolicy.</p>
+<h2>6. Transfery i dojazd</h2>
+<p>Merzouga leży daleko od dużych miast, więc zapytaj, czy obóz organizuje transport. My organizujemy <a href="{transfers}">prywatne transfery</a> z Errachidii, Warzazatu, Marrakeszu, Fezu i innych miast.</p>
+<h2>O co zapytać przed rezerwacją</h2>
+<ul><li>Czy zdjęcia są prawdziwymi zdjęciami tego obozu?</li><li>Czy każdy namiot ma prywatną łazienkę z ciepłą wodą?</li><li>Czy jest ogrzewanie lub klimatyzacja?</li><li>Co jest w cenie: kolacja, śniadanie, wielbłąd, transfery?</li><li>Ile jest namiotów i jak prywatny jest obóz?</li></ul>
+<p>Chcesz zobaczyć nasze namioty i ceny na swoje daty? <a href="{contact}">Napisz do nas</a>, odpowiemy szybko.</p>`,
+    },
     "best-time-to-visit-merzouga": {
       slug: "kiedy-jechac-do-merzougi",
       title: "Kiedy jechać do Merzougi i na wydmy Erg Chebbi?",

@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { config, photos, activities, tents, packages, transfers, gallery } from "./data.js";
+import { activitySlugsEs, config, photos, activities, tents, packages, transfers, gallery } from "./data.js";
 import { posts } from "./blog.js";
 import { privacyText } from "./privacy-text.js";
 import { COLLAB } from "./collab-text.js";
@@ -55,6 +55,7 @@ const T = {
     faq: [["How do I get to the camp?", "We pick you up in Merzouga village and take you to the camp by 4x4 or on a camel. We also organise private transfers from the airports of Errachidia, Ouarzazate, Marrakech, Fes, Casablanca and any city in Morocco."], ["When is the best time to visit?", "From October to May the weather is perfect. Summer is hot during the day but the nights are wonderful, and it is the season of the traditional sand bath."], ["Can I book only activities without sleeping at the camp?", "Yes. All our activities — quads, buggies, 4x4, motorbikes, camels — can be booked separately."], ["What are your prices?", "Every stay is private and tailor-made, so we prepare a personalised quote. Write to us on WhatsApp and you will receive an answer quickly."]],
     ctaTitle: "Your night in the Sahara starts here", ctaText: "Write to us on WhatsApp or send your request — our team answers quickly.",
     galTitle: "Inside our camp", galText: "Real photos of our tents, bathrooms and restaurant.", restTitle: "Our restaurant tent", restText: "Dinner and breakfast are served in our air-conditioned restaurant tent, decorated with hand-carved Berber furniture and windows facing the dunes. Moroccan cuisine prepared every day by our local cooks: harira, tagines, couscous, salads, fruit and mint tea.",
+    actInfoTitle: "Good to know before you book", actInfo: ["Every activity is private: only you and your travel companions, with a local guide from Merzouga who knows the dunes of Erg Chebbi by heart.", "Activities start from our luxury camp in Merzouga, so you can combine them with your night in the desert without extra transfers.", "From June to September we plan outdoor activities at sunrise or late afternoon to avoid the heat; from October to May they are pleasant at any time of day.", "Wear closed shoes, light long clothes and sunglasses, and bring a scarf against the sun and the sand. In winter, add a warm jacket for the evening.", "You can combine several activities in one day, for example a buggy ride in the morning and a camel trek at sunset. Write to us on WhatsApp and we will prepare your programme and price."],
     duration: "Duration", level: "Level", highlights: "Highlights", related: "More activities",
     actCta: "Book this activity", actCtaText: "Private activity — price on request. Tell us your date and number of people.",
     contactTitle: "Contact & booking", contactText: "Tell us your dates, the number of guests and the activities you like. We will send you a personalised proposal.",
@@ -95,6 +96,7 @@ const T = {
     faq: [["¿Cómo llego al campamento?", "Te recogemos en el pueblo de Merzouga y te llevamos al campamento en 4x4 o en dromedario. También organizamos traslados privados desde los aeropuertos de Errachidia, Ouarzazate, Marrakech, Fez, Casablanca y cualquier ciudad de Marruecos."], ["¿Cuál es la mejor época para ir?", "De octubre a mayo el clima es perfecto. En verano hace calor de día pero las noches son maravillosas, y es la temporada del baño de arena tradicional."], ["¿Puedo reservar solo actividades sin dormir en el campamento?", "Sí. Todas nuestras actividades —quads, buggies, 4x4, motos, dromedarios— se pueden reservar por separado."], ["¿Cuáles son vuestros precios?", "Cada estancia es privada y a medida, por eso preparamos un presupuesto personalizado. Escríbenos por WhatsApp y te respondemos enseguida."]],
     ctaTitle: "Tu noche en el Sáhara empieza aquí", ctaText: "Escríbenos por WhatsApp o envía tu solicitud: nuestro equipo responde rápido.",
     galTitle: "Dentro de nuestro campamento", galText: "Fotos reales de nuestras jaimas, baños y restaurante.", restTitle: "Nuestra jaima restaurante", restText: "La cena y el desayuno se sirven en nuestra jaima restaurante con aire acondicionado, decorada con muebles bereberes tallados a mano y ventanas frente a las dunas. Cocina marroquí preparada cada día por nuestros cocineros locales: harira, tajines, cuscús, ensaladas, fruta y té a la menta.",
+    actInfoTitle: "Información útil antes de reservar", actInfo: ["Todas las actividades son privadas: solo tú y tus acompañantes, con un guía local de Merzouga que conoce de memoria las dunas de Erg Chebbi.", "Las actividades salen de nuestro campamento de lujo en Merzouga, así que puedes combinarlas con tu noche en el desierto sin traslados extra.", "De junio a septiembre organizamos las actividades al amanecer o al final de la tarde para evitar el calor; de octubre a mayo se disfrutan a cualquier hora.", "Lleva calzado cerrado, ropa larga y ligera y gafas de sol, y un pañuelo contra el sol y la arena. En invierno, añade una chaqueta de abrigo para la noche.", "Puedes combinar varias actividades en un mismo día, por ejemplo un buggy por la mañana y un paseo en dromedario al atardecer. Escríbenos por WhatsApp y te preparamos el programa y el precio."],
     duration: "Duración", level: "Nivel", highlights: "Lo más destacado", related: "Más actividades",
     actCta: "Reservar esta actividad", actCtaText: "Actividad privada, precio bajo petición. Dinos tu fecha y el número de personas.",
     contactTitle: "Contacto y reservas", contactText: "Dinos tus fechas, el número de personas y las actividades que te gustan. Te enviaremos una propuesta personalizada.",
@@ -121,8 +123,11 @@ const BASE = {
   es: { home: "/es/", camp: "/es/campamento/", acts: "/es/actividades/", contact: "/es/contacto/", transfers: "/es/traslados/", blog: "/es/blog/", privacy: "/es/privacidad/" },
   ...Object.fromEntries(Object.entries(TR).map(([k, v]) => [k, v.routes])),
 };
+// título SEO: añade el primer sufijo que quepa en 60 caracteres; si ninguno cabe, solo el nombre
+const fitTitle = (name, suffixes) => { for (const sx of suffixes) if ((name + sx).length <= 60) return name + sx; return name; };
+
 // slugs de actividades y artículos en cada idioma (en/es usan el slug inglés de siempre)
-activities.forEach(a => { a.slugs = { en: a.slug, es: a.slug }; });
+activities.forEach(a => { a.slugs = { en: a.slug, es: activitySlugsEs[a.slug] || a.slug }; });
 posts.forEach(p => { p.slugs = { en: p.slug, es: p.slugEs }; });
 const R = Object.fromEntries(LANGS.map(l => [l, {
   ...BASE[l],
@@ -222,6 +227,10 @@ const trackingTags = (lang) => trackingOn
 
 // ---------- layout ----------
 function layout({ lang, title, desc, key, body, schema, ogImage = "hero", noindex = false }) {
+  // SEO: Google corta los títulos hacia los 60 caracteres -> si es largo, se quita el nombre de la marca del final
+  if (title.length > 60) title = title.replace(/\s*[|–—-]\s*Morocco Luxury Tents$/, "").replace(/\s*[|–—-]\s*Merzouga$/, "");
+  // y las descripciones se cortan en una palabra completa, a 158 caracteres como máximo
+  if (desc && desc.length > 158) desc = desc.slice(0, 157).replace(/\s+\S*$/, "").replace(/[,;:]$/, "") + "…";
   const t = T[lang], r = R[lang];
   const pathname = key === "404" ? "/404.html" : pathFor(key, lang);
   const url = config.domain + pathname;
@@ -539,7 +548,7 @@ ${cta(lang)}`,
     const d = a[lang];
     const related = [1, 2, 3].map(k => activities[(idx + k) % activities.length]);
     add(r.act(a.slug), lang, `act:${a.slug}`, layout({
-      lang, title: d.title || `${d.name} | Merzouga — ${config.brand}`, desc: d.desc || `${d.short} ${t.actCtaText}`.slice(0, 160), key: `act:${a.slug}`, ogImage: a.photo,
+      lang, title: d.title || fitTitle(d.name, [" | Merzouga — " + config.brand, " | Merzouga"]), desc: d.desc || `${d.short} ${t.actCtaText}`.slice(0, 160), key: `act:${a.slug}`, ogImage: a.photo,
       schema: [{ "@context": "https://schema.org", "@type": "TouristTrip", name: d.name, description: d.short, touristType: d.level, itinerary: { "@type": "Place", name: "Erg Chebbi, Merzouga, Morocco" }, provider: { "@type": "Organization", name: config.brand, url: config.domain } },
         { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: t.nav.home, item: config.domain + r.home }, { "@type": "ListItem", position: 2, name: t.nav.acts, item: config.domain + r.acts }, { "@type": "ListItem", position: 3, name: d.name }] }],
       body: `${pageHero(a.photo, `<a href="${r.acts}">${t.nav.acts}</a> · Merzouga`, d.name, d.short)}
@@ -550,6 +559,7 @@ ${cta(lang)}`,
       ${d.body.map(p => `<p>${p}</p>`).join("")}
       <h2>${t.highlights}</h2>
       <ul class="checks">${d.highlights.map(h => `<li>${icon("check", 18)} ${h}</li>`).join("")}</ul>
+      ${t.actInfo ? `<h2>${t.actInfoTitle}</h2><ul class="info-list">${t.actInfo.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}
       ${a.gallery ? `<div class="gallery act-gal">${a.gallery.map((f, i) => `<a class="g-item" href="/images/${f}" target="_blank" rel="noopener"><img src="/images/${f}" alt="${esc(d.name)} ${i + 1}" loading="lazy" decoding="async"></a>`).join("")}</div>` : ""}
     </div>
     <aside class="book-box reveal">
@@ -589,7 +599,7 @@ ${cta(lang)}`,
     const d = p[lang];
     const others = posts.filter(x => x !== p).slice(0, 3);
     add(r.post(p), lang, `post:${p.slug}`, layout({
-      lang, title: `${d.title} | ${config.brand}`, desc: d.desc, key: `post:${p.slug}`, ogImage: p.photo,
+      lang, title: fitTitle(d.title, [" | " + config.brand]), desc: d.desc, key: `post:${p.slug}`, ogImage: p.photo,
       schema: [{ "@context": "https://schema.org", "@type": "BlogPosting", headline: d.title, description: d.desc, datePublished: p.date, dateModified: p.date, inLanguage: META[lang].hreflang, image: unsplash(photos[p.photo].unsplash, 1200), mainEntityOfPage: config.domain + r.post(p), author: { "@type": "Organization", name: config.brand }, publisher: { "@type": "Organization", name: config.brand, url: config.domain } },
         { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: t.nav.home, item: config.domain + r.home }, { "@type": "ListItem", position: 2, name: "Blog", item: config.domain + r.blog }, { "@type": "ListItem", position: 3, name: d.title }] }],
       body: `${pageHero(p.photo, `<a href="${r.blog}">Blog</a> · Merzouga`, d.title, d.intro)}

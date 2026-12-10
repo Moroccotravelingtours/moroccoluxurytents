@@ -24,6 +24,7 @@ export default {
     faq: [["Come si arriva al campo?", "Ti veniamo a prendere al villaggio di Merzouga e ti portiamo al campo in 4x4 o a dorso di cammello. Organizziamo anche trasferimenti privati dagli aeroporti di Errachidia, Ouarzazate, Marrakech, Fès, Casablanca e da qualsiasi città del Marocco."], ["Qual è il periodo migliore per venire?", "Da ottobre a maggio il clima è perfetto. In estate fa caldo di giorno ma le notti sono meravigliose, ed è la stagione del tradizionale bagno di sabbia."], ["Posso prenotare solo le attività senza dormire al campo?", "Sì. Tutte le nostre attività — quad, buggy, 4x4, moto, cammelli — si possono prenotare separatamente."], ["Quali sono i prezzi?", "Ogni soggiorno è privato e su misura, per questo prepariamo un preventivo personalizzato. Scrivici su WhatsApp e riceverai una risposta in poco tempo."]],
     ctaTitle: "La tua notte nel Sahara inizia qui", ctaText: "Scrivici su WhatsApp o invia la tua richiesta: il nostro staff risponde rapidamente.",
     galTitle: "Dentro il nostro campo", galText: "Foto reali delle nostre tende, dei bagni e del ristorante.", restTitle: "La nostra tenda ristorante", restText: "Cena e colazione sono servite nella nostra tenda ristorante climatizzata, arredata con mobili berberi intagliati a mano e finestre affacciate sulle dune. Cucina marocchina preparata ogni giorno dai nostri cuochi locali: harira, tajine, cuscus, insalate, frutta e tè alla menta.",
+    actInfoTitle: "Da sapere prima di prenotare", actInfo: ["Tutte le attività sono private: solo tu e i tuoi compagni di viaggio, con una guida locale di Merzouga che conosce a memoria le dune dell'Erg Chebbi.", "Le attività partono dal nostro campo tendato di lusso a Merzouga, quindi puoi abbinarle alla tua notte nel deserto senza trasferimenti in più.", "Da giugno a settembre organizziamo le attività all'alba o nel tardo pomeriggio per evitare il caldo; da ottobre a maggio sono piacevoli a qualsiasi ora.", "Indossa scarpe chiuse, abiti lunghi e leggeri e occhiali da sole, e porta un foulard contro il sole e la sabbia. In inverno aggiungi una giacca calda per la sera.", "Puoi combinare più attività nello stesso giorno, per esempio un giro in buggy al mattino e una passeggiata in cammello al tramonto. Scrivici su WhatsApp e ti prepariamo programma e prezzo."],
     duration: "Durata", level: "Livello", highlights: "Punti forti", related: "Altre attività",
     actCta: "Prenota questa attività", actCtaText: "Attività privata — prezzo su richiesta. Indicaci la data e il numero di persone.",
     contactTitle: "Contatti e prenotazioni", contactText: "Indicaci le tue date, il numero di persone e le attività che ti interessano. Ti invieremo una proposta personalizzata.",
@@ -269,6 +270,28 @@ export default {
   },
 
   posts: {
+    "how-to-choose-luxury-desert-camp-merzouga": {
+      slug: "come-scegliere-campo-tendato-di-lusso-merzouga",
+      title: "Come scegliere un campo tendato di lusso a Merzouga",
+      desc: "Come scegliere un campo tendato di lusso a Merzouga: posizione tra le dune, bagno privato, letti, cucina, comfort, trasferimenti e le domande da fare.",
+      intro: "Intorno alle dune dell'Erg Chebbi ci sono decine di campi tendati e in foto sembrano tutti uguali. Ecco cosa fa davvero la differenza, raccontato dal nostro team a Merzouga.",
+      body: `
+<h2>1. La posizione: davvero tra le dune?</h2>
+<p>La magia di una notte nel deserto è il silenzio e la vista delle dune all'alba. Chiedi quanto dista il campo dalle grandi dune dell'Erg Chebbi e come ci si arriva: in 4x4, in cammello o in auto su una pista. Noi ti veniamo a prendere nel villaggio di Merzouga e ti portiamo al campo in 4x4 o in cammello, come preferisci.</p>
+<h2>2. Il bagno privato dentro la tenda</h2>
+<p>È la grande differenza tra un campo standard e uno di lusso: un bagno tutto tuo con doccia calda, lavabo e WC, non un blocco comune all'esterno. Tutte le <a href="{camp}">tende del nostro campo</a> hanno il bagno privato con doccia a pioggia.</p>
+<h2>3. Letti veri e comfort in ogni stagione</h2>
+<p>In inverno le notti possono scendere vicino a 0 °C, in estate restano calde. Controlla che le tende abbiano letti veri con un buon materasso, coperte pesanti e climatizzazione. Le nostre tende di lusso hanno letti king size e aria condizionata per l'estate e l'inverno.</p>
+<h2>4. Cena, colazione e atmosfera</h2>
+<p>Cena e colazione di solito sono incluse. Chiedi dove vengono servite: in una comoda tenda ristorante o all'aperto, e cosa succede se c'è vento. Da noi i pasti si servono in una tenda ristorante climatizzata davanti alle dune, e la serata finisce con la musica intorno al fuoco.</p>
+<h2>5. Le attività dal campo</h2>
+<p>Un buon campo è anche la base delle tue avventure nel Sahara: <a href="{act:camel-trek-sunset-merzouga}">cammello al tramonto</a>, <a href="{act:quad-atv-merzouga}">quad</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:4x4-desert-tour-merzouga}">escursioni in 4x4</a> e <a href="{act:stargazing-sahara}">notti sotto le stelle</a>. Chiedi se sono private e se le guide sono del posto.</p>
+<h2>6. Trasferimenti e come arrivare</h2>
+<p>Merzouga è lontana dalle grandi città, quindi chiedi se il campo organizza il trasporto. Noi offriamo <a href="{transfers}">trasferimenti privati</a> da Errachidia, Ouarzazate, Marrakech, Fes e altre città.</p>
+<h2>Le domande da fare prima di prenotare</h2>
+<ul><li>Le foto sono foto vere di questo campo?</li><li>Ogni tenda ha il bagno privato con acqua calda?</li><li>C'è riscaldamento o aria condizionata?</li><li>Cosa è incluso: cena, colazione, cammello, trasferimenti?</li><li>Quante tende ci sono e quanta privacy offre il campo?</li></ul>
+<p>Vuoi vedere le nostre tende e i prezzi per le tue date? <a href="{contact}">Scrivici</a>, ti rispondiamo in fretta.</p>`,
+    },
     "best-time-to-visit-merzouga": {
       slug: "periodo-migliore-merzouga",
       title: "Quando andare a Merzouga e sulle dune dell'Erg Chebbi",

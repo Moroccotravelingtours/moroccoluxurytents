@@ -24,6 +24,7 @@ export default {
     faq: [["Wie komme ich zum Camp?", "Wir holen Sie im Dorf Merzouga ab und bringen Sie mit dem 4x4 oder auf dem Kamel zum Camp. Außerdem organisieren wir private Transfers von den Flughäfen Errachidia, Ouarzazate, Marrakesch, Fès, Casablanca und aus jeder Stadt Marokkos."], ["Wann ist die beste Reisezeit?", "Von Oktober bis Mai ist das Wetter perfekt. Im Sommer ist es tagsüber heiß, aber die Nächte sind herrlich – und es ist die Zeit des traditionellen Sandbads."], ["Kann ich nur Aktivitäten buchen, ohne im Camp zu übernachten?", "Ja. Alle Aktivitäten – Quad, Buggy, 4x4, Motorrad, Kamel – können separat gebucht werden."], ["Was kostet ein Aufenthalt?", "Jeder Aufenthalt ist privat und individuell, deshalb erstellen wir ein persönliches Angebot. Schreiben Sie uns auf WhatsApp und Sie erhalten schnell eine Antwort."]],
     ctaTitle: "Ihre Nacht in der Sahara beginnt hier", ctaText: "Schreiben Sie uns auf WhatsApp oder senden Sie Ihre Anfrage – unser Team antwortet schnell.",
     galTitle: "Einblicke in unser Camp", galText: "Echte Fotos unserer Zelte, Bäder und unseres Restaurants.", restTitle: "Unser Restaurantzelt", restText: "Abendessen und Frühstück werden in unserem klimatisierten Restaurantzelt serviert, eingerichtet mit handgeschnitzten Berbermöbeln und Fenstern mit Blick auf die Dünen. Marokkanische Küche, täglich frisch von unseren lokalen Köchen: Harira, Tajine, Couscous, Salate, Obst und Minztee.",
+    actInfoTitle: "Gut zu wissen vor der Buchung", actInfo: ["Alle Aktivitäten sind privat: nur Sie und Ihre Mitreisenden, mit einem einheimischen Guide aus Merzouga, der die Dünen des Erg Chebbi in- und auswendig kennt.", "Die Aktivitäten starten an unserem Luxuscamp in Merzouga, so lassen sie sich ohne zusätzliche Transfers mit Ihrer Nacht in der Wüste verbinden.", "Von Juni bis September planen wir die Aktivitäten bei Sonnenaufgang oder am späten Nachmittag, um der Hitze auszuweichen; von Oktober bis Mai sind sie zu jeder Tageszeit angenehm.", "Tragen Sie geschlossene Schuhe, leichte lange Kleidung und eine Sonnenbrille und nehmen Sie ein Tuch gegen Sonne und Sand mit. Im Winter brauchen Sie abends eine warme Jacke.", "Sie können mehrere Aktivitäten an einem Tag kombinieren, zum Beispiel morgens eine Buggy-Tour und bei Sonnenuntergang einen Kamelritt. Schreiben Sie uns auf WhatsApp, und wir stellen Ihr Programm mit Preis zusammen."],
     duration: "Dauer", level: "Niveau", highlights: "Highlights", related: "Weitere Aktivitäten",
     actCta: "Diese Aktivität buchen", actCtaText: "Private Aktivität – Preis auf Anfrage. Nennen Sie uns Ihr Datum und die Personenzahl.",
     contactTitle: "Kontakt & Buchung", contactText: "Nennen Sie uns Ihre Reisedaten, die Anzahl der Gäste und die Aktivitäten, die Sie interessieren. Wir senden Ihnen ein persönliches Angebot.",
@@ -269,6 +270,28 @@ export default {
   },
 
   posts: {
+    "how-to-choose-luxury-desert-camp-merzouga": {
+      slug: "luxus-wuestencamp-merzouga-auswaehlen",
+      title: "So wählen Sie das richtige Luxus-Wüstencamp in Merzouga",
+      desc: "Luxus-Wüstencamp in Merzouga wählen: Lage in den Dünen, eigenes Bad, Betten, Essen, Klima, Transfers und die wichtigsten Fragen vor der Buchung.",
+      intro: "Rund um die Dünen des Erg Chebbi gibt es Dutzende Wüstencamps, und auf Fotos sehen sie alle gleich aus. Unser Team in Merzouga erklärt, worauf es wirklich ankommt.",
+      body: `
+<h2>1. Die Lage: wirklich in den Dünen?</h2>
+<p>Der Zauber einer Wüstennacht sind die Stille und der Blick auf die Dünen bei Sonnenaufgang. Fragen Sie, wie weit das Camp von den hohen Dünen des Erg Chebbi entfernt ist und wie man dorthin kommt: im 4x4, auf dem Kamel oder mit dem Auto über eine Piste. Wir holen Sie im Dorf Merzouga ab und bringen Sie nach Wunsch im 4x4 oder auf dem Kamel ins Camp.</p>
+<h2>2. Ein eigenes Bad im Zelt</h2>
+<p>Das ist der große Unterschied zwischen einem Standard- und einem Luxuscamp: ein eigenes Bad mit warmer Dusche, Waschbecken und WC statt eines gemeinsamen Sanitärblocks draußen. Alle <a href="{camp}">Zelte unseres Camps</a> haben ein eigenes Bad mit Regendusche.</p>
+<h2>3. Echte Betten und Komfort zu jeder Jahreszeit</h2>
+<p>Im Winter können die Nächte bis nahe 0 °C abkühlen, im Sommer bleiben sie warm. Achten Sie auf echte Betten mit guter Matratze, dicke Decken und eine Klimaanlage. Unsere Luxuszelte haben Kingsize-Betten und eine Klimaanlage für Sommer und Winter.</p>
+<h2>4. Abendessen, Frühstück und Atmosphäre</h2>
+<p>Abendessen und Frühstück sind meist inklusive. Fragen Sie, wo sie serviert werden: in einem bequemen Restaurantzelt oder im Freien, und was bei Wind passiert. Bei uns gibt es die Mahlzeiten in einem klimatisierten Restaurantzelt mit Blick auf die Dünen, und der Abend endet mit Musik am Feuer.</p>
+<h2>5. Aktivitäten direkt ab dem Camp</h2>
+<p>Ein gutes Camp ist auch der Ausgangspunkt für Ihre Abenteuer: <a href="{act:camel-trek-sunset-merzouga}">Kamelritt bei Sonnenuntergang</a>, <a href="{act:quad-atv-merzouga}">Quad fahren</a>, <a href="{act:buggy-merzouga}">Buggy-Touren</a>, <a href="{act:4x4-desert-tour-merzouga}">4x4-Ausflüge</a> und <a href="{act:stargazing-sahara}">Sternennächte</a>. Fragen Sie, ob sie privat sind und ob die Guides aus der Region kommen.</p>
+<h2>6. Transfers und Anreise</h2>
+<p>Merzouga liegt weit von den großen Städten entfernt. Fragen Sie deshalb, ob das Camp Ihre Anreise organisiert. Wir bieten <a href="{transfers}">private Transfers</a> ab Errachidia, Ouarzazate, Marrakesch, Fès und weiteren Städten.</p>
+<h2>Fragen vor der Buchung</h2>
+<ul><li>Sind die Fotos echte Fotos dieses Camps?</li><li>Hat jedes Zelt ein eigenes Bad mit warmem Wasser?</li><li>Gibt es Heizung oder Klimaanlage?</li><li>Was ist inklusive: Abendessen, Frühstück, Kamelritt, Transfers?</li><li>Wie viele Zelte gibt es, und wie privat ist das Camp?</li></ul>
+<p>Möchten Sie unsere Zelte und Preise für Ihre Reisedaten sehen? <a href="{contact}">Schreiben Sie uns</a>, wir antworten schnell.</p>`,
+    },
     "best-time-to-visit-merzouga": {
       slug: "beste-reisezeit-merzouga",
       title: "Beste Reisezeit für Merzouga und die Dünen des Erg Chebbi",

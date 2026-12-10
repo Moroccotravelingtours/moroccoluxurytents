@@ -519,3 +519,6 @@ export const transfers = {
     note: "Tiempos aproximados. Los trayectos largos se pueden dividir en un tour privado de 2 o 3 días con noche en el camino.",
   },
 };
+
+// Slugs de las actividades en español (las URLs antiguas en inglés redirigen con 301 en netlify.toml)
+export const activitySlugsEs = {"quad-atv-merzouga": "quad-merzouga", "4x4-desert-tour-merzouga": "tour-4x4-desierto-merzouga", "enduro-motorbike-merzouga": "moto-enduro-merzouga", "camel-trek-sunset-merzouga": "paseo-dromedario-atardecer-merzouga", "sandboarding-merzouga": "sandboard-merzouga", "stargazing-sahara": "observacion-estrellas-sahara", "private-dinner-dunes": "cena-privada-dunas", "gnawa-music-khamlia": "musica-gnawa-khamlia", "nomad-family-visit": "visita-familia-nomada", "fossils-minerals-tour": "tour-fosiles-minerales", "sand-bath-merzouga": "bano-de-arena-merzouga", "rissani-market-tour": "mercado-rissani", "sunrise-photography-tour": "fotografia-amanecer-merzouga"};

@@ -264,3 +264,7 @@ p+p{margin-top:1em}
 .g-item:hover img{transform:scale(1.05)}
 @media (max-width:720px){.gallery{grid-template-columns:1fr 1fr;gap:.6rem}}
 .act-gal{grid-template-columns:1fr 1fr;margin-top:2.4rem}
+
+/* "Información útil" en las páginas de actividad */
+.info-list{margin:.6rem 0 1.4rem 1.2rem}
+.info-list li{margin:.45rem 0;line-height:1.6}

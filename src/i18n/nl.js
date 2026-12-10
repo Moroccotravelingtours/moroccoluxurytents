@@ -24,6 +24,7 @@ export default {
     faq: [["Hoe kom ik bij het kamp?", "We halen u op in het dorp Merzouga en brengen u per 4x4 of op een kameel naar het kamp. We regelen ook privétransfers vanaf de luchthavens van Errachidia, Ouarzazate, Marrakech, Fez, Casablanca en vanuit elke stad in Marokko."], ["Wat is de beste reisperiode?", "Van oktober tot mei is het weer perfect. In de zomer is het overdag heet, maar de nachten zijn heerlijk – en dan is het ook het seizoen van het traditionele zandbad."], ["Kan ik alleen activiteiten boeken zonder in het kamp te overnachten?", "Ja. Al onze activiteiten – quad, buggy, 4x4, motor, kameel – kunnen los geboekt worden."], ["Wat zijn de prijzen?", "Elk verblijf is privé en op maat, daarom maken we een persoonlijke offerte. Stuur ons een WhatsApp en u krijgt snel antwoord."]],
     ctaTitle: "Uw nacht in de Sahara begint hier", ctaText: "Stuur ons een WhatsApp of verstuur uw aanvraag – ons team antwoordt snel.",
     galTitle: "Binnen in ons kamp", galText: "Echte foto's van onze tenten, badkamers en restaurant.", restTitle: "Onze restauranttent", restText: "Diner en ontbijt worden geserveerd in onze restauranttent met airconditioning, ingericht met handgesneden Berbermeubels en ramen met uitzicht op de duinen. Marokkaanse keuken, dagelijks bereid door onze lokale koks: harira, tajine, couscous, salades, fruit en muntthee.",
+    actInfoTitle: "Goed om te weten voor je boekt", actInfo: ["Alle activiteiten zijn privé: alleen jij en je reisgenoten, met een lokale gids uit Merzouga die de duinen van Erg Chebbi op zijn duimpje kent.", "De activiteiten vertrekken vanuit ons luxe kamp in Merzouga, zodat je ze zonder extra transfers kunt combineren met je nacht in de woestijn.", "Van juni tot september plannen we de activiteiten bij zonsopgang of laat in de middag om de hitte te vermijden; van oktober tot mei zijn ze op elk moment van de dag aangenaam.", "Draag dichte schoenen, lichte lange kleding en een zonnebril, en neem een sjaal mee tegen zon en zand. In de winter heb je 's avonds een warme jas nodig.", "Je kunt meerdere activiteiten op één dag combineren, bijvoorbeeld 's ochtends een buggytocht en bij zonsondergang een kameeltocht. Stuur ons een bericht via WhatsApp en we stellen je programma en prijs samen."],
     duration: "Duur", level: "Niveau", highlights: "Hoogtepunten", related: "Meer activiteiten",
     actCta: "Boek deze activiteit", actCtaText: "Privéactiviteit – prijs op aanvraag. Laat ons uw datum en het aantal personen weten.",
     contactTitle: "Contact & boeken", contactText: "Laat ons uw data, het aantal gasten en de activiteiten die u leuk vindt weten. Wij sturen u een persoonlijk voorstel.",
@@ -269,6 +270,28 @@ export default {
   },
 
   posts: {
+    "how-to-choose-luxury-desert-camp-merzouga": {
+      slug: "luxe-woestijnkamp-merzouga-kiezen",
+      title: "Zo kies je het juiste luxe woestijnkamp in Merzouga",
+      desc: "Een luxe woestijnkamp in Merzouga kiezen: ligging in de duinen, eigen badkamer, bedden, eten, comfort, transfers en de vragen die je vooraf stelt.",
+      intro: "Rond de duinen van Erg Chebbi liggen tientallen woestijnkampen, en op foto's lijken ze allemaal op elkaar. Ons team in Merzouga legt uit wat echt het verschil maakt.",
+      body: `
+<h2>1. De ligging: echt tussen de duinen?</h2>
+<p>De magie van een nacht in de woestijn is de stilte en het uitzicht op de duinen bij zonsopgang. Vraag hoe ver het kamp van de hoge duinen van Erg Chebbi ligt en hoe je er komt: met een 4x4, op een kameel of met de auto over een piste. Wij halen je op in het dorp Merzouga en brengen je naar keuze met de 4x4 of op een kameel naar het kamp.</p>
+<h2>2. Een eigen badkamer in de tent</h2>
+<p>Dit is het grote verschil tussen een standaardkamp en een luxe kamp: een eigen badkamer met warme douche, wastafel en toilet, geen gedeeld sanitairblok buiten. Alle <a href="{camp}">tenten van ons kamp</a> hebben een eigen badkamer met regendouche.</p>
+<h2>3. Echte bedden en comfort in elk seizoen</h2>
+<p>In de winter kan het 's nachts bijna 0 °C worden, in de zomer blijft het warm. Controleer of de tenten echte bedden met een goed matras, dikke dekens en airconditioning hebben. Onze luxe tenten hebben kingsize bedden en airconditioning voor zomer en winter.</p>
+<h2>4. Diner, ontbijt en sfeer</h2>
+<p>Diner en ontbijt zijn meestal inbegrepen. Vraag waar ze worden geserveerd: in een comfortabele restauranttent of buiten, en wat er gebeurt als het waait. Bij ons eet je in een restauranttent met airconditioning en uitzicht op de duinen, en de avond eindigt met muziek bij het vuur.</p>
+<h2>5. Activiteiten vanuit het kamp</h2>
+<p>Een goed kamp is ook de uitvalsbasis voor je avonturen: <a href="{act:camel-trek-sunset-merzouga}">kameeltocht bij zonsondergang</a>, <a href="{act:quad-atv-merzouga}">quad rijden</a>, <a href="{act:buggy-merzouga}">buggytochten</a>, <a href="{act:4x4-desert-tour-merzouga}">4x4-tochten</a> en <a href="{act:stargazing-sahara}">sterrennachten</a>. Vraag of ze privé zijn en of de gidsen uit de streek komen.</p>
+<h2>6. Transfers en aankomst</h2>
+<p>Merzouga ligt ver van de grote steden, dus vraag of het kamp je vervoer regelt. Wij organiseren <a href="{transfers}">privétransfers</a> vanuit Errachidia, Ouarzazate, Marrakech, Fez en andere steden.</p>
+<h2>Vragen om te stellen voor je boekt</h2>
+<ul><li>Zijn de foto's echte foto's van dit kamp?</li><li>Heeft elke tent een eigen badkamer met warm water?</li><li>Is er verwarming of airconditioning?</li><li>Wat is inbegrepen: diner, ontbijt, kameeltocht, transfers?</li><li>Hoeveel tenten zijn er en hoe privé is het kamp?</li></ul>
+<p>Wil je onze tenten en prijzen voor jouw data zien? <a href="{contact}">Stuur ons een bericht</a>, we antwoorden snel.</p>`,
+    },
     "best-time-to-visit-merzouga": {
       slug: "beste-reistijd-merzouga",
       title: "Beste reistijd voor Merzouga en de duinen van Erg Chebbi",

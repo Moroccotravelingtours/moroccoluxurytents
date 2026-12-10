@@ -1,6 +1,54 @@
 // ARTÍCULOS DEL BLOG (inglés / español). Para añadir uno nuevo, copia un bloque.
 export const posts = [
   {
+    slug: "how-to-choose-luxury-desert-camp-merzouga",
+    slugEs: "como-elegir-campamento-de-lujo-merzouga",
+    photo: "tent1",
+    date: "2026-12-10",
+    en: {
+      title: "How to Choose a Luxury Desert Camp in Merzouga",
+      desc: "How to choose a luxury desert camp in Merzouga: location in the dunes, private bathroom, beds, food, heating, transfers and the questions to ask before you book.",
+      intro: "There are dozens of desert camps around the Erg Chebbi dunes, and on photos they all look alike. Here is what really makes the difference, explained by our team in Merzouga.",
+      body: `
+<h2>1. Location: really in the dunes?</h2>
+<p>The magic of a desert night is the silence and the view of the dunes at sunrise. Ask how far the camp is from the high dunes of Erg Chebbi and how you get there: by 4x4, on a camel, or simply by car on a track. We pick you up in Merzouga village and take you to our camp by 4x4 or on a camel, as you prefer.</p>
+<h2>2. A private bathroom inside the tent</h2>
+<p>This is the biggest difference between a standard camp and a luxury camp. In a luxury tent you should have your own bathroom with hot shower, washbasin and flush toilet, not a shared block outside. All the <a href="/luxury-camp/">tents of our camp</a> have a private bathroom with rain shower.</p>
+<h2>3. Real beds and comfort in every season</h2>
+<p>Desert nights can drop close to 0 °C in winter and stay warm in summer. Check that the tents have real beds with good mattresses, thick blankets and climate control. Our luxury tents have king-size beds and air conditioning for summer and winter.</p>
+<h2>4. Dinner, breakfast and atmosphere</h2>
+<p>Dinner and breakfast are usually included. Ask where they are served: in a comfortable restaurant tent or outside, and what happens if it is windy. In our camp, meals are served in an air-conditioned restaurant tent facing the dunes, and the evening ends with music around the fire.</p>
+<h2>5. Activities organised from the camp</h2>
+<p>A good camp is also the base for your adventures in the Sahara: <a href="/activities/camel-trek-sunset-merzouga/">camel treks at sunset</a>, <a href="/activities/quad-atv-merzouga/">quad biking</a>, <a href="/activities/buggy-merzouga/">buggy rides</a>, <a href="/activities/4x4-desert-tour-merzouga/">4x4 tours</a> and <a href="/activities/stargazing-sahara/">stargazing nights</a>. Ask if they are private or shared, and if guides are local.</p>
+<h2>6. Transfers and how to arrive</h2>
+<p>Merzouga is far from the big cities, so ask if the camp can organise your transport. We arrange <a href="/airport-transfers/">private transfers</a> from Errachidia, Ouarzazate, Marrakech, Fes and other cities. Read also our guide on <a href="/blog/how-to-get-to-merzouga/">how to get to Merzouga</a>.</p>
+<h2>Questions to ask before you book</h2>
+<ul><li>Are the photos real photos of this camp?</li><li>Does every tent have a private bathroom with hot water?</li><li>Is there heating or air conditioning?</li><li>What is included: dinner, breakfast, camel ride, transfers?</li><li>How many tents are there, and how private is the camp?</li></ul>
+<p>Do you want to see our tents and prices for your dates? <a href="/contact/">Write to us</a> and we will reply quickly.</p>`,
+    },
+    es: {
+      title: "Cómo elegir un campamento de lujo en Merzouga",
+      desc: "Cómo elegir un campamento de lujo en Merzouga: ubicación en las dunas, baño privado, camas, comida, clima, traslados y qué preguntar antes de reservar.",
+      intro: "Alrededor de las dunas de Erg Chebbi hay decenas de campamentos y en las fotos todos se parecen. Te contamos qué marca de verdad la diferencia, desde nuestro equipo en Merzouga.",
+      body: `
+<h2>1. Ubicación: ¿de verdad entre las dunas?</h2>
+<p>La magia de una noche en el desierto es el silencio y la vista de las dunas al amanecer. Pregunta a qué distancia está el campamento de las grandes dunas de Erg Chebbi y cómo se llega: en 4x4, en dromedario o en coche por una pista. Nosotros te recogemos en el pueblo de Merzouga y te llevamos al campamento en 4x4 o en dromedario, como prefieras.</p>
+<h2>2. Baño privado dentro de la jaima</h2>
+<p>Es la gran diferencia entre un campamento estándar y uno de lujo. En una jaima de lujo debes tener tu propio baño con ducha caliente, lavabo e inodoro, no un bloque compartido fuera. Todas las <a href="/es/campamento/">jaimas de nuestro campamento</a> tienen baño privado con ducha de lluvia.</p>
+<h2>3. Camas de verdad y confort en cualquier estación</h2>
+<p>En invierno las noches pueden bajar cerca de 0 °C y en verano siguen siendo cálidas. Comprueba que las jaimas tienen camas de verdad con buen colchón, mantas gruesas y climatización. Nuestras jaimas de lujo tienen camas king size y aire acondicionado para verano e invierno.</p>
+<h2>4. Cena, desayuno y ambiente</h2>
+<p>La cena y el desayuno suelen estar incluidos. Pregunta dónde se sirven: en una jaima restaurante cómoda o al aire libre, y qué pasa si hay viento. En nuestro campamento se sirven en una jaima restaurante con aire acondicionado frente a las dunas, y la noche termina con música junto al fuego.</p>
+<h2>5. Actividades desde el campamento</h2>
+<p>Un buen campamento es también la base de tus aventuras en el Sáhara: <a href="/es/actividades/paseo-dromedario-atardecer-merzouga/">dromedario al atardecer</a>, <a href="/es/actividades/quad-merzouga/">quads</a>, <a href="/es/actividades/buggy-merzouga/">buggies</a>, <a href="/es/actividades/tour-4x4-desierto-merzouga/">tours en 4x4</a> y <a href="/es/actividades/observacion-estrellas-sahara/">noches de estrellas</a>. Pregunta si son privadas o compartidas y si los guías son de la zona.</p>
+<h2>6. Traslados y cómo llegar</h2>
+<p>Merzouga está lejos de las grandes ciudades, así que pregunta si el campamento organiza tu transporte. Nosotros organizamos <a href="/es/traslados/">traslados privados</a> desde Errachidia, Ouarzazate, Marrakech, Fez y otras ciudades. Lee también nuestra guía sobre <a href="/es/blog/como-llegar-a-merzouga/">cómo llegar a Merzouga</a>.</p>
+<h2>Qué preguntar antes de reservar</h2>
+<ul><li>¿Las fotos son reales, de este campamento?</li><li>¿Cada jaima tiene baño privado con agua caliente?</li><li>¿Hay calefacción o aire acondicionado?</li><li>¿Qué está incluido: cena, desayuno, dromedario, traslados?</li><li>¿Cuántas jaimas hay y cuánta privacidad tiene el campamento?</li></ul>
+<p>¿Quieres ver nuestras jaimas y precios para tus fechas? <a href="/es/contacto/">Escríbenos</a> y te respondemos rápido.</p>`,
+    },
+  },
+  {
     slug: "best-time-to-visit-merzouga",
     slugEs: "mejor-epoca-para-visitar-merzouga",
     photo: "camel",
@@ -27,13 +75,13 @@ export const posts = [
       intro: "Merzouga se puede visitar todo el año, pero cada estación ofrece un desierto diferente. Esta es nuestra guía local para elegir el momento perfecto para tu noche en el Sáhara.",
       body: `
 <h2>Primavera (marzo a mayo): la temporada favorita</h2>
-<p>Días cálidos, noches frescas y cielos despejados hacen de la primavera la época más popular para visitar Merzouga. Es perfecta para todas las actividades: <a href="/es/actividades/quad-atv-merzouga/">quads</a>, <a href="/es/actividades/buggy-merzouga/">buggies</a>, <a href="/es/actividades/camel-trek-sunset-merzouga/">dromedario al atardecer</a> y largos <a href="/es/actividades/4x4-desert-tour-merzouga/">tours en 4x4</a>. Después de un invierno lluvioso, el lago estacional Dayet Srji puede llenarse de agua y atraer flamencos. Reserva con tiempo: Semana Santa y mayo son temporada alta.</p>
+<p>Días cálidos, noches frescas y cielos despejados hacen de la primavera la época más popular para visitar Merzouga. Es perfecta para todas las actividades: <a href="/es/actividades/quad-merzouga/">quads</a>, <a href="/es/actividades/buggy-merzouga/">buggies</a>, <a href="/es/actividades/paseo-dromedario-atardecer-merzouga/">dromedario al atardecer</a> y largos <a href="/es/actividades/tour-4x4-desierto-merzouga/">tours en 4x4</a>. Después de un invierno lluvioso, el lago estacional Dayet Srji puede llenarse de agua y atraer flamencos. Reserva con tiempo: Semana Santa y mayo son temporada alta.</p>
 <h2>Otoño (octubre y noviembre): luz dorada y calma</h2>
-<p>El otoño es nuestro preferido. El calor del verano ya pasó, la luz es suave y dorada y el campamento está más tranquilo que en primavera. Las noches son frescas pero muy agradables junto al fuego, y el cielo es ideal para una <a href="/es/actividades/stargazing-sahara/">noche de estrellas</a>.</p>
+<p>El otoño es nuestro preferido. El calor del verano ya pasó, la luz es suave y dorada y el campamento está más tranquilo que en primavera. Las noches son frescas pero muy agradables junto al fuego, y el cielo es ideal para una <a href="/es/actividades/observacion-estrellas-sahara/">noche de estrellas</a>.</p>
 <h2>Invierno (diciembre a febrero): días de sol, noches frías</h2>
 <p>Los días de invierno en el Sáhara son soleados y suaves, a menudo de 18–20 °C, pero por la noche la temperatura puede bajar cerca de 0 °C. En una jaima de lujo con mantas gruesas y ducha caliente estarás cómodo, y el cielo estrellado es más nítido que nunca. Navidad y Fin de Año son muy solicitados: reserva con varias semanas de antelación.</p>
 <h2>Verano (junio a septiembre): días calurosos, noches mágicas</h2>
-<p>El verano es caluroso, con tardes de más de 40 °C. El secreto es vivir como los nómadas: actividades al amanecer y al atardecer, y descanso durante el día. Es también la temporada del famoso <a href="/es/actividades/sand-bath-merzouga/">baño de arena tradicional</a>, cuando muchas familias marroquíes vienen a Merzouga para este ritual ancestral.</p>
+<p>El verano es caluroso, con tardes de más de 40 °C. El secreto es vivir como los nómadas: actividades al amanecer y al atardecer, y descanso durante el día. Es también la temporada del famoso <a href="/es/actividades/bano-de-arena-merzouga/">baño de arena tradicional</a>, cuando muchas familias marroquíes vienen a Merzouga para este ritual ancestral.</p>
 <h2>Nuestro consejo</h2>
 <p>Para el mejor equilibrio entre clima y ambiente, elige <strong>de marzo a mayo</strong> o <strong>octubre y noviembre</strong>. Quédate al menos dos noches: la primera tarde para llegar y disfrutar del atardecer, y el segundo día completo para aventura y cultura. <a href="/es/contacto/">Dinos tus fechas</a> y te preparamos el programa perfecto.</p>`,
     },
@@ -75,7 +123,7 @@ export const posts = [
 <h2>En autobús</h2>
 <p>Supratours y CTM tienen autobuses a Merzouga desde Marrakech y Fez. Es la opción más barata, pero los trayectos son largos y tendrás menos flexibilidad. Si llegas en autobús, te recogemos en el pueblo de Merzouga.</p>
 <h2>Con tu propio coche</h2>
-<p>Las carreteras son buenas y están asfaltadas hasta Merzouga. El último tramo hasta el campamento es por la arena: deja tu coche seguro en Merzouga y te llevamos al campamento en <a href="/es/actividades/4x4-desert-tour-merzouga/">4x4</a> o en <a href="/es/actividades/camel-trek-sunset-merzouga/">dromedario</a>.</p>
+<p>Las carreteras son buenas y están asfaltadas hasta Merzouga. El último tramo hasta el campamento es por la arena: deja tu coche seguro en Merzouga y te llevamos al campamento en <a href="/es/actividades/tour-4x4-desierto-merzouga/">4x4</a> o en <a href="/es/actividades/paseo-dromedario-atardecer-merzouga/">dromedario</a>.</p>
 <h2>Nuestra recomendación</h2>
 <p>Para una experiencia de lujo, elige un <strong>conductor privado</strong> desde Marrakech o Fez, con paradas donde tú quieras. Organizamos traslados desde cualquier ciudad y aeropuerto de Marruecos: <a href="/es/contacto/">pídenos tu ruta a medida</a>.</p>`,
     },
@@ -107,15 +155,15 @@ export const posts = [
       intro: "Las dunas de Erg Chebbi son un patio de juegos natural para los amantes del motor. Pero ¿qué vehículo es el tuyo? Aquí tienes una comparación sencilla de nuestros guías locales.",
       body: `
 <h2>Quad (ATV): adrenalina pura</h2>
-<p>El <a href="/es/actividades/quad-atv-merzouga/">quad</a> es la opción más popular. Conduces solo (o con un pasajero), sientes el viento y subes las dunas con tus propias manos. Los quads automáticos son fáciles de aprender y nuestros guías adaptan la ruta a tu nivel. <strong>Ideal para:</strong> aventureros, grupos de amigos, viajeros solos.</p>
+<p>El <a href="/es/actividades/quad-merzouga/">quad</a> es la opción más popular. Conduces solo (o con un pasajero), sientes el viento y subes las dunas con tus propias manos. Los quads automáticos son fáciles de aprender y nuestros guías adaptan la ruta a tu nivel. <strong>Ideal para:</strong> aventureros, grupos de amigos, viajeros solos.</p>
 <h2>Buggy: comodidad y diversión juntos</h2>
 <p>El <a href="/es/actividades/buggy-merzouga/">buggy</a> es un pequeño coche todoterreno de 2 o 4 plazas, con jaula antivuelco y cinturones. Compartes la experiencia uno al lado del otro, es más seguro que un quad y más cómodo en rutas largas. <strong>Ideal para:</strong> parejas, familias con niños, primerizos.</p>
 <h2>Tour en 4x4: descubrir todo lo que rodea las dunas</h2>
-<p>El <a href="/es/actividades/4x4-desert-tour-merzouga/">tour en 4x4</a> no va de velocidad sino de descubrimiento: familias nómadas, música gnawa en Khamlia, el lago del desierto, el desierto negro, fósiles y antiguas minas. Tú te relajas mientras un conductor local experto te enseña el desierto. <strong>Ideal para:</strong> amantes de la cultura, fotógrafos, todo el mundo.</p>
+<p>El <a href="/es/actividades/tour-4x4-desierto-merzouga/">tour en 4x4</a> no va de velocidad sino de descubrimiento: familias nómadas, música gnawa en Khamlia, el lago del desierto, el desierto negro, fósiles y antiguas minas. Tú te relajas mientras un conductor local experto te enseña el desierto. <strong>Ideal para:</strong> amantes de la cultura, fotógrafos, todo el mundo.</p>
 <h2>Moto enduro: la sensación del Dakar</h2>
-<p>Para pilotos con experiencia, una <a href="/es/actividades/enduro-motorbike-merzouga/">moto enduro KTM</a> por arena y pistas es el reto definitivo: Merzouga es un destino legendario de los rallies. <strong>Ideal para:</strong> motoristas con experiencia en todoterreno.</p>
+<p>Para pilotos con experiencia, una <a href="/es/actividades/moto-enduro-merzouga/">moto enduro KTM</a> por arena y pistas es el reto definitivo: Merzouga es un destino legendario de los rallies. <strong>Ideal para:</strong> motoristas con experiencia en todoterreno.</p>
 <h2>¿Puedo combinarlos?</h2>
-<p>¡Claro! Un día perfecto puede empezar con un tour en 4x4 por la mañana, quad o buggy por la tarde y un <a href="/es/actividades/camel-trek-sunset-merzouga/">paseo en dromedario al atardecer</a> antes de la cena en el campamento. <a href="/es/actividades/">Mira todas nuestras actividades</a> o <a href="/es/contacto/">pídenos un programa a medida</a>.</p>`,
+<p>¡Claro! Un día perfecto puede empezar con un tour en 4x4 por la mañana, quad o buggy por la tarde y un <a href="/es/actividades/paseo-dromedario-atardecer-merzouga/">paseo en dromedario al atardecer</a> antes de la cena en el campamento. <a href="/es/actividades/">Mira todas nuestras actividades</a> o <a href="/es/contacto/">pídenos un programa a medida</a>.</p>`,
     },
   },
   {
@@ -154,7 +202,7 @@ export const posts = [
       intro: "Pasar una noche en el Sáhara es más fácil de lo que piensas, sobre todo en un campamento de lujo. Esta es nuestra lista sencilla, preparada por nuestro equipo en Merzouga.",
       body: `
 <h2>Lleva una bolsa pequeña</h2>
-<p>Deja la maleta grande en el coche o en el hotel y lleva una bolsa pequeña para una o dos noches. Así el traslado al campamento, en <a href="/es/actividades/4x4-desert-tour-merzouga/">4x4</a> o en <a href="/es/actividades/camel-trek-sunset-merzouga/">dromedario</a>, es mucho más fácil.</p>
+<p>Deja la maleta grande en el coche o en el hotel y lleva una bolsa pequeña para una o dos noches. Así el traslado al campamento, en <a href="/es/actividades/tour-4x4-desierto-merzouga/">4x4</a> o en <a href="/es/actividades/paseo-dromedario-atardecer-merzouga/">dromedario</a>, es mucho más fácil.</p>
 <h2>Ropa</h2>
 <ul>
 <li><strong>Ropa ligera y larga</strong> para el día: protege del sol y de la arena.</li>
@@ -169,7 +217,7 @@ export const posts = [
 <li>Tus medicamentos personales.</li>
 </ul>
 <h2>Para las fotos</h2>
-<p>Un móvil o cámara con las baterías cargadas y una batería externa. Protege la cámara de la arena con una bolsa de plástico cuando cambies de objetivo. Para las <a href="/es/actividades/stargazing-sahara/">estrellas</a>, un trípode pequeño marca la diferencia.</p>
+<p>Un móvil o cámara con las baterías cargadas y una batería externa. Protege la cámara de la arena con una bolsa de plástico cuando cambies de objetivo. Para las <a href="/es/actividades/observacion-estrellas-sahara/">estrellas</a>, un trípode pequeño marca la diferencia.</p>
 <h2>Lo que no necesitas</h2>
 <p>En una jaima de lujo tienes camas de verdad, toallas, mantas, productos de aseo y baño privado con ducha caliente. No necesitas saco de dormir ni equipo de camping: solo tú y tus ganas de descubrir. ¿Alguna pregunta? <a href="/es/contacto/">Escríbenos</a>.</p>`,
     },

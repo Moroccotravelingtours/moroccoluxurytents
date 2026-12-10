@@ -24,6 +24,7 @@ export default {
     faq: [["Como chego ao acampamento?", "Vamos buscá-lo à aldeia de Merzouga e levamo-lo ao acampamento de 4x4 ou de camelo. Também organizamos transferes privados a partir dos aeroportos de Errachidia, Ouarzazate, Marraquexe, Fez, Casablanca e de qualquer cidade de Marrocos."], ["Qual é a melhor época para visitar?", "De outubro a maio o clima é perfeito. No verão faz calor durante o dia, mas as noites são maravilhosas, e é a época do tradicional banho de areia."], ["Posso reservar só atividades sem dormir no acampamento?", "Sim. Todas as nossas atividades — moto-quatro, buggy, 4x4, mota, camelos — podem ser reservadas separadamente."], ["Quais são os vossos preços?", "Cada estadia é privada e à medida, por isso preparamos um orçamento personalizado. Fale connosco no WhatsApp e recebe uma resposta rapidamente."]],
     ctaTitle: "A sua noite no Saara começa aqui", ctaText: "Fale connosco no WhatsApp ou envie o seu pedido — a nossa equipa responde rapidamente.",
     galTitle: "Dentro do nosso acampamento", galText: "Fotografias reais das nossas tendas, casas de banho e restaurante.", restTitle: "A nossa tenda-restaurante", restText: "O jantar e o pequeno-almoço são servidos na nossa tenda-restaurante com ar condicionado, decorada com móveis berberes esculpidos à mão e janelas viradas para as dunas. Cozinha marroquina preparada todos os dias pelos nossos cozinheiros locais: harira, tajines, cuscuz, saladas, fruta e chá de menta.",
+    actInfoTitle: "Bom saber antes de reservar", actInfo: ["Todas as atividades são privadas: só você e os seus companheiros de viagem, com um guia local de Merzouga que conhece de cor as dunas de Erg Chebbi.", "As atividades partem do nosso acampamento de luxo em Merzouga, por isso pode combiná-las com a sua noite no deserto sem transferes extra.", "De junho a setembro organizamos as atividades ao nascer do sol ou ao fim da tarde para evitar o calor; de outubro a maio são agradáveis a qualquer hora.", "Use calçado fechado, roupa comprida e leve e óculos de sol, e leve um lenço contra o sol e a areia. No inverno, junte um casaco quente para a noite.", "Pode combinar várias atividades no mesmo dia, por exemplo um buggy de manhã e um passeio de camelo ao pôr do sol. Escreva-nos pelo WhatsApp e preparamos o seu programa e o preço."],
     duration: "Duração", level: "Nível", highlights: "Destaques", related: "Mais atividades",
     actCta: "Reservar esta atividade", actCtaText: "Atividade privada — preço sob consulta. Diga-nos a data e o número de pessoas.",
     contactTitle: "Contacto e reservas", contactText: "Diga-nos as suas datas, o número de pessoas e as atividades de que gosta. Enviamos-lhe uma proposta personalizada.",
@@ -269,6 +270,28 @@ export default {
   },
 
   posts: {
+    "how-to-choose-luxury-desert-camp-merzouga": {
+      slug: "como-escolher-acampamento-de-luxo-merzouga",
+      title: "Como escolher um acampamento de luxo em Merzouga",
+      desc: "Como escolher um acampamento de luxo em Merzouga: localização nas dunas, casa de banho privada, camas, refeições, conforto, transferes e o que perguntar.",
+      intro: "À volta das dunas de Erg Chebbi há dezenas de acampamentos e, nas fotos, parecem todos iguais. A nossa equipa em Merzouga explica o que faz realmente a diferença.",
+      body: `
+<h2>1. Localização: mesmo nas dunas?</h2>
+<p>A magia de uma noite no deserto é o silêncio e a vista das dunas ao nascer do sol. Pergunte a que distância fica o acampamento das grandes dunas de Erg Chebbi e como se chega: de 4x4, de camelo ou de carro por uma pista. Nós vamos buscá-lo à aldeia de Merzouga e levamo-lo ao acampamento de 4x4 ou de camelo, como preferir.</p>
+<h2>2. Casa de banho privada dentro da tenda</h2>
+<p>É a grande diferença entre um acampamento normal e um de luxo: uma casa de banho só sua, com duche quente, lavatório e sanita, e não um bloco partilhado lá fora. Todas as <a href="{camp}">tendas do nosso acampamento</a> têm casa de banho privada com duche de chuva.</p>
+<h2>3. Camas a sério e conforto em todas as estações</h2>
+<p>No inverno as noites podem descer perto de 0 °C e no verão continuam quentes. Confirme que as tendas têm camas a sério com bom colchão, cobertores grossos e climatização. As nossas tendas de luxo têm camas king size e ar condicionado para o verão e o inverno.</p>
+<h2>4. Jantar, pequeno-almoço e ambiente</h2>
+<p>O jantar e o pequeno-almoço costumam estar incluídos. Pergunte onde são servidos: numa tenda-restaurante confortável ou ao ar livre, e o que acontece se houver vento. No nosso acampamento as refeições são servidas numa tenda-restaurante com ar condicionado virada para as dunas, e a noite termina com música junto à fogueira.</p>
+<h2>5. Atividades a partir do acampamento</h2>
+<p>Um bom acampamento é também a base das suas aventuras: <a href="{act:camel-trek-sunset-merzouga}">camelo ao pôr do sol</a>, <a href="{act:quad-atv-merzouga}">moto-quatro</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:4x4-desert-tour-merzouga}">passeios de 4x4</a> e <a href="{act:stargazing-sahara}">noites de estrelas</a>. Pergunte se são privadas e se os guias são da região.</p>
+<h2>6. Transferes e como chegar</h2>
+<p>Merzouga fica longe das grandes cidades, por isso pergunte se o acampamento organiza o transporte. Nós organizamos <a href="{transfers}">transferes privados</a> a partir de Errachidia, Ouarzazate, Marraquexe, Fez e outras cidades.</p>
+<h2>O que perguntar antes de reservar</h2>
+<ul><li>As fotos são fotos reais deste acampamento?</li><li>Cada tenda tem casa de banho privada com água quente?</li><li>Há aquecimento ou ar condicionado?</li><li>O que está incluído: jantar, pequeno-almoço, camelo, transferes?</li><li>Quantas tendas há e quanta privacidade tem o acampamento?</li></ul>
+<p>Quer ver as nossas tendas e preços para as suas datas? <a href="{contact}">Escreva-nos</a> e respondemos depressa.</p>`,
+    },
     "best-time-to-visit-merzouga": {
       slug: "melhor-epoca-para-visitar-merzouga",
       title: "Melhor época para visitar Merzouga e as dunas de Erg Chebbi",

@@ -1,3 +1,83 @@
 [build]
   command = "node src/build.js"
   publish = "site"
+
+# Actividades en español: URLs antiguas (slug en inglés) -> URLs traducidas (dic. 2026)
+[[redirects]]
+  from = "/es/actividades/quad-atv-merzouga/"
+  to = "/es/actividades/quad-merzouga/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/4x4-desert-tour-merzouga/"
+  to = "/es/actividades/tour-4x4-desierto-merzouga/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/enduro-motorbike-merzouga/"
+  to = "/es/actividades/moto-enduro-merzouga/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/camel-trek-sunset-merzouga/"
+  to = "/es/actividades/paseo-dromedario-atardecer-merzouga/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/sandboarding-merzouga/"
+  to = "/es/actividades/sandboard-merzouga/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/stargazing-sahara/"
+  to = "/es/actividades/observacion-estrellas-sahara/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/private-dinner-dunes/"
+  to = "/es/actividades/cena-privada-dunas/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/gnawa-music-khamlia/"
+  to = "/es/actividades/musica-gnawa-khamlia/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/nomad-family-visit/"
+  to = "/es/actividades/visita-familia-nomada/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/fossils-minerals-tour/"
+  to = "/es/actividades/tour-fosiles-minerales/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/sand-bath-merzouga/"
+  to = "/es/actividades/bano-de-arena-merzouga/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/rissani-market-tour/"
+  to = "/es/actividades/mercado-rissani/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/actividades/sunrise-photography-tour/"
+  to = "/es/actividades/fotografia-amanecer-merzouga/"
+  status = 301
+  force = true
+
