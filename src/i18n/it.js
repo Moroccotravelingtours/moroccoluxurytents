@@ -270,6 +270,62 @@ export default {
   },
 
   posts: {
+    "things-to-do-in-merzouga": {
+      slug: "cosa-fare-a-merzouga",
+      title: "12 cose da fare a Merzouga e sulle dune dell'Erg Chebbi",
+      desc: "Cosa fare a Merzouga: cammello al tramonto, quad e buggy, tour in 4x4, sandboard, stelle, musica gnawa a Khamlia, nomadi e il mercato di Rissani.",
+      intro: "Merzouga è molto più di una notte tra le dune. Ecco le esperienze che consiglia il nostro team sul posto, dall'avventura alla cultura, per vivere uno o due giorni indimenticabili nel Sahara.",
+      body: `
+<h2>Avventura tra le dune</h2>
+<p><strong>1. Cammello al tramonto</strong>, il grande classico dell'Erg Chebbi (<a href="{act:camel-trek-sunset-merzouga}">la passeggiata</a>). <strong>2. Quad</strong> sulle dune, da un'ora al giro del tramonto (<a href="{act:quad-atv-merzouga}">quad a Merzouga</a>). <strong>3. Buggy</strong>, più sicuro e perfetto per coppie e famiglie (<a href="{act:buggy-merzouga}">buggy</a>). <strong>4. Sandboard</strong> giù dalle grandi dune (<a href="{act:sandboarding-merzouga}">sandboard</a>). <strong>5. Moto enduro</strong> per piloti esperti (<a href="{act:enduro-motorbike-merzouga}">enduro</a>).</p>
+<h2>Intorno alle dune in 4x4</h2>
+<p><strong>6. Tour privato in 4x4</strong> intorno all'Erg Chebbi: il lago stagionale Dayet Srji, il deserto nero, le vecchie miniere e gli accampamenti nomadi (<a href="{act:4x4-desert-tour-merzouga}">tour in 4x4</a>). <strong>7. Visita a una famiglia nomade</strong> con il tè sotto la tenda (<a href="{act:nomad-family-visit}">famiglia nomade</a>). <strong>8. Musica gnawa a Khamlia</strong>, il villaggio dei discendenti di musicisti dell'Africa occidentale (<a href="{act:gnawa-music-khamlia}">musica gnawa</a>).</p>
+<h2>Cultura e mercati</h2>
+<p><strong>9. Mercato e ksar di Rissani</strong>, l'antica città carovaniera con il souk delle spezie (<a href="{act:rissani-market-tour}">Rissani</a>). <strong>10. Fossili e minerali</strong> di Erfoud e della regione, famosi in tutto il mondo (<a href="{act:fossils-minerals-tour}">tour dei fossili</a>).</p>
+<h2>La magia della notte e dell'alba</h2>
+<p><strong>11. Le stelle</strong> sotto uno dei cieli più bui del Marocco (<a href="{act:stargazing-sahara}">notte di stelle</a>) o una <a href="{act:private-dinner-dunes}">cena privata tra le dune</a>. <strong>12. L'alba sulle dune</strong>, se vuoi con un fotografo (<a href="{act:sunrise-photography-tour}">tour fotografico all'alba</a>).</p>
+<h2>Quanti giorni?</h2>
+<p>Con una notte c'è tempo per il cammello e un breve giro in 4x4 al mattino. Con due notti ti godi una giornata intera di avventura e cultura senza fretta. Tutte le attività partono dal nostro <a href="{camp}">campo tendato di lusso</a>; scopri <a href="{acts}">tutte le attività</a>.</p>
+<h2>Organizza le tue giornate a Merzouga</h2>
+<ul><li>Mattina: 4x4, nomadi e Khamlia</li><li>Pomeriggio: riposo al campo, poi quad o buggy</li><li>Tramonto: cammello e tè sulle dune</li><li>Sera: cena, musica intorno al fuoco e stelle</li></ul>
+<p>Dicci le tue date e cosa ti piace: <a href="{contact}">scrivici</a> e ti prepariamo il programma.</p>`,
+    },
+    "merzouga-in-winter": {
+      slug: "merzouga-in-inverno",
+      title: "Merzouga in inverno: clima, cosa indossare e perché è magico",
+      desc: "Merzouga in inverno: temperature da dicembre a febbraio, notti fredde nel deserto, cosa mettere in valigia, Natale e Capodanno nel Sahara e come stare al caldo.",
+      intro: "Molti viaggiatori ci chiedono se il Sahara d'inverno è una buona idea. La nostra risposta è sì: giornate di sole, quasi niente mosche, stelle nitidissime e un deserto tranquillo. Basta sapere cosa aspettarsi.",
+      body: `
+<h2>Il clima d'inverno a Merzouga</h2>
+<p>Da dicembre a febbraio le giornate sono di solito soleggiate e miti, spesso intorno ai 18–20 °C nel primo pomeriggio. Dopo il tramonto la temperatura scende in fretta e di notte può avvicinarsi a 0 °C, a volte un po' meno. La pioggia è rara, ma in alcuni giorni il vento solleva la sabbia.</p>
+<h2>Perché l'inverno è una bella stagione</h2>
+<p>La luce è morbida e dorata tutto il giorno, perfetta per le foto. Il cielo è limpidissimo per <a href="{act:stargazing-sahara}">osservare le stelle</a>, e il <a href="{act:quad-atv-merzouga}">quad</a>, il <a href="{act:buggy-merzouga}">buggy</a> o il <a href="{act:4x4-desert-tour-merzouga}">tour in 4x4</a> sono piacevoli a qualsiasi ora, senza il caldo dell'estate.</p>
+<h2>Stare al caldo di notte</h2>
+<p>Scegli un campo in cui stare davvero comodo. Nelle nostre <a href="{camp}">tende di lusso</a> hai letti veri con coperte pesanti, bagno privato con doccia calda e aria condizionata che d'inverno riscalda. La cena si serve nella tenda ristorante e la serata continua intorno al fuoco.</p>
+<h2>Cosa mettere in valigia</h2>
+<p>Il segreto sono gli strati: giacca calda o piumino, pile, berretto e guanti per la sera e l'alba, scarpe chiuse comode e occhiali da sole. La lista completa è in <a href="{post:what-to-pack-sahara-desert-camp}">cosa portare per una notte nel deserto</a>.</p>
+<h2>Natale e Capodanno nel Sahara</h2>
+<p>Fine dicembre è il periodo più richiesto dell'inverno: molte famiglie e coppie festeggiano nel deserto. Se vuoi passare Natale o Capodanno a Merzouga, prenota con alcune settimane di anticipo.</p>
+<h2>In breve</h2>
+<ul><li>Giorni: soleggiati, intorno ai 18–20 °C</li><li>Notti: fredde, vicino a 0 °C</li><li>Ideale per: stelle, foto e attività a qualsiasi ora</li><li>Prenota presto per Natale e Capodanno</li></ul>
+<p>Vuoi passare una notte d'inverno nel Sahara? <a href="{contact}">Scrivici</a> con le tue date.</p>`,
+    },
+    "erg-chebbi-vs-erg-chigaga": {
+      slug: "erg-chebbi-o-erg-chigaga",
+      title: "Erg Chebbi o Erg Chigaga: quali dune del Sahara scegliere?",
+      desc: "Erg Chebbi (Merzouga) o Erg Chigaga (M'Hamid)? Confronto tra i due grandi mari di dune del Marocco: accesso, distanze, dune, campi tendati e attività.",
+      intro: "Il Marocco ha due grandi mari di dune del Sahara: l'Erg Chebbi vicino a Merzouga e l'Erg Chigaga oltre M'Hamid. Sono entrambi bellissimi, ma offrono un'esperienza diversa. Ecco un confronto onesto del nostro team.",
+      body: `
+<h2>Erg Chebbi (Merzouga)</h2>
+<p>L'Erg Chebbi è il mare di dune più famoso del Marocco, con dune dorate alte fino a circa 150 metri. Una strada asfaltata arriva fino al bordo delle dune, quindi si arriva comodamente in auto e poi al campo in 4x4 o in cammello. Intorno c'è molto da scoprire: famiglie nomadi, il villaggio gnawa di Khamlia, il mercato di Rissani e i fossili di Erfoud. Dista circa 9–10 ore di strada da Marrakech, circa 7 ore da Fes, o un'ora dall'aeroporto di Errachidia.</p>
+<h2>Erg Chigaga (M'Hamid)</h2>
+<p>L'Erg Chigaga è più selvaggio e isolato. Da M'Hamid El Ghizlane, alla fine della valle del Draa, servono circa due ore di pista in 4x4 per raggiungere le dune. Ci sono meno campi e meno persone, e la sensazione di isolamento è forte. Da Marrakech il viaggio è lungo e di solito si divide in due giorni.</p>
+<h2>Quale fa per te?</h2>
+<p>Scegli l'<strong>Erg Chebbi</strong> se vuoi le dune più alte, un accesso facile, campi di lusso confortevoli e tante attività: <a href="{act:camel-trek-sunset-merzouga}">cammelli</a>, <a href="{act:quad-atv-merzouga}">quad</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:4x4-desert-tour-merzouga}">4x4</a> e cultura. Si inserisce perfettamente in un itinerario tra Marrakech e Fes. Scegli l'<strong>Erg Chigaga</strong> se cerchi soprattutto l'isolamento e non ti pesano i lunghi tratti di pista. Leggi anche <a href="{post:how-to-get-to-merzouga}">come arrivare a Merzouga</a>.</p>
+<h2>Erg Chebbi o Erg Chigaga in breve</h2>
+<ul><li>Dune: Erg Chebbi più alte (fino a circa 150 m); Erg Chigaga vasto e selvaggio</li><li>Accesso: Erg Chebbi su strada asfaltata; Erg Chigaga a circa 2 ore di pista da M'Hamid</li><li>Attività: molte all'Erg Chebbi; meno all'Erg Chigaga</li><li>Aeroporti: Errachidia a un'ora da Merzouga; Zagora e Ouarzazate per l'Erg Chigaga</li></ul>
+<p>Il nostro campo è tra le dune dell'Erg Chebbi. <a href="{contact}">Scrivici</a> e organizziamo la tua notte nel Sahara.</p>`,
+    },
     "how-to-choose-luxury-desert-camp-merzouga": {
       slug: "come-scegliere-campo-tendato-di-lusso-merzouga",
       title: "Come scegliere un campo tendato di lusso a Merzouga",

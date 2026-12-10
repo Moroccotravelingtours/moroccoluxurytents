@@ -270,6 +270,62 @@ export default {
   },
 
   posts: {
+    "things-to-do-in-merzouga": {
+      slug: "co-robic-w-merzoudze",
+      title: "12 rzeczy, które warto zrobić w Merzoudze i na wydmach Erg Chebbi",
+      desc: "Co robić w Merzoudze: wielbłąd o zachodzie słońca, quady i buggy, wycieczka 4x4, sandboard, gwiazdy, muzyka gnawa w Khamlii, nomadzi i targ w Rissani.",
+      intro: "Merzouga to coś więcej niż jedna noc na wydmach. Oto atrakcje, które poleca nasz zespół na miejscu, od przygody po kulturę, na jeden lub dwa niezapomniane dni na Saharze.",
+      body: `
+<h2>Przygoda na wydmach</h2>
+<p><strong>1. Wielbłąd o zachodzie słońca</strong>, klasyka Erg Chebbi (<a href="{act:camel-trek-sunset-merzouga}">przejażdżka</a>). <strong>2. Quady</strong> na wydmach, od godziny do przejażdżki o zachodzie (<a href="{act:quad-atv-merzouga}">quady w Merzoudze</a>). <strong>3. Buggy</strong>, bezpieczniejsze, idealne dla par i rodzin (<a href="{act:buggy-merzouga}">buggy</a>). <strong>4. Sandboard</strong> na wielkich wydmach (<a href="{act:sandboarding-merzouga}">sandboard</a>). <strong>5. Motocykl enduro</strong> dla doświadczonych (<a href="{act:enduro-motorbike-merzouga}">enduro</a>).</p>
+<h2>Wokół wydm samochodem 4x4</h2>
+<p><strong>6. Prywatna wycieczka 4x4</strong> wokół Erg Chebbi: sezonowe jezioro Dayet Srji, czarna pustynia, stare kopalnie i obozy nomadów (<a href="{act:4x4-desert-tour-merzouga}">wycieczka 4x4</a>). <strong>7. Wizyta u rodziny nomadów</strong> i herbata w namiocie (<a href="{act:nomad-family-visit}">rodzina nomadów</a>). <strong>8. Muzyka gnawa w Khamlii</strong>, wiosce potomków muzyków z Afryki Zachodniej (<a href="{act:gnawa-music-khamlia}">muzyka gnawa</a>).</p>
+<h2>Kultura i targi</h2>
+<p><strong>9. Targ i ksar w Rissani</strong>, dawne miasto karawan z sukiem przypraw (<a href="{act:rissani-market-tour}">Rissani</a>). <strong>10. Skamieniałości i minerały</strong> z Erfoud i okolic, znane na całym świecie (<a href="{act:fossils-minerals-tour}">wycieczka</a>).</p>
+<h2>Magia nocy i świtu</h2>
+<p><strong>11. Obserwacja gwiazd</strong> pod jednym z najciemniejszych niebios Maroka (<a href="{act:stargazing-sahara}">noc pod gwiazdami</a>) albo <a href="{act:private-dinner-dunes}">prywatna kolacja na wydmach</a>. <strong>12. Wschód słońca na wydmach</strong>, jeśli chcesz z fotografem (<a href="{act:sunrise-photography-tour}">wycieczka fotograficzna</a>).</p>
+<h2>Ile dni?</h2>
+<p>Przy jednej nocy jest czas na wielbłąda i krótką przejażdżkę 4x4 rano. Dwie noce to cały dzień przygody i kultury bez pośpiechu. Wszystkie atrakcje zaczynają się w naszym <a href="{camp}">luksusowym obozie</a>; zobacz <a href="{acts}">wszystkie atrakcje</a>.</p>
+<h2>Jak zaplanować dni w Merzoudze</h2>
+<ul><li>Rano: 4x4, nomadzi i Khamlia</li><li>Po południu: odpoczynek w obozie, potem quad lub buggy</li><li>Zachód słońca: wielbłąd i herbata na wydmach</li><li>Wieczór: kolacja, muzyka przy ognisku i gwiazdy</li></ul>
+<p>Podaj nam daty i to, co lubisz: <a href="{contact}">napisz do nas</a>, a przygotujemy program.</p>`,
+    },
+    "merzouga-in-winter": {
+      slug: "merzouga-zima",
+      title: "Merzouga zimą: pogoda, w co się ubrać i dlaczego jest magicznie",
+      desc: "Merzouga zimą: temperatury od grudnia do lutego, zimne noce na pustyni, co spakować, Boże Narodzenie i Sylwester na Saharze i jak nie zmarznąć.",
+      intro: "Wielu podróżnych pyta nas, czy zimą warto jechać na Saharę. Nasza odpowiedź brzmi: tak! Słoneczne dni, prawie bez much, krystaliczne gwiazdy i spokojna pustynia. Trzeba tylko wiedzieć, czego się spodziewać.",
+      body: `
+<h2>Zimowa pogoda w Merzoudze</h2>
+<p>Od grudnia do lutego dni są zwykle słoneczne i łagodne, wczesnym popołudniem często około 18–20 °C. Po zachodzie słońca szybko się ochładza, a noce mogą być bliskie 0 °C, czasem nieco poniżej. Deszcz jest rzadki, ale w niektóre dni wiatr podrywa piasek.</p>
+<h2>Dlaczego zima to świetna pora</h2>
+<p>Światło przez cały dzień jest miękkie i złote, idealne do zdjęć. Niebo jest najczystsze na <a href="{act:stargazing-sahara}">obserwację gwiazd</a>, a <a href="{act:quad-atv-merzouga}">quady</a>, <a href="{act:buggy-merzouga}">buggy</a> czy <a href="{act:4x4-desert-tour-merzouga}">wycieczka 4x4</a> są przyjemne o każdej porze, bez letniego upału.</p>
+<h2>Ciepło w nocy</h2>
+<p>Wybierz obóz, w którym będzie Ci naprawdę wygodnie. W naszych <a href="{camp}">luksusowych namiotach</a> są prawdziwe łóżka z grubymi kocami, prywatna łazienka z ciepłym prysznicem i klimatyzacja, która zimą także grzeje. Kolację podajemy w namiocie restauracyjnym, a wieczór trwa przy ognisku.</p>
+<h2>Co spakować</h2>
+<p>Sekretem są warstwy: ciepła kurtka lub puchówka, polar, czapka i rękawiczki na wieczór i wschód słońca, wygodne pełne buty i okulary przeciwsłoneczne. Pełną listę znajdziesz w artykule <a href="{post:what-to-pack-sahara-desert-camp}">co zabrać na noc na pustyni</a>.</p>
+<h2>Boże Narodzenie i Sylwester na Saharze</h2>
+<p>Koniec grudnia to najpopularniejszy czas zimą: wiele rodzin i par świętuje na pustyni. Jeśli chcesz spędzić święta lub Sylwestra w Merzoudze, zarezerwuj kilka tygodni wcześniej.</p>
+<h2>W skrócie</h2>
+<ul><li>Dni: słoneczne, około 18–20 °C</li><li>Noce: zimne, bliskie 0 °C</li><li>Idealnie na: gwiazdy, zdjęcia i atrakcje o każdej porze</li><li>Na święta i Sylwestra rezerwuj wcześnie</li></ul>
+<p>Chcesz spędzić zimową noc na Saharze? <a href="{contact}">Napisz do nas</a> i podaj daty.</p>`,
+    },
+    "erg-chebbi-vs-erg-chigaga": {
+      slug: "erg-chebbi-czy-erg-chigaga",
+      title: "Erg Chebbi czy Erg Chigaga: które wydmy Sahary wybrać?",
+      desc: "Erg Chebbi (Merzouga) czy Erg Chigaga (M'Hamid)? Porównanie dwóch wielkich mórz wydm w Maroku: dojazd, odległości, wydmy, obozy i atrakcje.",
+      intro: "Maroko ma dwa wielkie morza wydm Sahary: Erg Chebbi koło Merzougi i Erg Chigaga za M'Hamid. Oba są piękne, ale dają inne przeżycia. Oto uczciwe porównanie naszego zespołu.",
+      body: `
+<h2>Erg Chebbi (Merzouga)</h2>
+<p>Erg Chebbi to najsłynniejsze morze wydm w Maroku, ze złotymi wydmami do około 150 metrów wysokości. Asfaltowa droga prowadzi aż na skraj wydm, więc dojeżdża się wygodnie samochodem, a dalej do obozu samochodem 4x4 lub na wielbłądzie. Wokół jest wiele do odkrycia: rodziny nomadów, wioska gnawa Khamlia, targ w Rissani i skamieniałości z Erfoud. Z Marrakeszu to około 9–10 godzin jazdy, z Fezu około 7 godzin, a z lotniska w Errachidii około godziny.</p>
+<h2>Erg Chigaga (M'Hamid)</h2>
+<p>Erg Chigaga jest dzikszy i bardziej odległy. Z M'Hamid El Ghizlane, na końcu doliny Draa, jedzie się około dwóch godzin bezdrożami samochodem 4x4. Jest tu mniej obozów i mniej ludzi, a poczucie odosobnienia jest silne. Z Marrakeszu to długa podróż, zwykle rozłożona na dwa dni.</p>
+<h2>Który dla Ciebie?</h2>
+<p>Wybierz <strong>Erg Chebbi</strong>, jeśli chcesz najwyższych wydm, łatwego dojazdu, wygodnych luksusowych obozów i wielu atrakcji: <a href="{act:camel-trek-sunset-merzouga}">wielbłądy</a>, <a href="{act:quad-atv-merzouga}">quady</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:4x4-desert-tour-merzouga}">4x4</a> i kultura. Idealnie pasuje do trasy między Marrakeszem a Fezem. Wybierz <strong>Erg Chigaga</strong>, jeśli szukasz przede wszystkim odosobnienia i nie przeszkadzają Ci długie przejazdy bezdrożami. Przeczytaj też <a href="{post:how-to-get-to-merzouga}">jak dojechać do Merzougi</a>.</p>
+<h2>Erg Chebbi czy Erg Chigaga w skrócie</h2>
+<ul><li>Wydmy: Erg Chebbi wyższe (do około 150 m); Erg Chigaga rozległy i dziki</li><li>Dojazd: Erg Chebbi drogą asfaltową; Erg Chigaga około 2 godzin bezdrożami z M'Hamid</li><li>Atrakcje: wiele przy Erg Chebbi; mniej przy Erg Chigaga</li><li>Lotniska: Errachidia około godziny od Merzougi; Zagora i Warzazat dla Erg Chigaga</li></ul>
+<p>Nasz obóz leży wśród wydm Erg Chebbi. <a href="{contact}">Napisz do nas</a>, a pomożemy zaplanować noc na Saharze.</p>`,
+    },
     "how-to-choose-luxury-desert-camp-merzouga": {
       slug: "jak-wybrac-luksusowy-oboz-merzouga",
       title: "Jak wybrać luksusowy obóz na pustyni w Merzoudze",

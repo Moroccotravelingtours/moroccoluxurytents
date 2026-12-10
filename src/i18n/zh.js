@@ -271,6 +271,62 @@ export default {
   },
 
   posts: {
+    "things-to-do-in-merzouga": {
+      slug: "things-to-do-in-merzouga",
+      title: "梅尔祖卡和切比沙丘的12件必做之事",
+      desc: "梅尔祖卡玩什么：日落骑骆驼、沙漠摩托与越野车、四驱车之旅、滑沙、观星、卡姆利亚村格纳瓦音乐、游牧家庭和里萨尼集市。",
+      intro: "梅尔祖卡不只是在沙丘上住一晚。以下是我们当地团队推荐的体验，从探险到文化，帮您在撒哈拉度过一两天难忘的时光。",
+      body: `
+<h2>沙丘探险</h2>
+<p><strong>1. 日落骑骆驼</strong>：切比沙丘最经典的体验（<a href="{act:camel-trek-sunset-merzouga}">骑骆驼</a>）。<strong>2. 沙漠摩托</strong>：从一小时体验到日落路线（<a href="{act:quad-atv-merzouga}">沙漠摩托</a>）。<strong>3. 沙漠越野车</strong>：更安全，适合情侣和家庭（<a href="{act:buggy-merzouga}">越野车</a>）。<strong>4. 滑沙</strong>：从高大的沙丘上滑下（<a href="{act:sandboarding-merzouga}">滑沙</a>）。<strong>5. 越野摩托车</strong>：适合有经验的骑手（<a href="{act:enduro-motorbike-merzouga}">越野摩托</a>）。</p>
+<h2>乘四驱车环游沙丘</h2>
+<p><strong>6. 私人四驱车之旅</strong>：环游切比沙丘，季节性湖泊Dayet Srji、黑色沙漠、旧矿区和游牧营地（<a href="{act:4x4-desert-tour-merzouga}">四驱车之旅</a>）。<strong>7. 拜访游牧家庭</strong>，在帐篷里喝一杯茶（<a href="{act:nomad-family-visit}">游牧家庭</a>）。<strong>8. 卡姆利亚村的格纳瓦音乐</strong>，这里是西非音乐家后裔的村庄（<a href="{act:gnawa-music-khamlia}">格纳瓦音乐</a>）。</p>
+<h2>文化与集市</h2>
+<p><strong>9. 里萨尼集市与古堡</strong>：古老的商队城市和香料市场（<a href="{act:rissani-market-tour}">里萨尼</a>）。<strong>10. 化石与矿石</strong>：埃尔富德一带的化石闻名世界（<a href="{act:fossils-minerals-tour}">化石之旅</a>）。</p>
+<h2>夜晚与黎明的魔力</h2>
+<p><strong>11. 观星</strong>：摩洛哥最暗的夜空之一（<a href="{act:stargazing-sahara}">星空之夜</a>），或<a href="{act:private-dinner-dunes}">沙丘私人晚餐</a>。<strong>12. 沙丘日出</strong>，可安排摄影师（<a href="{act:sunrise-photography-tour}">日出摄影</a>）。</p>
+<h2>需要几天？</h2>
+<p>住一晚，可以骑骆驼并在早上进行短途四驱车游。住两晚，则能从容享受一整天的探险和文化体验。所有活动都从我们的<a href="{camp}">豪华营地</a>出发；查看<a href="{acts}">全部活动</a>。</p>
+<h2>如何安排梅尔祖卡的行程</h2>
+<ul><li>上午：四驱车、游牧家庭和卡姆利亚村</li><li>下午：营地休息，然后沙漠摩托或越野车</li><li>日落：骑骆驼，在沙丘上喝茶</li><li>晚上：晚餐、篝火音乐和星空</li></ul>
+<p>告诉我们您的日期和喜好：<a href="{contact}">联系我们</a>，我们为您安排行程。</p>`,
+    },
+    "merzouga-in-winter": {
+      slug: "merzouga-in-winter",
+      title: "冬季的梅尔祖卡：天气、穿衣与它的魔力",
+      desc: "冬季梅尔祖卡：12月至2月的气温、寒冷的沙漠之夜、行李清单、在撒哈拉过圣诞和新年，以及如何保暖。",
+      intro: "很多旅客问我们冬天去撒哈拉是否合适。我们的回答是：当然！阳光明媚、几乎没有苍蝇、星空格外清澈，沙漠也更宁静。只需提前了解会遇到什么。",
+      body: `
+<h2>梅尔祖卡的冬季天气</h2>
+<p>12月至2月白天通常晴朗温和，午后气温常在18–20 °C左右。日落后气温迅速下降，夜间可能接近0 °C，有时略低。很少下雨，但有些日子风会扬起沙尘。</p>
+<h2>为什么冬天是好季节</h2>
+<p>全天光线柔和金黄，非常适合拍照。夜空格外清澈，最适合<a href="{act:stargazing-sahara}">观星</a>；<a href="{act:quad-atv-merzouga}">沙漠摩托</a>、<a href="{act:buggy-merzouga}">越野车</a>或<a href="{act:4x4-desert-tour-merzouga}">四驱车之旅</a>在任何时段都很舒适，没有夏天的炎热。</p>
+<h2>夜间如何保暖</h2>
+<p>请选择真正舒适的营地。在我们的<a href="{camp}">豪华帐篷</a>里，有配厚被子的真正床铺、带热水淋浴的独立卫浴，以及冬季可制暖的空调。晚餐在餐厅帐篷享用，之后围着篝火继续夜晚。</p>
+<h2>带什么衣服</h2>
+<p>关键是多层穿搭：保暖外套或羽绒服、抓绒衣、晚上和看日出时用的帽子和手套、舒适的包脚鞋和太阳镜。完整清单请看<a href="{post:what-to-pack-sahara-desert-camp}">沙漠过夜行李清单</a>。</p>
+<h2>在撒哈拉过圣诞和新年</h2>
+<p>12月底是冬季最热门的时段，许多家庭和情侣在沙漠中庆祝。如果想在梅尔祖卡过圣诞或跨年，请提前几周预订。</p>
+<h2>简而言之</h2>
+<ul><li>白天：晴朗，约18–20 °C</li><li>夜晚：寒冷，接近0 °C</li><li>最适合：观星、摄影，全天都能活动</li><li>圣诞和新年请尽早预订</li></ul>
+<p>想在撒哈拉度过一个冬夜吗？<a href="{contact}">联系我们</a>并告诉我们您的日期。</p>`,
+    },
+    "erg-chebbi-vs-erg-chigaga": {
+      slug: "erg-chebbi-vs-erg-chigaga",
+      title: "切比沙丘还是契加加沙丘：撒哈拉选哪片沙漠？",
+      desc: "切比沙丘（梅尔祖卡）还是契加加沙丘（姆哈米德）？比较摩洛哥两大沙海：交通、距离、沙丘、营地和活动，帮您选择。",
+      intro: "摩洛哥有两大撒哈拉沙海：梅尔祖卡附近的切比沙丘（Erg Chebbi）和姆哈米德以南的契加加沙丘（Erg Chigaga）。两者都很美，但体验不同。以下是我们团队的客观比较。",
+      body: `
+<h2>切比沙丘（梅尔祖卡）</h2>
+<p>切比沙丘是摩洛哥最著名的沙海，金色沙丘高达约150米。柏油路直达沙丘边缘，乘车即可舒适抵达，再乘四驱车或骑骆驼前往营地。周边有很多值得探索的地方：游牧家庭、格纳瓦音乐村卡姆利亚、里萨尼集市和埃尔富德的化石。从马拉喀什驾车约9–10小时，从非斯约7小时，从拉希迪耶机场约1小时。</p>
+<h2>契加加沙丘（姆哈米德）</h2>
+<p>契加加沙丘更加原始偏远。从德拉河谷尽头的姆哈米德出发，需乘四驱车越野约两小时才能到达沙丘。营地和游客较少，与世隔绝的感觉强烈。从马拉喀什出发路途较长，通常分两天完成。</p>
+<h2>哪一个适合您？</h2>
+<p>如果您想看最高的沙丘、交通便利、入住舒适的豪华营地并体验丰富活动——<a href="{act:camel-trek-sunset-merzouga}">骑骆驼</a>、<a href="{act:quad-atv-merzouga}">沙漠摩托</a>、<a href="{act:buggy-merzouga}">越野车</a>、<a href="{act:4x4-desert-tour-merzouga}">四驱车</a>和文化体验，请选择<strong>切比沙丘</strong>，它非常适合安排在马拉喀什和非斯之间的行程中。如果您最看重与世隔绝，也不介意长时间越野，请选择<strong>契加加沙丘</strong>。另请阅读<a href="{post:how-to-get-to-merzouga}">如何前往梅尔祖卡</a>。</p>
+<h2>简要对比</h2>
+<ul><li>沙丘：切比更高（约150米）；契加加辽阔而原始</li><li>交通：切比有柏油路；契加加需从姆哈米德越野约2小时</li><li>活动：切比周边丰富；契加加较少</li><li>机场：拉希迪耶距梅尔祖卡约1小时；契加加可用扎戈拉或瓦尔扎扎特机场</li></ul>
+<p>我们的营地位于切比沙丘之中。<a href="{contact}">联系我们</a>，帮您安排撒哈拉之夜。</p>`,
+    },
     "how-to-choose-luxury-desert-camp-merzouga": {
       slug: "how-to-choose-luxury-desert-camp-merzouga",
       title: "如何选择梅尔祖卡的豪华沙漠营地",

@@ -270,6 +270,62 @@ export default {
   },
 
   posts: {
+    "things-to-do-in-merzouga": {
+      slug: "wat-te-doen-in-merzouga",
+      title: "12 dingen om te doen in Merzouga en de duinen van Erg Chebbi",
+      desc: "Wat te doen in Merzouga: kameeltocht bij zonsondergang, quad en buggy, 4x4-tocht, sandboarden, sterren, gnawa-muziek in Khamlia, nomaden en de markt van Rissani.",
+      intro: "Merzouga is veel meer dan één nacht in de duinen. Dit zijn de belevenissen die ons team ter plaatse aanraadt, van avontuur tot cultuur, voor een of twee onvergetelijke dagen in de Sahara.",
+      body: `
+<h2>Avontuur in de duinen</h2>
+<p><strong>1. Kameeltocht bij zonsondergang</strong>, de klassieker van Erg Chebbi (<a href="{act:camel-trek-sunset-merzouga}">de kameeltocht</a>). <strong>2. Quad rijden</strong> in de duinen, van een uur tot de zonsondergangtocht (<a href="{act:quad-atv-merzouga}">quad in Merzouga</a>). <strong>3. Buggytocht</strong>, veiliger en ideaal voor stellen en gezinnen (<a href="{act:buggy-merzouga}">buggy</a>). <strong>4. Sandboarden</strong> van de hoge duinen (<a href="{act:sandboarding-merzouga}">sandboard</a>). <strong>5. Enduromotor</strong> voor ervaren rijders (<a href="{act:enduro-motorbike-merzouga}">enduro</a>).</p>
+<h2>Met de 4x4 rond de duinen</h2>
+<p><strong>6. Privé 4x4-tocht</strong> rond Erg Chebbi: het seizoensmeer Dayet Srji, de zwarte woestijn, oude mijnen en nomadenkampen (<a href="{act:4x4-desert-tour-merzouga}">4x4-tocht</a>). <strong>7. Bezoek aan een nomadenfamilie</strong> met thee in de tent (<a href="{act:nomad-family-visit}">nomadenfamilie</a>). <strong>8. Gnawa-muziek in Khamlia</strong>, het dorp van de afstammelingen van West-Afrikaanse muzikanten (<a href="{act:gnawa-music-khamlia}">gnawa-muziek</a>).</p>
+<h2>Cultuur en markten</h2>
+<p><strong>9. Markt en ksar van Rissani</strong>, de oude karavaanstad met zijn specerijensouk (<a href="{act:rissani-market-tour}">Rissani</a>). <strong>10. Fossielen en mineralen</strong> uit Erfoud en omgeving, wereldberoemd (<a href="{act:fossils-minerals-tour}">fossielentour</a>).</p>
+<h2>Magie in de nacht en bij dageraad</h2>
+<p><strong>11. Sterren kijken</strong> onder een van de donkerste hemels van Marokko (<a href="{act:stargazing-sahara}">sterrennacht</a>) of een <a href="{act:private-dinner-dunes}">privédiner in de duinen</a>. <strong>12. Zonsopgang op de duinen</strong>, desgewenst met fotograaf (<a href="{act:sunrise-photography-tour}">fototocht</a>).</p>
+<h2>Hoeveel dagen?</h2>
+<p>Met één nacht heb je tijd voor de kameeltocht en een korte 4x4-rit in de ochtend. Met twee nachten geniet je zonder haast van een hele dag avontuur en cultuur. Alle activiteiten vertrekken vanuit ons <a href="{camp}">luxe kamp</a>; bekijk <a href="{acts}">alle activiteiten</a>.</p>
+<h2>Zo plan je je dagen in Merzouga</h2>
+<ul><li>Ochtend: 4x4-tocht, nomaden en Khamlia</li><li>Middag: rust in het kamp, daarna quad of buggy</li><li>Zonsondergang: kameeltocht en thee op de duinen</li><li>Avond: diner, muziek bij het vuur en sterren</li></ul>
+<p>Laat ons je data en wensen weten: <a href="{contact}">stuur ons een bericht</a> en we stellen je programma samen.</p>`,
+    },
+    "merzouga-in-winter": {
+      slug: "merzouga-in-de-winter",
+      title: "Merzouga in de winter: weer, wat je aantrekt en waarom het magisch is",
+      desc: "Merzouga in de winter: temperaturen van december tot februari, koude woestijnnachten, paklijst, kerst en oud en nieuw in de Sahara en hoe je warm blijft.",
+      intro: "Veel reizigers vragen ons of de Sahara in de winter een goed idee is. Ons antwoord: ja! Zonnige dagen, bijna geen vliegen, kraakheldere sterren en een rustige woestijn. Je moet alleen weten wat je kunt verwachten.",
+      body: `
+<h2>Het winterweer in Merzouga</h2>
+<p>Van december tot februari zijn de dagen meestal zonnig en zacht, vaak rond 18–20 °C in de vroege middag. Na zonsondergang daalt de temperatuur snel en 's nachts kan het bijna 0 °C worden, soms iets kouder. Regen is zeldzaam, maar op sommige dagen blaast de wind het zand op.</p>
+<h2>Waarom de winter een mooi seizoen is</h2>
+<p>Het licht is de hele dag zacht en goudkleurig, perfect voor foto's. De hemel is helderder dan ooit om <a href="{act:stargazing-sahara}">sterren te kijken</a>, en <a href="{act:quad-atv-merzouga}">quad</a>, <a href="{act:buggy-merzouga}">buggy</a> of de <a href="{act:4x4-desert-tour-merzouga}">4x4-tocht</a> zijn op elk moment aangenaam, zonder zomerhitte.</p>
+<h2>Warm de nacht door</h2>
+<p>Kies een kamp waar je echt comfortabel bent. In onze <a href="{camp}">luxe tenten</a> heb je echte bedden met dikke dekens, een eigen badkamer met warme douche en airconditioning die in de winter ook verwarmt. Het diner wordt geserveerd in een restauranttent en de avond gaat verder bij het vuur.</p>
+<h2>Wat neem je mee</h2>
+<p>Het geheim is laagjes: een warme jas of donsjas, een fleece, muts en handschoenen voor de avond en zonsopgang, comfortabele dichte schoenen en een zonnebril. De hele lijst vind je in <a href="{post:what-to-pack-sahara-desert-camp}">wat neem je mee naar de woestijn</a>.</p>
+<h2>Kerst en oud en nieuw in de Sahara</h2>
+<p>Eind december is de drukste tijd van de winter: veel gezinnen en stellen vieren het in de woestijn. Wil je kerst of oudejaarsavond in Merzouga doorbrengen, boek dan enkele weken van tevoren.</p>
+<h2>Kort samengevat</h2>
+<ul><li>Dagen: zonnig, rond 18–20 °C</li><li>Nachten: koud, bijna 0 °C</li><li>Ideaal voor: sterren, foto's en activiteiten op elk uur</li><li>Boek vroeg voor kerst en oud en nieuw</li></ul>
+<p>Zin in een winternacht in de Sahara? <a href="{contact}">Stuur ons</a> je data.</p>`,
+    },
+    "erg-chebbi-vs-erg-chigaga": {
+      slug: "erg-chebbi-of-erg-chigaga",
+      title: "Erg Chebbi of Erg Chigaga: welke Sahara-duinen kies je?",
+      desc: "Erg Chebbi (Merzouga) of Erg Chigaga (M'Hamid)? Vergelijking van de twee grote duinzeeën van Marokko: bereikbaarheid, afstanden, duinen, kampen en activiteiten.",
+      intro: "Marokko heeft twee grote duinzeeën: Erg Chebbi bij Merzouga en Erg Chigaga voorbij M'Hamid. Beide zijn prachtig, maar de beleving is anders. Hier een eerlijke vergelijking van ons team.",
+      body: `
+<h2>Erg Chebbi (Merzouga)</h2>
+<p>Erg Chebbi is de bekendste duinzee van Marokko, met gouden duinen tot ongeveer 150 meter hoog. Een asfaltweg loopt tot aan de rand van de duinen, dus je komt comfortabel met de auto aan en gaat dan per 4x4 of kameel naar het kamp. Er is veel te ontdekken: nomadenfamilies, het gnawa-dorp Khamlia, de markt van Rissani en de fossielen van Erfoud. Het is ongeveer 9–10 uur rijden vanaf Marrakech, zo'n 7 uur vanaf Fez of 1 uur vanaf de luchthaven van Errachidia.</p>
+<h2>Erg Chigaga (M'Hamid)</h2>
+<p>Erg Chigaga is wilder en afgelegener. Vanaf M'Hamid El Ghizlane, aan het einde van de Draa-vallei, rijd je ongeveer twee uur offroad met een 4x4 naar de duinen. Er zijn minder kampen en minder mensen, en het gevoel van afzondering is sterk. Vanuit Marrakech is het een lange reis, meestal verdeeld over twee dagen.</p>
+<h2>Welke past bij jou?</h2>
+<p>Kies <strong>Erg Chebbi</strong> voor de hoogste duinen, een makkelijke aanreis, comfortabele luxe kampen en veel activiteiten: <a href="{act:camel-trek-sunset-merzouga}">kamelen</a>, <a href="{act:quad-atv-merzouga}">quad</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:4x4-desert-tour-merzouga}">4x4</a> en cultuur. Het past perfect in een route tussen Marrakech en Fez. Kies <strong>Erg Chigaga</strong> als afzondering voor jou het belangrijkst is en lange offroadritten je niet storen. Lees ook <a href="{post:how-to-get-to-merzouga}">hoe kom je in Merzouga</a>.</p>
+<h2>Erg Chebbi of Erg Chigaga in het kort</h2>
+<ul><li>Duinen: Erg Chebbi hoger (tot ongeveer 150 m); Erg Chigaga uitgestrekt en wild</li><li>Bereikbaarheid: Erg Chebbi via asfaltweg; Erg Chigaga ongeveer 2 uur offroad vanaf M'Hamid</li><li>Activiteiten: veel bij Erg Chebbi; minder bij Erg Chigaga</li><li>Luchthavens: Errachidia op 1 uur van Merzouga; Zagora en Ouarzazate voor Erg Chigaga</li></ul>
+<p>Ons kamp ligt in de duinen van Erg Chebbi. <a href="{contact}">Stuur ons een bericht</a> en we plannen je nacht in de Sahara.</p>`,
+    },
     "how-to-choose-luxury-desert-camp-merzouga": {
       slug: "luxe-woestijnkamp-merzouga-kiezen",
       title: "Zo kies je het juiste luxe woestijnkamp in Merzouga",
