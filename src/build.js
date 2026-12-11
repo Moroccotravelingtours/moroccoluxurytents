@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { activitySlugsEs, config, photos, activities, tents, packages, transfers, gallery } from "./data.js";
 import { posts } from "./blog.js";
 import { privacyText } from "./privacy-text.js";
+import { legalText } from "./legal-text.js";
 import { COLLAB } from "./collab-text.js";
 import fr from "./i18n/fr.js";
 import de from "./i18n/de.js";
@@ -136,6 +137,14 @@ const R = Object.fromEntries(LANGS.map(l => [l, {
 }]));
 // página de colaboraciones con bloggers (src/collab-text.js)
 for (const l of LANGS) R[l].collab = COLLAB[l].path;
+// condiciones y "quiénes somos" (src/legal-text.js)
+const LEGAL_ROUTES = {
+  en: ["/terms/", "/about-us/"], es: ["/es/condiciones/", "/es/quienes-somos/"], fr: ["/fr/conditions-generales/", "/fr/qui-sommes-nous/"],
+  de: ["/de/agb/", "/de/ueber-uns/"], it: ["/it/condizioni/", "/it/chi-siamo/"], nl: ["/nl/voorwaarden/", "/nl/over-ons/"],
+  pt: ["/pt/termos/", "/pt/quem-somos/"], pl: ["/pl/warunki/", "/pl/o-nas/"], zh: ["/zh/terms/", "/zh/about-us/"],
+};
+for (const l of LANGS) { if (!LEGAL_ROUTES[l]) throw new Error(`Faltan las rutas legales en ${l}`); [R[l].terms, R[l].about] = LEGAL_ROUTES[l]; }
+const legal = (lang) => legalText(privacyLang(lang), { brand: config.brand, site: "moroccoluxurytents.com", email: config.email, wa: config.whatsappDisplay });
 
 // enlaces internos en los textos traducidos: {act:slug} {post:slug} {acts} {contact} {camp} {transfers} {blog}
 const links = (lang, html) => html
@@ -310,7 +319,7 @@ ${body}
       </ul>
     </div>
   </div>
-  <div class="wrap footer-bottom">© ${new Date().getFullYear()} ${config.brand} · ${t.rights} · <a href="${privacyPath(lang)}">${privacyText(privacyLang(lang), { site: "", email: "" }).title}</a></div>
+  <div class="wrap footer-bottom">© ${new Date().getFullYear()} ${config.brand} · ${t.rights} · <a href="${r.about}">${esc(legal(lang).nav.about)}</a> · <a href="${r.terms}">${esc(legal(lang).nav.terms)}</a> · <a href="${privacyPath(lang)}">${privacyText(privacyLang(lang), { site: "", email: "" }).title}</a><br><small>${esc(legal(lang).company)}</small></div>
   <nav class="wrap footer-langs" aria-label="${esc(t.langMenu)}">${LANGS.map(l => `<a href="${R[l].home}" hreflang="${META[l].hreflang}" lang="${T[l].lang}">${META[l].label}</a>`).join("")}</nav>
 </footer>
 <a class="wa-float" href="${wa(lang)}" target="_blank" rel="noopener" aria-label="${t.whatsapp}">${icon("wa", 28)}</a>
@@ -403,6 +412,7 @@ const businessSchema = lang => ({
   image: unsplash(photos.hero.unsplash, 1200),
   priceRange: "$$$",
   address: { "@type": "PostalAddress", addressLocality: "Merzouga", addressRegion: "Drâa-Tafilalet", postalCode: "52202", addressCountry: "MA" },
+  parentOrganization: { "@type": "Organization", name: "STE CORAZON DE MARRUECOS SARL", legalName: "STE CORAZON DE MARRUECOS SARL", identifier: "ICE 003244926000017", address: { "@type": "PostalAddress", streetAddress: "Ksar El Khamlia", addressLocality: "Merzouga", postalCode: "52202", addressRegion: "Errachidia", addressCountry: "MA" } },
   geo: { "@type": "GeoCoordinates", latitude: 31.1, longitude: -3.98 },
   amenityFeature: T[lang].amen.map(n => ({ "@type": "LocationFeatureSpecification", name: n, value: true })),
 });
@@ -667,6 +677,21 @@ ${pv.sections.map(x => `<h2>${esc(x.h)}</h2>${x.p.map(y => `<p>${esc(y)}</p>`).j
 <p><button type="button" class="btn btn-gold" data-cm-cookies>${esc(pv.cookiesBtn)}</button></p>
 <p><small>${esc(pv.updated)}</small></p>
 </div></section>`,
+  }));
+
+  // CONDICIONES Y CANCELACIÓN + QUIÉNES SOMOS
+  const lg = legal(lang);
+  const legalBody = (x, extra = "") => `<section class="section"><div class="wrap" style="max-width:820px">
+<h1>${esc(x.title)}</h1><p>${esc(x.intro)}</p>
+${x.sections.map(y => `<h2>${esc(y.h)}</h2>${y.p.map(z => `<p>${esc(z)}</p>`).join("")}`).join("\n")}
+${extra}</div></section>`;
+  add(R[lang].terms, lang, "terms", layout({
+    lang, title: `${lg.terms.title} | ${config.brand}`, desc: lg.terms.intro, key: "terms",
+    body: legalBody(lg.terms, `<p><small>${esc(lg.terms.updated)}</small></p>\n`),
+  }));
+  add(R[lang].about, lang, "about", layout({
+    lang, title: `${lg.about.title} | ${config.brand}`, desc: lg.about.intro, key: "about",
+    body: legalBody(lg.about, `<p><a class="btn btn-gold" href="${wa(lang)}" target="_blank" rel="noopener">${icon("wa", 20)} WhatsApp</a></p>\n<p><a href="${R[lang].terms}">${esc(lg.nav.terms)}</a></p>\n`),
   }));
 }
 
