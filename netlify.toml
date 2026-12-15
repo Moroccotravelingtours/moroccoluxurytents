@@ -2,6 +2,10 @@
   command = "node src/build.js"
   publish = "site"
 
+# Aviso a Yandex y Bing (IndexNow) de las páginas nuevas o cambiadas al publicar
+[[plugins]]
+  package = "/netlify/plugins/indexnow"
+
 # Actividades en español: URLs antiguas (slug en inglés) -> URLs traducidas (dic. 2026)
 [[redirects]]
   from = "/es/actividades/quad-atv-merzouga/"

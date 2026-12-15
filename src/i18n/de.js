@@ -272,7 +272,7 @@ export default {
   posts: {
     "things-to-do-in-merzouga": {
       slug: "aktivitaeten-in-merzouga",
-      title: "12 Dinge, die man in Merzouga und in den Dünen des Erg Chebbi tun kann",
+      title: "12 Dinge, die man in Merzouga und in den Dünen des Erg Chebbi tun kann", metaTitle: "12 Dinge, die man in Merzouga und im Erg Chebbi tun kann", metaTitle: "12 Dinge, die man in Merzouga und im Erg Chebbi tun kann", metaTitle: "12 Dinge, die man in Merzouga und im Erg Chebbi tun kann",
       desc: "Was tun in Merzouga: Kamelritt bei Sonnenuntergang, Quad und Buggy, 4x4-Tour, Sandboarding, Sterne, Gnawa-Musik in Khamlia, Nomaden und der Markt von Rissani.",
       intro: "Merzouga ist viel mehr als eine Nacht in den Dünen. Das sind die Erlebnisse, die unser Team vor Ort empfiehlt – von Abenteuer bis Kultur – für ein oder zwei unvergessliche Tage in der Sahara.",
       body: `
@@ -292,7 +292,7 @@ export default {
     },
     "merzouga-in-winter": {
       slug: "merzouga-im-winter",
-      title: "Merzouga im Winter: Wetter, die richtige Kleidung und warum es magisch ist",
+      title: "Merzouga im Winter: Wetter, die richtige Kleidung und warum es magisch ist", metaTitle: "Merzouga im Winter: Wetter, Kleidung und Tipps", metaTitle: "Merzouga im Winter: Wetter, Kleidung und Tipps", metaTitle: "Merzouga im Winter: Wetter, Kleidung und Tipps",
       desc: "Merzouga im Winter: Temperaturen von Dezember bis Februar, kalte Wüstennächte, Packliste, Weihnachten und Silvester in der Sahara und wie Sie es warm haben.",
       intro: "Viele Reisende fragen uns, ob die Sahara im Winter eine gute Idee ist. Unsere Antwort: ja! Sonnige Tage, kaum Fliegen, glasklare Sterne und eine ruhige Wüste. Man muss nur wissen, was einen erwartet.",
       body: `
@@ -312,7 +312,7 @@ export default {
     },
     "erg-chebbi-vs-erg-chigaga": {
       slug: "erg-chebbi-oder-erg-chigaga",
-      title: "Erg Chebbi oder Erg Chigaga: Welche Sahara-Dünen sollten Sie wählen?",
+      title: "Erg Chebbi oder Erg Chigaga: Welche Sahara-Dünen sollten Sie wählen?", metaTitle: "Erg Chebbi oder Erg Chigaga: Welche Dünen wählen?", metaTitle: "Erg Chebbi oder Erg Chigaga: Welche Dünen wählen?", metaTitle: "Erg Chebbi oder Erg Chigaga: Welche Dünen wählen?",
       desc: "Erg Chebbi (Merzouga) oder Erg Chigaga (M'Hamid)? Vergleich der zwei großen Dünenmeere Marokkos: Anreise, Entfernungen, Dünen, Camps, Aktivitäten.",
       intro: "Marokko hat zwei große Dünenmeere: den Erg Chebbi bei Merzouga und den Erg Chigaga hinter M'Hamid. Beide sind wunderschön, bieten aber ein anderes Erlebnis. Hier ein ehrlicher Vergleich unseres Teams.",
       body: `

@@ -1,8 +1,8 @@
 # moroccoluxurytents.com
 
-Web estática (HTML, sin WordPress), preparada para Netlify, en 9 idiomas:
+Web estática (HTML, sin WordPress), preparada para Netlify, en 10 idiomas:
 inglés (`/`), español (`/es/`), francés (`/fr/`), alemán (`/de/`), italiano (`/it/`),
-neerlandés (`/nl/`), portugués (`/pt/`), polaco (`/pl/`) y chino simplificado (`/zh/`).
+neerlandés (`/nl/`), portugués (`/pt/`), polaco (`/pl/`), chino simplificado (`/zh/`) y ruso (`/ru/`).
 
 ## Cambiar textos, teléfono o email
 - Teléfono, email y dirección: `src/data.js`, en la parte superior (`config`)
@@ -30,3 +30,11 @@ IMPORTANTE: las jaimas (tent-luxury.jpg, tent-royal.jpg, tent-family.jpg, dinner
 - Rápido: arrastra la carpeta `site` a app.netlify.com/drop
 - Con GitHub: sube toda esta carpeta a un repositorio y conéctalo en Netlify (netlify.toml ya está configurado)
 - El formulario de contacto funciona automáticamente con Netlify Forms. Hay un formulario por idioma (`booking-en`, `booking-es`, `booking-fr`…); en Netlify > Forms aparecen todos
+
+## Ruso, pagos, Telegram, Yandex e IndexNow (dic. 2026)
+- Textos en ruso: `src/i18n/ru.js` (incluye las páginas solo en ruso «Сахара для туристов из России» y «Русскоговорящий гид») y los artículos en `src/i18n/ru-posts.js`
+- Formas de pago y opción «guía en ruso» del formulario, en todos los idiomas: `src/payment-text.js`
+- Telegram (versión rusa): escribe tu usuario en `config.telegram` (`src/data.js`) y aparece el botón
+- Yandex Webmaster: pega el código en `config.yandexVerification` (`src/data.js`)
+- IndexNow: la clave está en `config.indexNowKey`; al publicar en Netlify, `netlify/plugins/indexnow` avisa a Yandex y Bing de las páginas nuevas o cambiadas
+- `llms.txt` se genera solo al compilar

@@ -14,10 +14,13 @@ import nl from "./i18n/nl.js";
 import pt from "./i18n/pt.js";
 import pl from "./i18n/pl.js";
 import zh from "./i18n/zh.js";
+import ru from "./i18n/ru.js";
+import { PAY } from "./payment-text.js";
+import crypto from "node:crypto";
 
 // ---------- idiomas ----------
 // Para añadir un idioma: crea src/i18n/<código>.js (copia fr.js) y añádelo aquí.
-const TR = { fr, de, it, nl, pt, pl, zh };
+const TR = { fr, de, it, nl, pt, pl, zh, ru };
 const LANGS = ["en", "es", ...Object.keys(TR)];
 const META = {
   en: { hreflang: "en", label: "English", short: "EN" },
@@ -142,6 +145,7 @@ const LEGAL_ROUTES = {
   en: ["/terms/", "/about-us/"], es: ["/es/condiciones/", "/es/quienes-somos/"], fr: ["/fr/conditions-generales/", "/fr/qui-sommes-nous/"],
   de: ["/de/agb/", "/de/ueber-uns/"], it: ["/it/condizioni/", "/it/chi-siamo/"], nl: ["/nl/voorwaarden/", "/nl/over-ons/"],
   pt: ["/pt/termos/", "/pt/quem-somos/"], pl: ["/pl/warunki/", "/pl/o-nas/"], zh: ["/zh/terms/", "/zh/about-us/"],
+  ru: ["/ru/usloviya/", "/ru/o-nas/"],
 };
 for (const l of LANGS) { if (!LEGAL_ROUTES[l]) throw new Error(`Faltan las rutas legales en ${l}`); [R[l].terms, R[l].about] = LEGAL_ROUTES[l]; }
 const legal = (lang) => legalText(privacyLang(lang), { brand: config.brand, site: "moroccoluxurytents.com", email: config.email, wa: config.whatsappDisplay });
@@ -150,9 +154,10 @@ const legal = (lang) => legalText(privacyLang(lang), { brand: config.brand, site
 const links = (lang, html) => html
   .replace(/\{act:([a-z0-9-]+)\}/g, (_, s) => R[lang].act(s))
   .replace(/\{post:([a-z0-9-]+)\}/g, (_, s) => R[lang].post(posts.find(p => p.slug === s)))
-  .replace(/\{(acts|contact|camp|transfers|blog|home)\}/g, (_, k) => R[lang][k]);
+  .replace(/\{(acts|contact|camp|transfers|blog|home|russia|guide)\}/g, (_, k) => { if (!R[lang][k]) throw new Error(`Enlace {${k}} no existe en ${lang}`); return R[lang][k]; });
 
 // ---------- cargar traducciones ----------
+const EXTRA = {}; // páginas propias de un idioma: EXTRA[lang][clave]
 for (const [lang, tr] of Object.entries(TR)) {
   T[lang] = { ...tr.ui, lang: tr.meta.htmlLang, locale: tr.meta.locale };
   activities.forEach(a => {
@@ -163,6 +168,8 @@ for (const [lang, tr] of Object.entries(TR)) {
   tents.forEach((x, i) => { x[lang] = tr.tents[i]; });
   packages.forEach((x, i) => { x[lang] = tr.packages[i]; });
   transfers[lang] = tr.transfers;
+  // páginas que solo existen en este idioma (p. ej. /ru/sahara-iz-rossii/)
+  for (const [k, pg] of Object.entries(tr.pages || {})) { R[lang][k] = pg.path; (EXTRA[lang] ||= {})[k] = pg; }
   posts.forEach(p => {
     const d = tr.posts[p.slug];
     if (!d) throw new Error(`Falta el artículo ${p.slug} en ${lang}.js`);
@@ -171,12 +178,20 @@ for (const [lang, tr] of Object.entries(TR)) {
 }
 // resolver enlaces después de conocer todos los slugs
 for (const lang of Object.keys(TR)) posts.forEach(p => { p[lang] = { ...p[lang], body: links(lang, p[lang].body) }; });
+for (const lang of Object.keys(TR)) {
+  if (T[lang].extra) T[lang].extra = Object.fromEntries(Object.entries(T[lang].extra).map(([k, v]) => [k, links(lang, v)]));
+  for (const pg of Object.values(EXTRA[lang] || {})) pg.sections = pg.sections.map(x => ({ ...x, p: (x.p || []).map(y => links(lang, y)), items: (x.items || []).map(y => links(lang, y)), after: x.after ? links(lang, x.after) : "" }));
+}
+for (const l of LANGS) if (!PAY[l]) throw new Error(`Faltan las formas de pago en ${l} (src/payment-text.js)`);
 // comprobación: todas las claves de interfaz existen en cada idioma
 for (const l of LANGS) for (const k of Object.keys(T.en)) if (T[l][k] === undefined) throw new Error(`Falta "${k}" en ${l}`);
 
 // ruta de cada página en cada idioma (clave → ruta)
+// idiomas en los que existe una página (las páginas "page:x" solo existen en su idioma)
+const langsFor = key => key.startsWith("page:") ? LANGS.filter(l => EXTRA[l]?.[key.slice(5)]) : LANGS;
 function pathFor(key, lang) {
   const [k, s] = key.split(":");
+  if (k === "page") return EXTRA[lang][s].path;
   if (k === "act") return R[lang].act(s);
   if (k === "post") return R[lang].post(posts.find(p => p.slug === s));
   return R[lang][k];
@@ -235,18 +250,18 @@ const trackingTags = (lang) => trackingOn
   : "";
 
 // ---------- layout ----------
-function layout({ lang, title, desc, key, body, schema, ogImage = "hero", noindex = false }) {
+function layout({ lang, title, desc, key, body, schema, ogImage = "hero", noindex = false, head = "" }) {
   // SEO: Google corta los títulos hacia los 60 caracteres -> si es largo, se quita el nombre de la marca del final
   if (title.length > 60) title = title.replace(/\s*[|–—-]\s*Morocco Luxury Tents$/, "").replace(/\s*[|–—-]\s*Merzouga$/, "");
   // y las descripciones se cortan en una palabra completa, a 158 caracteres como máximo
-  if (desc && desc.length > 158) desc = desc.slice(0, 157).replace(/\s+\S*$/, "").replace(/[,;:]$/, "") + "…";
+  if (desc && desc.length > 155) desc = desc.slice(0, 154).replace(/\s+\S*$/, "").replace(/[,;:]$/, "") + "…";
   const t = T[lang], r = R[lang];
   const pathname = key === "404" ? "/404.html" : pathFor(key, lang);
   const url = config.domain + pathname;
   const navLink = (href, label) => `<a href="${href}"${href === pathname ? ' aria-current="page"' : ""}>${label}</a>`;
-  const alts = key === "404" ? [] : LANGS.map(l => [l, pathFor(key, l)]);
-  const hreflangs = alts.length ? alts.map(([l, p]) => `<link rel="alternate" hreflang="${META[l].hreflang}" href="${config.domain + p}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${config.domain + pathFor(key, "en")}">` : "";
-  const langMenu = `<details class="langs"><summary aria-label="${esc(t.langMenu)}">${META[lang].short}</summary><ul>${(alts.length ? alts : LANGS.map(l => [l, R[l].home])).map(([l, p]) => `<li><a href="${p}" hreflang="${META[l].hreflang}" lang="${T[l].lang}"${l === lang ? ' aria-current="true"' : ""}>${META[l].label}</a></li>`).join("")}</ul></details>`;
+  const alts = key === "404" ? [] : langsFor(key).map(l => [l, pathFor(key, l)]);
+  const hreflangs = alts.length ? alts.map(([l, p]) => `<link rel="alternate" hreflang="${META[l].hreflang}" href="${config.domain + p}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${config.domain + pathFor(key, langsFor(key).includes("en") ? "en" : lang)}">` : "";
+  const langMenu = `<details class="langs"><summary aria-label="${esc(t.langMenu)}">${META[lang].short}</summary><ul>${(alts.length > 1 ? alts : LANGS.map(l => [l, l === lang && alts.length ? alts[0][1] : R[l].home])).map(([l, p]) => `<li><a href="${p}" hreflang="${META[l].hreflang}" lang="${T[l].lang}"${l === lang ? ' aria-current="true"' : ""}>${META[l].label}</a></li>`).join("")}</ul></details>`;
   return `<!DOCTYPE html>
 <html lang="${t.lang}">
 <head>
@@ -267,6 +282,7 @@ ${LANGS.filter(l => l !== lang).map(l => `<meta property="og:locale:alternate" c
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c140d">
 <meta name="facebook-domain-verification" content="b3r9hwkxx46ptgv0x0hoq2pr77i6pw">
+${head}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -287,7 +303,7 @@ ${trackingTags(lang)}
       ${navLink(r.camp, t.nav.camp)}
       ${navLink(r.acts, t.nav.acts)}
       <a href="${r.home}#experiences">${t.nav.exp}</a>
-      ${navLink(r.blog, "Blog")}
+      ${navLink(r.blog, t.blogLabel || "Blog")}
       ${navLink(r.contact, t.nav.contact)}
       ${langMenu}
       <a class="btn btn-gold btn-sm" href="${wa(lang)}" target="_blank" rel="noopener">${t.book}</a>
@@ -313,7 +329,7 @@ ${body}
       <ul>
         <li><a href="${wa(lang)}" target="_blank" rel="noopener">WhatsApp ${config.whatsappDisplay}</a></li>
         <li><a href="mailto:${config.email}">${config.email}</a></li>
-        <li>${config.address}</li>
+        <li>${t.address || config.address}</li>
         <li><a href="${r.transfers}">${transfers[lang].title}</a></li>
         <li><a href="${r.collab}">${COLLAB[lang].nav}</a></li>
       </ul>
@@ -373,7 +389,7 @@ const transferBlock = (lang, full) => {
     </div>
     <div class="reveal">
       <h3 class="air-title">${x.airportsTitle}</h3>
-      <table class="air"><tbody>${transfers.airports.map(([a, t]) => `<tr><td>${icon("jeep", 18)} ${a}</td><td>${t}</td></tr>`).join("")}</tbody></table>
+      <table class="air"><tbody>${(x.airports || transfers.airports).map(([a, t]) => `<tr><td>${icon("jeep", 18)} ${a}</td><td>${t}</td></tr>`).join("")}</tbody></table>
       <p class="air-note">${x.timeLabel}. ${x.note}</p>
     </div>
   </div>
@@ -383,7 +399,7 @@ const transferBlock = (lang, full) => {
 const cta = (lang) => {
   const t = T[lang];
   return `<section class="cta">
-  <div class="cta-bg">${img("camel2", "Sahara", 1800)}</div>
+  <div class="cta-bg">${img("camel2", t.ctaAlt || "Sahara", 1800)}</div>
   <div class="wrap cta-inner reveal">
     <h2>${t.ctaTitle}</h2>
     <p>${t.ctaText}</p>
@@ -391,6 +407,25 @@ const cta = (lang) => {
   </div>
 </section>`;
 };
+
+// formas de pago (src/payment-text.js) — página de contacto y páginas propias del idioma
+const paymentBlock = (lang, cls = "") => {
+  const p = PAY[lang], t = T[lang];
+  return `<section class="section${cls}" id="payment"><div class="wrap narrow reveal">
+<h2>${p.title}</h2><p>${p.intro}</p>
+<ul class="checks">${p.methods.map(m => `<li>${icon("check", 18)} ${m}</li>`).join("")}</ul>
+${p.ruNote ? `<p class="pay-note">${p.ruNote}</p><p><a class="btn btn-gold btn-sm" href="${wa(lang)}" target="_blank" rel="noopener">${icon("wa", 18)} WhatsApp</a> ${t.telegram ? telegramBtn(t, "btn-sm") : ""}</p>` : ""}
+<p>${p.note} <a href="${R[lang].terms}">${esc(legal(lang).nav.terms)}</a>.</p>
+</div></section>`;
+};
+// Telegram: el botón aparece cuando config.telegram tiene el usuario (src/data.js)
+const telegramBtn = (t, size = "full") => config.telegram
+  ? `<a class="btn btn-dark ${size}" href="https://t.me/${config.telegram.replace(/^@/, "")}" target="_blank" rel="noopener">${t.telegram}</a>`
+  : `<!-- TODO Telegram: escribe tu usuario en config.telegram (src/data.js) y aparecerá aquí el botón "${t.telegram}" -->`;
+// Yandex Webmaster: pega el código en config.yandexVerification (src/data.js)
+const yandexTag = config.yandexVerification
+  ? `<meta name="yandex-verification" content="${config.yandexVerification}">`
+  : `<!-- TODO yandex-verification: pega el código de Yandex Webmaster en config.yandexVerification (src/data.js) -->`;
 
 const pageHero = (photo, kicker, title, text) => `<section class="page-hero">
   <div class="hero-bg">${img(photo, title.replace(/<[^>]+>/g, ""), 1920, "", true)}</div>
@@ -430,7 +465,7 @@ for (const lang of LANGS) {
 
   // HOME
   add(r.home, lang, "home", layout({
-    lang, title: t.homeTitle, desc: t.homeDesc, key: "home",
+    lang, title: t.homeTitle, desc: t.homeDesc, key: "home", head: yandexTag,
     schema: [businessSchema(lang), faqSchema(lang), { "@context": "https://schema.org", "@type": "WebSite", name: config.brand, url: config.domain + r.home, inLanguage: META[lang].hreflang }],
     body: `
 <section class="hero">
@@ -497,7 +532,7 @@ ${transferBlock(lang, false)}
   <div class="wrap">
     <div class="head reveal"><p class="kicker kdark">${t.blogKicker}</p><h2>${t.blogTitle}</h2><p>${t.blogText}</p></div>
     <div class="grid-3">${posts.slice(0, 3).map(p => postCard(p, lang)).join("")}</div>
-    <div class="center"><a class="btn btn-dark" href="${r.blog}">Blog</a></div>
+    <div class="center"><a class="btn btn-dark" href="${r.blog}">${t.blogLabel || "Blog"}</a></div>
   </div>
 </section>
 
@@ -550,6 +585,7 @@ ${cta(lang)}`,
 <section class="section sand">
   <div class="wrap"><div class="grid-3">${activities.map(a => card(a, lang)).join("")}</div></div>
 </section>
+${t.extra?.acts || ""}
 ${cta(lang)}`,
   }));
 
@@ -561,13 +597,13 @@ ${cta(lang)}`,
       lang, title: d.title || fitTitle(d.name, [" | Merzouga — " + config.brand, " | Merzouga"]), desc: d.desc || `${d.short} ${t.actCtaText}`.slice(0, 160), key: `act:${a.slug}`, ogImage: a.photo,
       schema: [{ "@context": "https://schema.org", "@type": "TouristTrip", name: d.name, description: d.short, touristType: d.level, itinerary: { "@type": "Place", name: "Erg Chebbi, Merzouga, Morocco" }, provider: { "@type": "Organization", name: config.brand, url: config.domain } },
         { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: t.nav.home, item: config.domain + r.home }, { "@type": "ListItem", position: 2, name: t.nav.acts, item: config.domain + r.acts }, { "@type": "ListItem", position: 3, name: d.name }] }],
-      body: `${pageHero(a.photo, `<a href="${r.acts}">${t.nav.acts}</a> · Merzouga`, d.name, d.short)}
+      body: `${pageHero(a.photo, `<a href="${r.acts}">${t.nav.acts}</a> · ${t.placeName || "Merzouga"}`, d.name, d.short)}
 <section class="section">
   <div class="wrap act-layout">
     <div class="act-main reveal">
       <div class="facts"><div>${icon("clock", 20)}<span>${t.duration}</span><b>${d.duration}</b></div><div>${icon("gauge", 20)}<span>${t.level}</span><b>${d.level}</b></div></div>
       ${d.body.map(p => `<p>${p}</p>`).join("")}
-      <h2>${t.highlights}</h2>
+      <h2>${d.highlightsTitle || t.highlights}</h2>
       <ul class="checks">${d.highlights.map(h => `<li>${icon("check", 18)} ${h}</li>`).join("")}</ul>
       ${t.actInfo ? `<h2>${t.actInfoTitle}</h2><ul class="info-list">${t.actInfo.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}
       ${a.gallery ? `<div class="gallery act-gal">${a.gallery.map((f, i) => `<a class="g-item" href="/images/${f}" target="_blank" rel="noopener"><img src="/images/${f}" alt="${esc(d.name)} ${i + 1}" loading="lazy" decoding="async"></a>`).join("")}</div>` : ""}
@@ -603,25 +639,26 @@ ${cta(lang)}`,
     schema: [{ "@context": "https://schema.org", "@type": "Blog", name: t.blogTitle, url: config.domain + r.blog, blogPost: posts.map(p => ({ "@type": "BlogPosting", headline: p[lang].title, url: config.domain + r.post(p) })) }],
     body: `${pageHero("camel", t.blogKicker, t.blogTitle, t.blogText)}
 <section class="section sand"><div class="wrap"><div class="grid-3">${posts.map(p => postCard(p, lang)).join("")}</div></div></section>
+${t.extra?.blog || ""}
 ${cta(lang)}`,
   }));
   posts.forEach((p, i) => {
     const d = p[lang];
     const others = posts.filter(x => x !== p).slice(0, 3);
     add(r.post(p), lang, `post:${p.slug}`, layout({
-      lang, title: fitTitle(d.title, [" | " + config.brand]), desc: d.desc, key: `post:${p.slug}`, ogImage: p.photo,
+      lang, title: d.metaTitle || fitTitle(d.title, [" | " + config.brand]), desc: d.desc, key: `post:${p.slug}`, ogImage: p.photo,
       schema: [{ "@context": "https://schema.org", "@type": "BlogPosting", headline: d.title, description: d.desc, datePublished: p.date, dateModified: p.date, inLanguage: META[lang].hreflang, image: unsplash(photos[p.photo].unsplash, 1200), mainEntityOfPage: config.domain + r.post(p), author: { "@type": "Organization", name: config.brand }, publisher: { "@type": "Organization", name: config.brand, url: config.domain } },
-        { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: t.nav.home, item: config.domain + r.home }, { "@type": "ListItem", position: 2, name: "Blog", item: config.domain + r.blog }, { "@type": "ListItem", position: 3, name: d.title }] }],
-      body: `${pageHero(p.photo, `<a href="${r.blog}">Blog</a> · Merzouga`, d.title, d.intro)}
+        { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: t.nav.home, item: config.domain + r.home }, { "@type": "ListItem", position: 2, name: t.blogLabel || "Blog", item: config.domain + r.blog }, { "@type": "ListItem", position: 3, name: d.title }] }],
+      body: `${pageHero(p.photo, `<a href="${r.blog}">${t.blogLabel || "Blog"}</a> · ${t.placeName || "Merzouga"}`, d.title, d.intro)}
 <section class="section"><article class="wrap narrow prose reveal">${d.body}
 <div class="post-cta"><h3>${t.ctaTitle}</h3><p>${t.ctaText}</p><a class="btn btn-gold" href="${wa(lang)}" target="_blank" rel="noopener">${icon("wa", 20)} ${t.whatsapp}</a></div>
 </article></section>
-<section class="section sand"><div class="wrap"><div class="head"><h2>Blog</h2></div><div class="grid-3">${others.map(x => postCard(x, lang)).join("")}</div></div></section>`,
+<section class="section sand"><div class="wrap"><div class="head"><h2>${t.blogLabel || "Blog"}</h2></div><div class="grid-3">${others.map(x => postCard(x, lang)).join("")}</div></div></section>`,
     }));
   });
 
   // CONTACT
-  const f = t.form;
+  const f = t.form, pay = PAY[lang];
   add(r.contact, lang, "contact", layout({
     lang, title: t.contactPageTitle, desc: t.contactPageDesc, key: "contact", schema: [businessSchema(lang)],
     body: `${pageHero("camel3", t.heroKicker, t.contactTitle, t.contactText)}
@@ -634,21 +671,25 @@ ${cta(lang)}`,
       <div class="row"><label>${f.phone}<input name="phone" autocomplete="tel"></label><label>${f.guests}<input type="number" min="1" name="guests"></label></div>
       <label>${f.dates}<input name="dates" placeholder="${esc(t.datesPh)}"></label>
       <fieldset><legend>${f.interest}</legend><div class="chips">${activities.map(a => `<label class="chip"><input type="checkbox" name="activities" value="${esc(a[lang].name)}"><span>${a[lang].name.split(" (")[0]}</span></label>`).join("")}</div></fieldset>
+      <div class="row"><label>${pay.form}<select name="payment"><option value="">—</option>${pay.options.map(o => `<option>${esc(o)}</option>`).join("")}</select></label><label class="chip chip-guide"><input type="checkbox" name="russian-guide" value="yes"><span>${pay.guide}</span></label></div>
       <label>${f.message}<textarea name="message" rows="5"></textarea></label>
       <button class="btn btn-gold" type="submit">${f.send}</button>
       <p class="thanks" id="thanks" hidden>${f.thanks}</p>
     </form>
     <aside class="contact-side reveal">
       <a class="btn btn-gold full" href="${wa(lang)}" target="_blank" rel="noopener">${icon("wa", 20)} ${t.whatsapp}</a>
+      ${t.telegram ? telegramBtn(t) : ""}
       <ul>
         <li><b>WhatsApp</b><a href="${wa(lang)}" target="_blank" rel="noopener">${config.whatsappDisplay}</a></li>
         <li><b>Email</b><a href="mailto:${config.email}">${config.email}</a></li>
-        <li><b>${t.addressLabel}</b>${config.address}</li>
+        <li><b>${t.addressLabel}</b>${t.address || config.address}</li>
       </ul>
-      <iframe title="Merzouga map" loading="lazy" src="https://www.google.com/maps?q=Erg+Chebbi+Merzouga&z=11&output=embed"></iframe>
+      <iframe title="${esc(t.mapTitle || "Merzouga map")}" loading="lazy" src="https://www.google.com/maps?q=Erg+Chebbi+Merzouga&z=11&output=embed"></iframe>
     </aside>
   </div>
 </section>
+${paymentBlock(lang)}
+${t.guideTitle ? `<section class="section sand"><div class="wrap narrow reveal"><h2>${t.guideTitle}</h2><p>${t.guideText} <a href="${R[lang].guide}">${t.guideLink} →</a></p></div></section>` : ""}
 <script>if(location.search.indexOf('sent=1')>-1){document.getElementById('thanks').hidden=false}</script>`,
   }));
 
@@ -693,6 +734,21 @@ ${extra}</div></section>`;
     lang, title: `${lg.about.title} | ${config.brand}`, desc: lg.about.intro, key: "about",
     body: legalBody(lg.about, `<p><a class="btn btn-gold" href="${wa(lang)}" target="_blank" rel="noopener">${icon("wa", 20)} WhatsApp</a></p>\n<p><a href="${R[lang].terms}">${esc(lg.nav.terms)}</a></p>\n`),
   }));
+
+  // PÁGINAS PROPIAS DEL IDIOMA (p. ej. "Сахара для туристов из России")
+  for (const [k, pg] of Object.entries(EXTRA[lang] || {})) {
+    add(pg.path, lang, `page:${k}`, layout({
+      lang, title: pg.title, desc: pg.desc, key: `page:${k}`, ogImage: pg.photo,
+      schema: [{ "@context": "https://schema.org", "@type": "Article", headline: pg.h1, description: pg.desc, inLanguage: META[lang].hreflang, mainEntityOfPage: config.domain + pg.path, author: { "@type": "Organization", name: config.brand }, publisher: { "@type": "Organization", name: config.brand, url: config.domain } },
+        { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: t.nav.home, item: config.domain + r.home }, { "@type": "ListItem", position: 2, name: pg.h1 }] }],
+      body: `${pageHero(pg.photo, pg.kicker, pg.h1, pg.intro)}
+<section class="section"><article class="wrap narrow prose reveal">
+${pg.sections.map(x => `<h2>${x.h}</h2>${x.p.map(y => `<p>${y}</p>`).join("")}${x.items.length ? `<ul>${x.items.map(y => `<li>${y}</li>`).join("")}</ul>` : ""}${x.after ? `<p>${x.after}</p>` : ""}`).join("\n")}
+</article></section>
+${pg.payment ? paymentBlock(lang, " sand") : ""}
+${cta(lang)}`,
+    }));
+  }
 }
 
 // ---------- escribir ----------
@@ -711,7 +767,34 @@ fs.writeFileSync(path.join(out, "favicon.svg"), `<svg xmlns="http://www.w3.org/2
 fs.writeFileSync(path.join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${config.domain}/sitemap.xml\n`);
 const today = new Date().toISOString().slice(0, 10);
 // sitemap con las versiones de cada idioma (hreflang), como recomienda Google
-const sitemapUrl = ([p, , , key]) => `  <url>\n    <loc>${config.domain + p}</loc>\n    <lastmod>${today}</lastmod>\n${LANGS.map(l => `    <xhtml:link rel="alternate" hreflang="${META[l].hreflang}" href="${config.domain + pathFor(key, l)}"/>`).join("\n")}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${config.domain + pathFor(key, "en")}"/>\n  </url>`;
+const sitemapUrl = ([p, , lang, key]) => { const ls = langsFor(key); return `  <url>\n    <loc>${config.domain + p}</loc>\n    <lastmod>${today}</lastmod>\n${ls.map(l => `    <xhtml:link rel="alternate" hreflang="${META[l].hreflang}" href="${config.domain + pathFor(key, l)}"/>`).join("\n")}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${config.domain + pathFor(key, ls.includes("en") ? "en" : lang)}"/>\n  </url>`; };
 fs.writeFileSync(path.join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${pages.map(sitemapUrl).join("\n")}\n</urlset>\n`);
 fs.writeFileSync(path.join(out, "404.html"), layout({ lang: "en", title: "Page not found | " + config.brand, desc: "Page not found", key: "404", noindex: true, body: pageHero("dunes", "404", "Lost in the dunes?", `<a class="btn btn-gold" href="/">Home</a>`) }));
+
+// ---------- llms.txt (resumen del sitio para asistentes de IA) ----------
+const pageTitle = html => (html.match(/<title>([^<]*)<\/title>/) || [])[1]?.replace(/&amp;/g, "&").replace(/&quot;/g, '"') || "";
+const pageDesc = html => (html.match(/<meta name="description" content="([^"]*)"/) || [])[1]?.replace(/&amp;/g, "&").replace(/&quot;/g, '"') || "";
+const llmsMain = ["home", "camp", "acts", "transfers", "contact", "blog", "about", "terms"];
+fs.writeFileSync(path.join(out, "llms.txt"), `# ${config.brand}
+
+> Luxury desert camp in the Erg Chebbi dunes of Merzouga (Sahara, Morocco): private luxury tents with private bathrooms and air conditioning, quad, buggy, 4x4, enduro motorbike and camel activities, and private airport transfers (Errachidia, Ouarzazate, Marrakech, Fes, Casablanca). Trade name of STE CORAZON DE MARRUECOS SARL, Merzouga. Prices on request (tailor-made). Payment: bank transfer, card, Wise, PayPal, or cash in EUR or USD. Russian-speaking guide on request, subject to availability.
+
+Contact: WhatsApp ${config.whatsappDisplay} · ${config.email}
+Languages: ${LANGS.map(l => `${META[l].label} (${config.domain}${R[l].home})`).join(", ")}
+
+${LANGS.map(l => `## ${META[l].label}
+
+${pages.filter(([, , pl, k]) => pl === l && (llmsMain.includes(k) || k.startsWith("page:"))).map(([p, html]) => `- [${pageTitle(html)}](${config.domain + p}): ${pageDesc(html)}`).join("\n")}
+${pages.filter(([, , pl, k]) => pl === l && k.startsWith("act:")).length ? `- ${T[l].nav.acts}: ${pages.filter(([, , pl, k]) => pl === l && k.startsWith("act:")).map(([p, html]) => `[${pageTitle(html).split(" | ")[0]}](${config.domain + p})`).join(", ")}` : ""}
+- ${T[l].blogLabel || "Blog"}: ${pages.filter(([, , pl, k]) => pl === l && k.startsWith("post:")).map(([p, html]) => `[${pageTitle(html).split(" | ")[0]}](${config.domain + p})`).join(", ")}`).join("\n\n")}
+`);
+
+// ---------- IndexNow (Yandex, Bing…) ----------
+// El archivo de clave se publica en la raíz (/<clave>.txt). Al publicar en Netlify, el plugin
+// netlify/plugins/indexnow avisa a Yandex y Bing de las URLs nuevas o cambiadas (compara con indexnow.json).
+if (config.indexNowKey) {
+  fs.writeFileSync(path.join(out, `${config.indexNowKey}.txt`), config.indexNowKey);
+  const hashes = Object.fromEntries(pages.map(([p, html]) => [config.domain + p, crypto.createHash("sha1").update(html.replace(/© \d{4}/, "")).digest("hex").slice(0, 16)]));
+  fs.writeFileSync(path.join(out, "indexnow.json"), JSON.stringify({ key: config.indexNowKey, host: new URL(config.domain).host, urls: hashes }));
+}
 console.log("Pages:", pages.length);

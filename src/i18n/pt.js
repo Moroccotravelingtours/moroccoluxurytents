@@ -403,7 +403,7 @@ export default {
     },
     "what-to-pack-sahara-desert-camp": {
       slug: "o-que-levar-acampamento-deserto-saara",
-      title: "O que levar para uma noite num acampamento no deserto do Saara",
+      title: "O que levar para uma noite num acampamento no deserto do Saara", metaTitle: "O que levar para uma noite no deserto do Saara", metaTitle: "O que levar para uma noite no deserto do Saara", metaTitle: "O que levar para uma noite no deserto do Saara",
       desc: "O que levar para um acampamento de luxo em Merzouga: roupa para cada estação, proteção solar, dicas de fotografia e o que não precisa de levar.",
       intro: "Passar uma noite no Saara é mais fácil do que pensa — sobretudo num acampamento de luxo. Esta é a nossa lista simples, preparada pela nossa equipa em Merzouga.",
       body: `

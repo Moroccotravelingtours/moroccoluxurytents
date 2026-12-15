@@ -272,7 +272,7 @@ export default {
   posts: {
     "things-to-do-in-merzouga": {
       slug: "que-faire-a-merzouga",
-      title: "12 choses à faire à Merzouga et dans les dunes de l'Erg Chebbi",
+      title: "12 choses à faire à Merzouga et dans les dunes de l'Erg Chebbi", metaTitle: "12 choses à faire à Merzouga et dans l'Erg Chebbi", metaTitle: "12 choses à faire à Merzouga et dans l'Erg Chebbi", metaTitle: "12 choses à faire à Merzouga et dans l'Erg Chebbi",
       desc: "Que faire à Merzouga : dromadaire au coucher du soleil, quad, buggy, 4x4, sandboard, étoiles, musique gnaoua à Khamlia, nomades et marché de Rissani.",
       intro: "Merzouga, c'est bien plus qu'une nuit dans les dunes. Voici les expériences que recommande notre équipe sur place, de l'aventure à la culture, pour vivre un ou deux jours inoubliables au Sahara.",
       body: `
@@ -292,7 +292,7 @@ export default {
     },
     "merzouga-in-winter": {
       slug: "merzouga-en-hiver",
-      title: "Merzouga en hiver : météo, que porter et pourquoi c'est magique",
+      title: "Merzouga en hiver : météo, que porter et pourquoi c'est magique", metaTitle: "Merzouga en hiver : météo, que porter et conseils", metaTitle: "Merzouga en hiver : météo, que porter et conseils", metaTitle: "Merzouga en hiver : météo, que porter et conseils",
       desc: "Merzouga en hiver : températures de décembre à février, nuits froides dans le désert, que mettre dans sa valise, Noël et Nouvel An au Sahara et comment avoir chaud.",
       intro: "Beaucoup de voyageurs nous demandent si c'est une bonne idée d'aller au Sahara en hiver. Notre réponse est oui : du soleil, presque pas de mouches, des étoiles très nettes et un désert calme. Il faut juste savoir à quoi s'attendre.",
       body: `
@@ -312,7 +312,7 @@ export default {
     },
     "erg-chebbi-vs-erg-chigaga": {
       slug: "erg-chebbi-ou-erg-chigaga",
-      title: "Erg Chebbi ou Erg Chigaga : quelles dunes du Sahara choisir ?",
+      title: "Erg Chebbi ou Erg Chigaga : quelles dunes du Sahara choisir ?", metaTitle: "Erg Chebbi ou Erg Chigaga : quelles dunes choisir ?", metaTitle: "Erg Chebbi ou Erg Chigaga : quelles dunes choisir ?", metaTitle: "Erg Chebbi ou Erg Chigaga : quelles dunes choisir ?",
       desc: "Erg Chebbi (Merzouga) ou Erg Chigaga (M'Hamid) ? Comparatif des deux grands ergs du Maroc : accès, distances, dunes, campements, activités et lequel choisir.",
       intro: "Le Maroc compte deux grandes mers de dunes : l'Erg Chebbi près de Merzouga et l'Erg Chigaga au-delà de M'Hamid. Toutes deux sont magnifiques, mais l'expérience est différente. Voici un comparatif honnête de notre équipe.",
       body: `
@@ -403,7 +403,7 @@ export default {
     },
     "what-to-pack-sahara-desert-camp": {
       slug: "que-mettre-dans-sa-valise-desert-sahara",
-      title: "Que mettre dans sa valise pour une nuit dans le désert du Sahara",
+      title: "Que mettre dans sa valise pour une nuit dans le désert du Sahara", metaTitle: "Que mettre dans sa valise pour une nuit au Sahara", metaTitle: "Que mettre dans sa valise pour une nuit au Sahara", metaTitle: "Que mettre dans sa valise pour une nuit au Sahara",
       desc: "Liste pour un campement de luxe à Merzouga : vêtements selon la saison, protection solaire, conseils photo et ce qu'il est inutile d'emporter.",
       intro: "Passer une nuit dans le Sahara est plus simple qu'on ne le pense — surtout dans un campement de luxe. Voici notre liste simple, préparée par notre équipe à Merzouga.",
       body: `

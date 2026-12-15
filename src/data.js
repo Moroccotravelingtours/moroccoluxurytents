@@ -10,6 +10,12 @@ export const config = {
   address: "Erg Chebbi dunes, Merzouga 52202, Morocco",
   instagram: "https://instagram.com/",
   facebook: "https://facebook.com/",
+  // TODO Telegram: tu usuario de Telegram sin @ (ej. "moroccoluxurytents"). Vacío = el botón no aparece.
+  telegram: "",
+  // TODO Yandex Webmaster: el código de la meta etiqueta yandex-verification (solo el valor de content).
+  yandexVerification: "",
+  // IndexNow (Yandex y Bing): clave pública; el archivo /<clave>.txt se crea solo al compilar.
+  indexNowKey: "52484224a968f75425223a109855f94a",
 };
 
 // Fotos: el sitio intenta primero el archivo local /images/<archivo>.

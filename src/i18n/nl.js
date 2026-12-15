@@ -292,7 +292,7 @@ export default {
     },
     "merzouga-in-winter": {
       slug: "merzouga-in-de-winter",
-      title: "Merzouga in de winter: weer, wat je aantrekt en waarom het magisch is",
+      title: "Merzouga in de winter: weer, wat je aantrekt en waarom het magisch is", metaTitle: "Merzouga in de winter: weer, kleding en tips", metaTitle: "Merzouga in de winter: weer, kleding en tips", metaTitle: "Merzouga in de winter: weer, kleding en tips",
       desc: "Merzouga in de winter: temperaturen van december tot februari, koude woestijnnachten, paklijst, kerst en oud en nieuw in de Sahara en hoe je warm blijft.",
       intro: "Veel reizigers vragen ons of de Sahara in de winter een goed idee is. Ons antwoord: ja! Zonnige dagen, bijna geen vliegen, kraakheldere sterren en een rustige woestijn. Je moet alleen weten wat je kunt verwachten.",
       body: `
@@ -386,7 +386,7 @@ export default {
     },
     "quad-vs-buggy-vs-4x4-merzouga": {
       slug: "quad-buggy-of-4x4-merzouga",
-      title: "Quad, buggy of 4x4 in Merzouga: welk woestijnavontuur kies je?",
+      title: "Quad, buggy of 4x4 in Merzouga: welk woestijnavontuur kies je?", metaTitle: "Quad, buggy of 4x4 in Merzouga: wat kies je?", metaTitle: "Quad, buggy of 4x4 in Merzouga: wat kies je?", metaTitle: "Quad, buggy of 4x4 in Merzouga: wat kies je?",
       desc: "Quad, buggy, 4x4-tocht of enduro in Merzouga? Vergelijk de belevenissen en kies het woestijnavontuur dat het best bij u past.",
       intro: "De duinen van Erg Chebbi zijn een natuurlijke speeltuin voor liefhebbers van motorsport. Maar welk voertuig past bij u? Hier is een eenvoudige vergelijking van onze lokale gidsen.",
       body: `

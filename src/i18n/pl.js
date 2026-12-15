@@ -272,7 +272,7 @@ export default {
   posts: {
     "things-to-do-in-merzouga": {
       slug: "co-robic-w-merzoudze",
-      title: "12 rzeczy, które warto zrobić w Merzoudze i na wydmach Erg Chebbi",
+      title: "12 rzeczy, które warto zrobić w Merzoudze i na wydmach Erg Chebbi", metaTitle: "12 rzeczy do zrobienia w Merzoudze i na Erg Chebbi", metaTitle: "12 rzeczy do zrobienia w Merzoudze i na Erg Chebbi", metaTitle: "12 rzeczy do zrobienia w Merzoudze i na Erg Chebbi",
       desc: "Co robić w Merzoudze: wielbłąd o zachodzie słońca, quady i buggy, wycieczka 4x4, sandboard, gwiazdy, muzyka gnawa w Khamlii, nomadzi i targ w Rissani.",
       intro: "Merzouga to coś więcej niż jedna noc na wydmach. Oto atrakcje, które poleca nasz zespół na miejscu, od przygody po kulturę, na jeden lub dwa niezapomniane dni na Saharze.",
       body: `
@@ -292,7 +292,7 @@ export default {
     },
     "merzouga-in-winter": {
       slug: "merzouga-zima",
-      title: "Merzouga zimą: pogoda, w co się ubrać i dlaczego jest magicznie",
+      title: "Merzouga zimą: pogoda, w co się ubrać i dlaczego jest magicznie", metaTitle: "Merzouga zimą: pogoda, ubrania i porady", metaTitle: "Merzouga zimą: pogoda, ubrania i porady", metaTitle: "Merzouga zimą: pogoda, ubrania i porady",
       desc: "Merzouga zimą: temperatury od grudnia do lutego, zimne noce na pustyni, co spakować, Boże Narodzenie i Sylwester na Saharze i jak nie zmarznąć.",
       intro: "Wielu podróżnych pyta nas, czy zimą warto jechać na Saharę. Nasza odpowiedź brzmi: tak! Słoneczne dni, prawie bez much, krystaliczne gwiazdy i spokojna pustynia. Trzeba tylko wiedzieć, czego się spodziewać.",
       body: `

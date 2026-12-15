@@ -169,8 +169,8 @@ p+p{margin-top:1em}
 .form{display:grid;gap:1.2rem}
 .form .row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
 .form label{display:grid;gap:.4rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.form input,.form textarea{font:300 1rem var(--sans);padding:.9em 1em;border:1px solid var(--sand2);background:#fff;border-radius:var(--r);color:var(--text);text-transform:none;letter-spacing:0}
-.form input:focus,.form textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+.form input,.form textarea,.form select{font:300 1rem var(--sans);padding:.9em 1em;border:1px solid var(--sand2);background:#fff;border-radius:var(--r);color:var(--text);text-transform:none;letter-spacing:0}
+.form input:focus,.form textarea:focus,.form select:focus{outline:2px solid var(--gold);border-color:transparent}
 .form fieldset{border:0}
 .form legend{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.6rem}
 .chips{display:flex;flex-wrap:wrap;gap:.5rem}
@@ -180,6 +180,8 @@ p+p{margin-top:1em}
 .chip input:checked+span{background:var(--ink);color:var(--gold);border-color:var(--ink)}
 .chip input:focus-visible+span{outline:2px solid var(--gold)}
 .form .btn{justify-self:start}
+.form .chip-guide{align-self:end;padding-bottom:.35rem}
+.pay-note{background:var(--sand);border-left:3px solid var(--gold);padding:1rem 1.2rem;margin:1rem 0}
 .thanks{color:var(--terra);font-weight:400}
 .contact-side ul{list-style:none;margin:1.8rem 0}
 .contact-side li{padding:.9rem 0;border-bottom:1px solid var(--sand2);display:grid}

@@ -50,7 +50,7 @@ export const posts = [
     photo: "stars",
     date: "2026-12-10",
     en: {
-      title: "Merzouga in Winter: Weather, What to Wear and Why It Is Magical",
+      title: "Merzouga in Winter: Weather, What to Wear and Why It Is Magical", metaTitle: "Merzouga in Winter: Weather, What to Wear, Why Go", metaTitle: "Merzouga in Winter: Weather, What to Wear, Why Go", metaTitle: "Merzouga in Winter: Weather, What to Wear, Why Go",
       desc: "Merzouga in winter: temperatures from December to February, cold desert nights, what to pack, Christmas and New Year in the Sahara and how to stay warm.",
       intro: "Many travellers ask us if it is a good idea to visit the Sahara in winter. Our answer is yes: sunny days, very few flies, crystal-clear stars and a calm desert. You just need to know what to expect.",
       body: `
@@ -69,7 +69,7 @@ export const posts = [
 <p>Do you want to spend a winter night in the Sahara? <a href="/contact/">Write to us</a> with your dates.</p>`,
     },
     es: {
-      title: "Merzouga en invierno: clima, qué ropa llevar y por qué es mágico",
+      title: "Merzouga en invierno: clima, qué ropa llevar y por qué es mágico", metaTitle: "Merzouga en invierno: clima, qué ropa llevar y consejos", metaTitle: "Merzouga en invierno: clima, qué ropa llevar y consejos", metaTitle: "Merzouga en invierno: clima, qué ropa llevar y consejos",
       desc: "Merzouga en invierno: temperaturas de diciembre a febrero, noches frías en el desierto, qué llevar, Navidad y Fin de Año en el Sáhara y cómo no pasar frío.",
       intro: "Muchos viajeros nos preguntan si es buena idea ir al Sáhara en invierno. Nuestra respuesta es sí: días de sol, casi sin moscas, estrellas nítidas y un desierto tranquilo. Solo hay que saber qué esperar.",
       body: `
@@ -94,7 +94,7 @@ export const posts = [
     photo: "dunes2",
     date: "2026-12-10",
     en: {
-      title: "Erg Chebbi or Erg Chigaga: Which Sahara Dunes Should You Choose?",
+      title: "Erg Chebbi or Erg Chigaga: Which Sahara Dunes Should You Choose?", metaTitle: "Erg Chebbi or Erg Chigaga: Which Sahara Dunes to Choose?", metaTitle: "Erg Chebbi or Erg Chigaga: Which Sahara Dunes to Choose?", metaTitle: "Erg Chebbi or Erg Chigaga: Which Sahara Dunes to Choose?",
       desc: "Erg Chebbi (Merzouga) or Erg Chigaga (M'Hamid)? Compare Morocco's two great dune seas: access, distances, dunes, camps, activities and which one suits your trip.",
       intro: "Morocco has two great seas of Sahara dunes: Erg Chebbi near Merzouga and Erg Chigaga beyond M'Hamid. Both are beautiful, but they offer a different experience. Here is an honest comparison from our team.",
       body: `
@@ -258,7 +258,7 @@ export const posts = [
     photo: "quad",
     date: "2026-11-15",
     en: {
-      title: "Quad, Buggy or 4x4 in Merzouga: Which Desert Adventure to Choose?",
+      title: "Quad, Buggy or 4x4 in Merzouga: Which Desert Adventure to Choose?", metaTitle: "Quad, Buggy or 4x4 in Merzouga: Which to Choose?", metaTitle: "Quad, Buggy or 4x4 in Merzouga: Which to Choose?", metaTitle: "Quad, Buggy or 4x4 in Merzouga: Which to Choose?",
       desc: "Quad bike, dune buggy, 4x4 tour or enduro motorbike in Merzouga? Compare the experiences and choose the best desert adventure for you.",
       intro: "The Erg Chebbi dunes are a natural playground for motor lovers. But which vehicle is right for you? Here is a simple comparison from our local guides.",
       body: `
@@ -274,7 +274,7 @@ export const posts = [
 <p>Of course! A perfect day could start with a 4x4 tour in the morning, quad or buggy in the afternoon and a <a href="/activities/camel-trek-sunset-merzouga/">camel trek at sunset</a> before dinner at the camp. <a href="/activities/">See all our activities</a> or <a href="/contact/">ask us for a tailor-made programme</a>.</p>`,
     },
     es: {
-      title: "¿Quad, buggy o 4x4 en Merzouga? Qué aventura elegir en el desierto",
+      title: "¿Quad, buggy o 4x4 en Merzouga? Qué aventura elegir en el desierto", metaTitle: "¿Quad, buggy o 4x4 en Merzouga? Qué aventura elegir", metaTitle: "¿Quad, buggy o 4x4 en Merzouga? Qué aventura elegir", metaTitle: "¿Quad, buggy o 4x4 en Merzouga? Qué aventura elegir",
       desc: "¿Quad, buggy, tour en 4x4 o moto enduro en Merzouga? Compara las experiencias y elige la mejor aventura en el desierto para ti.",
       intro: "Las dunas de Erg Chebbi son un patio de juegos natural para los amantes del motor. Pero ¿qué vehículo es el tuyo? Aquí tienes una comparación sencilla de nuestros guías locales.",
       body: `
@@ -321,7 +321,7 @@ export const posts = [
 <p>In a luxury tent you have real beds, towels, blankets, toiletries and a private bathroom with hot shower. You do not need a sleeping bag or camping equipment — just bring yourself and your curiosity. Any questions? <a href="/contact/">Write to us</a>.</p>`,
     },
     es: {
-      title: "Qué llevar para una noche en un campamento del desierto del Sáhara",
+      title: "Qué llevar para una noche en un campamento del desierto del Sáhara", metaTitle: "Qué llevar a un campamento en el desierto del Sáhara", metaTitle: "Qué llevar a un campamento en el desierto del Sáhara", metaTitle: "Qué llevar a un campamento en el desierto del Sáhara",
       desc: "Lista de equipaje para un campamento de lujo en Merzouga: ropa para cada estación, protección solar, consejos de fotografía y lo que no necesitas llevar.",
       intro: "Pasar una noche en el Sáhara es más fácil de lo que piensas, sobre todo en un campamento de lujo. Esta es nuestra lista sencilla, preparada por nuestro equipo en Merzouga.",
       body: `

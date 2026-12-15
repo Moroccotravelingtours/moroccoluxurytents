@@ -403,7 +403,7 @@ export default {
     },
     "what-to-pack-sahara-desert-camp": {
       slug: "cosa-portare-campo-deserto-sahara",
-      title: "Cosa portare per una notte in un campo nel deserto del Sahara",
+      title: "Cosa portare per una notte in un campo nel deserto del Sahara", metaTitle: "Cosa portare per una notte nel deserto del Sahara", metaTitle: "Cosa portare per una notte nel deserto del Sahara", metaTitle: "Cosa portare per una notte nel deserto del Sahara",
       desc: "Cosa mettere in valigia per un campo di lusso a Merzouga: abbigliamento per ogni stagione, protezione solare, consigli per le foto e cosa non serve.",
       intro: "Passare una notte nel Sahara è più semplice di quanto pensi, soprattutto in un campo di lusso. Ecco la nostra lista semplice, preparata dal nostro staff a Merzouga.",
       body: `
