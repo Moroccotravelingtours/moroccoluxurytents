@@ -263,13 +263,31 @@ export default {
     kicker: "Transferes privados",
     title: "Transferes de aeroportos e cidades para Merzouga",
     text: "Organizamos transferes privados para o nosso acampamento a partir de todos os aeroportos e cidades de Marrocos — com motorista profissional, veículo confortável com ar condicionado e paragens onde quiser.",
-    points: ["Receção na zona de chegadas do aeroporto", "Veículo moderno com ar condicionado (4x4 ou carrinha)", "Motorista profissional que fala inglês ou espanhol", "Paragens para fotografias, almoço e visitas pelo caminho", "Rotas de vários dias pelo vale do Dadès, as gargantas do Todra ou o vale do Ziz", "Transfere de regresso para qualquer cidade ou aeroporto"],
+    points: ["Aeroporto de Errachidia, o mais próximo das dunas (cerca de 2 h): voo direto da Vueling desde Barcelona a partir de 30 de dezembro de 2026", "Receção na zona de chegadas do aeroporto", "Veículo moderno com ar condicionado (4x4 ou carrinha)", "Motorista profissional que fala inglês ou espanhol", "Paragens para fotografias, almoço e visitas pelo caminho", "Rotas de vários dias pelo vale do Dadès, as gargantas do Todra ou o vale do Ziz", "Transfere de regresso para qualquer cidade ou aeroporto"],
     airportsTitle: "Aeroportos que servimos",
     timeLabel: "Tempo de viagem até Merzouga",
     note: "Tempos aproximados. As viagens longas podem transformar-se num circuito privado de 2 ou 3 dias com uma noite pelo caminho.",
   },
 
   posts: {
+    "errachidia-airport-to-merzouga": {
+      slug: "aeroporto-errachidia-merzouga",
+      title: "Aeroporto de Errachidia a Merzouga: voos, transfer e acampamento",
+      desc: "Errachidia, o aeroporto mais próximo de Merzouga: novo voo direto da Vueling desde Barcelona, voos de Casablanca e Marraquexe e transfer privado para o nosso acampamento.",
+      intro: "O aeroporto de Errachidia fica a apenas cerca de duas horas de estrada das dunas do Erg Chebbi. Com o novo voo direto desde Barcelona, é agora a forma mais fácil de chegar ao nosso acampamento em Merzouga. Eis tudo o que precisa de saber.",
+      body: `
+<h2>O aeroporto mais próximo das dunas</h2>
+<p>O aeroporto Moulay Ali Cherif de Errachidia (código ERH) fica a cerca de 130 km de Merzouga, aproximadamente 2 horas de estrada passando por Erfoud. Em comparação, de Marraquexe são 9 a 10 horas de carro e de Fez 7 a 8 horas (veja todos os <a href="{transfers}">tempos de transfer</a>).</p>
+<h2>Que voos chegam a Errachidia</h2>
+<p>A Vueling abre um <strong>voo direto de Barcelona para Errachidia</strong>, com o primeiro voo previsto para 30 de dezembro de 2026 e, no início, dois voos por semana. A Royal Air Maroc voa de Casablanca e a Ryanair de Marraquexe, e em algumas épocas há voos de Paris. Os dias e horários mudam: confirme-os sempre com a companhia.</p>
+<h2>O seu transfer privado para o acampamento</h2>
+<p>O nosso motorista espera-o à saída com uma placa com o seu nome e leva-o pelo vale do Ziz e por Erfoud até Merzouga. Ao pôr do sol pode chegar ao acampamento de <a href="{act:camel-trek-sunset-merzouga}">camelo</a>; depois de um voo tardio levamo-lo diretamente à tenda de 4x4. O transfer de regresso é ajustado à hora do seu voo.</p>
+<h2>Ideias para uma estadia curta</h2>
+<p>Com duas noites aproveita um dia inteiro no deserto: <a href="{act:4x4-desert-tour-merzouga}">passeio de 4x4</a> com uma <a href="{act:nomad-family-visit}">família nómada</a>, <a href="{act:gnawa-music-khamlia}">música gnawa em Khamlia</a>, <a href="{act:quad-atv-merzouga}">moto-quatro</a> ou <a href="{act:buggy-merzouga}">buggy</a> e um <a href="{act:private-dinner-dunes}">jantar privado nas dunas</a>. Leia também <a href="{post:things-to-do-in-merzouga}">o que fazer em Merzouga</a> e <a href="{post:merzouga-in-winter}">Merzouga no inverno</a>.</p>
+<h2>O aeroporto de Errachidia em resumo</h2>
+<ul><li>Cerca de 130 km e 2 horas de estrada até Merzouga</li><li>Voo direto da Vueling desde Barcelona a partir de 30 de dezembro de 2026</li><li>Voos de Casablanca e Marraquexe</li><li>Transfer privado com paragens, de 4x4 no deserto</li><li>Chegada ao acampamento de camelo ou de 4x4</li></ul>
+<p>Envie-nos os horários dos voos e as noites que quer no deserto: <a href="{contact}">escreva-nos</a> e organizamos o transfer e a sua estadia no nosso <a href="{camp}">acampamento de luxo</a>.</p>`,
+    },
     "things-to-do-in-merzouga": {
       slug: "o-que-fazer-em-merzouga",
       title: "12 coisas para fazer em Merzouga e nas dunas de Erg Chebbi",

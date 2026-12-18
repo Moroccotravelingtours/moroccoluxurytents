@@ -263,13 +263,31 @@ export default {
     kicker: "Trasferimenti privati",
     title: "Trasferimenti da aeroporti e città a Merzouga",
     text: "Organizziamo trasferimenti privati al nostro campo da tutti gli aeroporti e le città del Marocco, con autista professionista, veicolo comodo e climatizzato e soste dove preferisci.",
-    points: ["Accoglienza nella sala arrivi dell'aeroporto", "Veicolo moderno climatizzato (4x4 o minivan)", "Autista professionista che parla inglese o spagnolo", "Soste per foto, pranzo e visite lungo il percorso", "Itinerari di più giorni nella valle del Dadès, nelle gole del Todra o nella valle dello Ziz", "Trasferimento di ritorno verso qualsiasi città o aeroporto"],
+    points: ["Aeroporto di Errachidia, il più vicino alle dune (circa 2 h): volo diretto Vueling da Barcellona dal 30 dicembre 2026", "Accoglienza nella sala arrivi dell'aeroporto", "Veicolo moderno climatizzato (4x4 o minivan)", "Autista professionista che parla inglese o spagnolo", "Soste per foto, pranzo e visite lungo il percorso", "Itinerari di più giorni nella valle del Dadès, nelle gole del Todra o nella valle dello Ziz", "Trasferimento di ritorno verso qualsiasi città o aeroporto"],
     airportsTitle: "Aeroporti serviti",
     timeLabel: "Tempo di guida fino a Merzouga",
     note: "Tempi indicativi. I viaggi lunghi possono diventare un tour privato di 2 o 3 giorni con una notte lungo il percorso.",
   },
 
   posts: {
+    "errachidia-airport-to-merzouga": {
+      slug: "aeroporto-errachidia-merzouga",
+      title: "Aeroporto di Errachidia a Merzouga: voli, transfer e campo nel deserto",
+      desc: "Errachidia, l'aeroporto più vicino a Merzouga: nuovo volo diretto Vueling da Barcellona, voli da Casablanca e Marrakech e transfer privato al nostro campo di lusso.",
+      intro: "L'aeroporto di Errachidia è a circa due ore di strada dalle dune dell'Erg Chebbi. Con il nuovo volo diretto da Barcellona è ora il modo più semplice per raggiungere il nostro campo a Merzouga. Ecco tutto quello che serve sapere.",
+      body: `
+<h2>L'aeroporto più vicino alle dune</h2>
+<p>L'aeroporto Moulay Ali Cherif di Errachidia (codice ERH) si trova a circa 130 km da Merzouga, più o meno 2 ore di strada passando da Erfoud. Per confronto, da Marrakech servono 9–10 ore di auto e da Fès 7–8 ore (vedi tutti i <a href="{transfers}">tempi di transfer</a>).</p>
+<h2>Quali voli arrivano a Errachidia</h2>
+<p>Vueling apre un <strong>volo diretto da Barcellona a Errachidia</strong>, con il primo volo previsto per il 30 dicembre 2026 e, all'inizio, due voli a settimana. Royal Air Maroc vola da Casablanca e Ryanair da Marrakech, e in alcune stagioni ci sono voli da Parigi. Giorni e orari cambiano: controllali sempre con la compagnia.</p>
+<h2>Il tuo transfer privato al campo</h2>
+<p>Il nostro autista ti aspetta all'uscita con un cartello con il tuo nome e ti porta lungo la valle dello Ziz ed Erfoud fino a Merzouga. Al tramonto puoi arrivare al campo in <a href="{act:camel-trek-sunset-merzouga}">cammello</a>; dopo un volo serale ti portiamo direttamente alla tenda in 4x4. Il transfer di ritorno segue l'orario del tuo volo.</p>
+<h2>Idee per un soggiorno breve</h2>
+<p>Con due notti ti godi una giornata intera nel deserto: <a href="{act:4x4-desert-tour-merzouga}">giro in 4x4</a> con una <a href="{act:nomad-family-visit}">famiglia nomade</a>, <a href="{act:gnawa-music-khamlia}">musica gnawa a Khamlia</a>, <a href="{act:quad-atv-merzouga}">quad</a> o <a href="{act:buggy-merzouga}">buggy</a> e una <a href="{act:private-dinner-dunes}">cena privata tra le dune</a>. Leggi anche <a href="{post:things-to-do-in-merzouga}">cosa fare a Merzouga</a> e <a href="{post:merzouga-in-winter}">Merzouga in inverno</a>.</p>
+<h2>L'aeroporto di Errachidia in breve</h2>
+<ul><li>Circa 130 km e 2 ore di strada fino a Merzouga</li><li>Volo diretto Vueling da Barcellona dal 30 dicembre 2026</li><li>Voli da Casablanca e Marrakech</li><li>Transfer privato con soste, in 4x4 nel deserto</li><li>Arrivo al campo in cammello o in 4x4</li></ul>
+<p>Mandaci gli orari dei voli e le notti che desideri nel deserto: <a href="{contact}">scrivici</a> e organizziamo il transfer e il soggiorno nel nostro <a href="{camp}">campo di lusso</a>.</p>`,
+    },
     "things-to-do-in-merzouga": {
       slug: "cosa-fare-a-merzouga",
       title: "12 cose da fare a Merzouga e sulle dune dell'Erg Chebbi",

@@ -263,13 +263,31 @@ export default {
     kicker: "Private Transfers",
     title: "Transfers von Flughäfen und Städten nach Merzouga",
     text: "Wir organisieren private Transfers zu unserem Camp von allen Flughäfen und Städten Marokkos – mit professionellem Fahrer, bequemem klimatisiertem Fahrzeug und Stopps, wo immer Sie möchten.",
-    points: ["Abholung in der Ankunftshalle des Flughafens", "Modernes klimatisiertes Fahrzeug (4x4 oder Minivan)", "Professioneller Englisch oder Spanisch sprechender Fahrer", "Stopps für Fotos, Mittagessen und Besichtigungen unterwegs", "Mehrtägige Routen durch das Dadès-Tal, die Todra-Schlucht oder das Ziz-Tal", "Rücktransfer in jede Stadt oder zu jedem Flughafen"],
+    points: ["Flughafen Errachidia, der nächste zu den Dünen (ca. 2 Std.): Direktflug von Vueling ab Barcelona ab 30. Dezember 2026", "Abholung in der Ankunftshalle des Flughafens", "Modernes klimatisiertes Fahrzeug (4x4 oder Minivan)", "Professioneller Englisch oder Spanisch sprechender Fahrer", "Stopps für Fotos, Mittagessen und Besichtigungen unterwegs", "Mehrtägige Routen durch das Dadès-Tal, die Todra-Schlucht oder das Ziz-Tal", "Rücktransfer in jede Stadt oder zu jedem Flughafen"],
     airportsTitle: "Flughäfen, die wir anfahren",
     timeLabel: "Fahrzeit bis Merzouga",
     note: "Die Zeiten sind ungefähre Angaben. Lange Strecken lassen sich als private 2- oder 3-Tagestour mit Übernachtung unterwegs gestalten.",
   },
 
   posts: {
+    "errachidia-airport-to-merzouga": {
+      slug: "flughafen-errachidia-merzouga",
+      title: "Flughafen Errachidia nach Merzouga: Flüge, Transfer und Wüstencamp",
+      desc: "Errachidia, der nächste Flughafen zu Merzouga: neuer Direktflug von Vueling ab Barcelona, Flüge ab Casablanca und Marrakesch und privater Transfer ins Camp.",
+      intro: "Der Flughafen Errachidia liegt nur etwa zwei Autostunden von den Dünen des Erg Chebbi entfernt. Mit dem neuen Direktflug ab Barcelona ist er jetzt der einfachste Weg zu unserem Camp in Merzouga. Hier finden Sie alles Wichtige.",
+      body: `
+<h2>Der nächste Flughafen zu den Dünen</h2>
+<p>Der Flughafen Moulay Ali Cherif in Errachidia (Code ERH) liegt etwa 130 km von Merzouga entfernt, rund 2 Stunden Fahrt über Erfoud. Zum Vergleich: Von Marrakesch sind es 9 bis 10 Stunden Fahrt, von Fès 7 bis 8 Stunden (alle <a href="{transfers}">Transferzeiten</a>).</p>
+<h2>Welche Flüge landen in Errachidia</h2>
+<p>Vueling eröffnet einen <strong>Direktflug von Barcelona nach Errachidia</strong>; der erste Flug ist für den 30. Dezember 2026 geplant, zunächst mit zwei Flügen pro Woche. Royal Air Maroc fliegt ab Casablanca, Ryanair ab Marrakesch, und saisonal gibt es Flüge ab Paris. Tage und Zeiten ändern sich – bitte immer bei der Airline prüfen.</p>
+<h2>Ihr privater Transfer ins Camp</h2>
+<p>Unser Fahrer erwartet Sie in der Ankunftshalle mit einem Namensschild und fährt Sie durch das Ziz-Tal und Erfoud nach Merzouga. Bei Sonnenuntergang können Sie das Camp auf dem <a href="{act:camel-trek-sunset-merzouga}">Kamel</a> erreichen; nach einem späten Flug bringen wir Sie im 4x4 direkt zu Ihrem Zelt. Der Rücktransfer richtet sich nach Ihrer Abflugzeit.</p>
+<h2>Ideen für einen kurzen Aufenthalt</h2>
+<p>Mit zwei Nächten genießen Sie einen ganzen Tag in der Wüste: <a href="{act:4x4-desert-tour-merzouga}">4x4-Tour</a> mit einer <a href="{act:nomad-family-visit}">Nomadenfamilie</a>, <a href="{act:gnawa-music-khamlia}">Gnawa-Musik in Khamlia</a>, <a href="{act:quad-atv-merzouga}">Quad</a> oder <a href="{act:buggy-merzouga}">Buggy</a> und ein <a href="{act:private-dinner-dunes}">privates Dinner in den Dünen</a>. Lesen Sie auch <a href="{post:things-to-do-in-merzouga}">Aktivitäten in Merzouga</a> und <a href="{post:merzouga-in-winter}">Merzouga im Winter</a>.</p>
+<h2>Flughafen Errachidia auf einen Blick</h2>
+<ul><li>Etwa 130 km und 2 Stunden Fahrt bis Merzouga</li><li>Direktflug von Vueling ab Barcelona ab 30. Dezember 2026</li><li>Flüge ab Casablanca und Marrakesch</li><li>Privater Transfer mit Stopps, in der Wüste im 4x4</li><li>Ankunft im Camp auf dem Kamel oder im 4x4</li></ul>
+<p>Senden Sie uns Ihre Flugzeiten und die gewünschten Nächte in der Wüste: <a href="{contact}">schreiben Sie uns</a>, und wir organisieren den Transfer und Ihren Aufenthalt in unserem <a href="{camp}">Luxuscamp</a>.</p>`,
+    },
     "things-to-do-in-merzouga": {
       slug: "aktivitaeten-in-merzouga",
       title: "12 Dinge, die man in Merzouga und in den Dünen des Erg Chebbi tun kann", metaTitle: "12 Dinge, die man in Merzouga und im Erg Chebbi tun kann", metaTitle: "12 Dinge, die man in Merzouga und im Erg Chebbi tun kann", metaTitle: "12 Dinge, die man in Merzouga und im Erg Chebbi tun kann",

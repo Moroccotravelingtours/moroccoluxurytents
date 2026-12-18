@@ -263,13 +263,31 @@ export default {
     kicker: "Prywatne transfery",
     title: "Transfery z lotnisk i miast do Merzougi",
     text: "Organizujemy prywatne transfery do naszego obozu ze wszystkich lotnisk i miast w Maroku – z profesjonalnym kierowcą, wygodnym klimatyzowanym samochodem i postojami tam, gdzie zechcesz.",
-    points: ["Odbiór z hali przylotów na lotnisku", "Nowoczesny klimatyzowany samochód (4x4 lub minivan)", "Profesjonalny kierowca mówiący po angielsku lub hiszpańsku", "Postoje na zdjęcia, obiad i zwiedzanie po drodze", "Kilkudniowe trasy przez dolinę Dades, wąwóz Todra lub dolinę Ziz", "Transfer powrotny do dowolnego miasta lub na lotnisko"],
+    points: ["Lotnisko Errachidia, najbliżej wydm (ok. 2 h): bezpośredni lot Vueling z Barcelony od 30 grudnia 2026 roku", "Odbiór z hali przylotów na lotnisku", "Nowoczesny klimatyzowany samochód (4x4 lub minivan)", "Profesjonalny kierowca mówiący po angielsku lub hiszpańsku", "Postoje na zdjęcia, obiad i zwiedzanie po drodze", "Kilkudniowe trasy przez dolinę Dades, wąwóz Todra lub dolinę Ziz", "Transfer powrotny do dowolnego miasta lub na lotnisko"],
     airportsTitle: "Obsługiwane lotniska",
     timeLabel: "Czas jazdy do Merzougi",
     note: "Czasy są orientacyjne. Długie trasy można zamienić w prywatną 2- lub 3-dniową wycieczkę z noclegiem po drodze.",
   },
 
   posts: {
+    "errachidia-airport-to-merzouga": {
+      slug: "lotnisko-errachidia-merzouga",
+      title: "Lotnisko Errachidia – Merzouga: loty, transfer i obóz na pustyni",
+      desc: "Errachidia, lotnisko najbliżej Merzougi: nowy bezpośredni lot Vueling z Barcelony, loty z Casablanki i Marrakeszu oraz prywatny transfer do naszego obozu.",
+      intro: "Lotnisko w Errachidii leży tylko około dwóch godzin jazdy od wydm Erg Chebbi. Dzięki nowemu bezpośredniemu lotowi z Barcelony to teraz najprostszy sposób, by dotrzeć do naszego obozu w Merzoudze. Oto wszystko, co warto wiedzieć.",
+      body: `
+<h2>Lotnisko najbliżej wydm</h2>
+<p>Lotnisko Moulay Ali Cherif w Errachidii (kod ERH) znajduje się około 130 km od Merzougi, czyli mniej więcej 2 godziny jazdy przez Erfoud. Dla porównania z Marrakeszu jedzie się 9–10 godzin, a z Fezu 7–8 godzin (zobacz wszystkie <a href="{transfers}">czasy transferów</a>).</p>
+<h2>Jakie loty lądują w Errachidii</h2>
+<p>Vueling uruchamia <strong>bezpośredni lot z Barcelony do Errachidii</strong>; pierwszy lot zaplanowano na 30 grudnia 2026 roku, początkowo dwa razy w tygodniu. Royal Air Maroc lata z Casablanki, a Ryanair z Marrakeszu; sezonowo są też loty z Paryża. Dni i godziny się zmieniają, więc zawsze sprawdzaj je u przewoźnika.</p>
+<h2>Twój prywatny transfer do obozu</h2>
+<p>Nasz kierowca czeka w hali przylotów z tabliczką z Twoim nazwiskiem i wiezie Cię doliną Ziz przez Erfoud do Merzougi. O zachodzie słońca do obozu możesz dotrzeć na <a href="{act:camel-trek-sunset-merzouga}">wielbłądzie</a>; po późnym locie zawozimy Cię samochodem 4x4 prosto do namiotu. Transfer powrotny dopasowujemy do godziny lotu.</p>
+<h2>Pomysły na krótki pobyt</h2>
+<p>Przy dwóch nocach masz cały dzień na pustyni: <a href="{act:4x4-desert-tour-merzouga}">wycieczkę 4x4</a> z wizytą u <a href="{act:nomad-family-visit}">rodziny nomadów</a>, <a href="{act:gnawa-music-khamlia}">muzykę gnawa w Khamlii</a>, <a href="{act:quad-atv-merzouga}">quada</a> lub <a href="{act:buggy-merzouga}">buggy</a> i <a href="{act:private-dinner-dunes}">prywatną kolację na wydmach</a>. Przeczytaj też <a href="{post:things-to-do-in-merzouga}">co robić w Merzoudze</a> i <a href="{post:merzouga-in-winter}">Merzouga zimą</a>.</p>
+<h2>Lotnisko Errachidia w skrócie</h2>
+<ul><li>Około 130 km i 2 godziny jazdy do Merzougi</li><li>Bezpośredni lot Vueling z Barcelony od 30 grudnia 2026 roku</li><li>Loty z Casablanki i Marrakeszu</li><li>Prywatny transfer z postojami, na pustyni samochodem 4x4</li><li>Przyjazd do obozu na wielbłądzie lub samochodem 4x4</li></ul>
+<p>Prześlij nam godziny lotów i liczbę nocy na pustyni: <a href="{contact}">napisz do nas</a>, a zorganizujemy transfer i pobyt w naszym <a href="{camp}">luksusowym obozie</a>.</p>`,
+    },
     "things-to-do-in-merzouga": {
       slug: "co-robic-w-merzoudze",
       title: "12 rzeczy, które warto zrobić w Merzoudze i na wydmach Erg Chebbi", metaTitle: "12 rzeczy do zrobienia w Merzoudze i na Erg Chebbi", metaTitle: "12 rzeczy do zrobienia w Merzoudze i na Erg Chebbi", metaTitle: "12 rzeczy do zrobienia w Merzoudze i na Erg Chebbi",

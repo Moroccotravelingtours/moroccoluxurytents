@@ -1,6 +1,46 @@
 // ARTÍCULOS DEL BLOG (inglés / español). Para añadir uno nuevo, copia un bloque.
 export const posts = [
   {
+    slug: "errachidia-airport-to-merzouga",
+    slugEs: "aeropuerto-errachidia-merzouga",
+    photo: "transfer",
+    date: "2026-12-18",
+    en: {
+      title: "Errachidia Airport to Merzouga: Flights, Transfer and Desert Camp",
+      desc: "Errachidia, the closest airport to Merzouga: new direct Vueling flight from Barcelona, flights from Casablanca and Marrakech, and a private transfer to our luxury camp.",
+      intro: "Errachidia airport is only about two hours by road from the dunes of Erg Chebbi. With a new direct flight from Barcelona, it is now the easiest way to reach our camp in Merzouga. Here is everything you need to know.",
+      body: `
+<h2>The closest airport to the dunes</h2>
+<p>Errachidia's Moulay Ali Cherif airport (code ERH) is about 130 km from Merzouga, roughly 2 hours by road via Erfoud. By comparison, the drive from Marrakech takes 9 to 10 hours and from Fes 7 to 8 hours (see all <a href="/airport-transfers/">transfer times</a>).</p>
+<h2>Which flights land in Errachidia</h2>
+<p>Vueling opens a <strong>direct flight from Barcelona to Errachidia</strong>, with the first flight planned for 30 December 2026 and, at first, two flights a week. Royal Air Maroc flies from Casablanca and Ryanair from Marrakech, and there are seasonal flights from Paris. Days and times change, so always check them with the airline.</p>
+<h2>Your private transfer to the camp</h2>
+<p>Our driver waits at arrivals with a sign with your name and drives you through the Ziz valley and Erfoud to Merzouga. At sunset you can arrive at the camp on a <a href="/activities/camel-trek-sunset-merzouga/">camel</a>; after a late flight we take you straight to your tent by 4x4. The return transfer is timed with your flight.</p>
+<h2>Ideas for a short stay</h2>
+<p>With two nights you can enjoy a full day in the desert: a <a href="/activities/4x4-desert-tour-merzouga/">4x4 tour</a> with a <a href="/activities/nomad-family-visit/">nomad family</a>, <a href="/activities/gnawa-music-khamlia/">gnawa music in Khamlia</a>, a <a href="/activities/quad-atv-merzouga/">quad</a> or <a href="/activities/buggy-merzouga/">buggy</a> ride and a <a href="/activities/private-dinner-dunes/">private dinner in the dunes</a>. See also <a href="/blog/things-to-do-in-merzouga/">things to do in Merzouga</a> and <a href="/blog/merzouga-in-winter/">Merzouga in winter</a>.</p>
+<h2>Errachidia airport in short</h2>
+<ul><li>About 130 km and 2 hours by road to Merzouga</li><li>Direct Vueling flight from Barcelona from 30 December 2026</li><li>Flights from Casablanca and Marrakech</li><li>Private transfer with stops, 4x4 in the desert</li><li>Arrival at the camp by camel or by 4x4</li></ul>
+<p>Send us your flight times and the nights you want in the desert: <a href="/contact/">write to us</a> and we will organise the transfer and your stay in our <a href="/luxury-camp/">luxury camp</a>.</p>`,
+    },
+    es: {
+      title: "Aeropuerto de Errachidia a Merzouga: vuelos, traslado y campamento",
+      desc: "Errachidia, el aeropuerto más cercano a Merzouga: nuevo vuelo directo de Vueling desde Barcelona, vuelos desde Casablanca y Marrakech, y traslado privado al campamento.",
+      intro: "El aeropuerto de Errachidia está a solo unas dos horas por carretera de las dunas del Erg Chebbi. Con el nuevo vuelo directo desde Barcelona, es ahora la forma más fácil de llegar a nuestro campamento en Merzouga. Te contamos todo lo que necesitas saber.",
+      body: `
+<h2>El aeropuerto más cercano a las dunas</h2>
+<p>El aeropuerto Moulay Ali Cherif de Errachidia (código ERH) está a unos 130 km de Merzouga, unas 2 horas por carretera pasando por Erfoud. En comparación, desde Marrakech son de 9 a 10 horas de coche y desde Fez de 7 a 8 horas (mira todos los <a href="/es/traslados/">tiempos de traslado</a>).</p>
+<h2>Qué vuelos llegan a Errachidia</h2>
+<p>Vueling abre un <strong>vuelo directo de Barcelona a Errachidia</strong>, con el primer vuelo previsto para el 30 de diciembre de 2026 y, al principio, dos vuelos por semana. Royal Air Maroc vuela desde Casablanca y Ryanair desde Marrakech, y en temporada hay vuelos desde París. Los días y horarios cambian: confírmalos siempre con la aerolínea.</p>
+<h2>Tu traslado privado al campamento</h2>
+<p>Nuestro chofer te espera en la salida con un cartel con tu nombre y te lleva por el valle del Ziz y Erfoud hasta Merzouga. Al atardecer puedes llegar al campamento en <a href="/es/actividades/paseo-dromedario-atardecer-merzouga/">dromedario</a>; si tu vuelo llega tarde, te llevamos directo a tu jaima en 4x4. El traslado de vuelta se ajusta a la hora de tu vuelo.</p>
+<h2>Ideas para una estancia corta</h2>
+<p>Con dos noches disfrutas un día completo en el desierto: <a href="/es/actividades/tour-4x4-desierto-merzouga/">tour en 4x4</a> con una <a href="/es/actividades/visita-familia-nomada/">familia nómada</a>, <a href="/es/actividades/musica-gnawa-khamlia/">música gnawa en Khamlia</a>, <a href="/es/actividades/quad-merzouga/">quad</a> o <a href="/es/actividades/buggy-merzouga/">buggy</a> y una <a href="/es/actividades/cena-privada-dunas/">cena privada en las dunas</a>. Lee también <a href="/es/blog/que-hacer-en-merzouga/">qué hacer en Merzouga</a> y <a href="/es/blog/merzouga-en-invierno/">Merzouga en invierno</a>.</p>
+<h2>El aeropuerto de Errachidia en resumen</h2>
+<ul><li>Unos 130 km y 2 horas por carretera hasta Merzouga</li><li>Vuelo directo de Vueling desde Barcelona desde el 30 de diciembre de 2026</li><li>Vuelos desde Casablanca y Marrakech</li><li>Traslado privado con paradas, en 4x4 en el desierto</li><li>Llegada al campamento en dromedario o en 4x4</li></ul>
+<p>Mándanos los horarios de tus vuelos y las noches que quieres en el desierto: <a href="/es/contacto/">escríbenos</a> y organizamos el traslado y tu estancia en nuestro <a href="/es/campamento/">campamento de lujo</a>.</p>`,
+    },
+  },
+  {
     slug: "things-to-do-in-merzouga",
     slugEs: "que-hacer-en-merzouga",
     photo: "camel2",

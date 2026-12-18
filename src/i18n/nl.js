@@ -263,13 +263,31 @@ export default {
     kicker: "Privétransfers",
     title: "Transfers van luchthavens en steden naar Merzouga",
     text: "Wij regelen privétransfers naar ons kamp vanaf alle luchthavens en steden in Marokko – met een professionele chauffeur, een comfortabel voertuig met airconditioning en stops waar u maar wilt.",
-    points: ["Ophalen in de aankomsthal van de luchthaven", "Modern voertuig met airconditioning (4x4 of minibus)", "Professionele Engels- of Spaanstalige chauffeur", "Stops voor foto's, lunch en bezienswaardigheden onderweg", "Meerdaagse routes via de Dadesvallei, de Todrakloof of de Zizvallei", "Terugtransfer naar elke stad of luchthaven"],
+    points: ["Luchthaven Errachidia, het dichtst bij de duinen (ca. 2 uur): directe vlucht van Vueling vanuit Barcelona vanaf 30 december 2026", "Ophalen in de aankomsthal van de luchthaven", "Modern voertuig met airconditioning (4x4 of minibus)", "Professionele Engels- of Spaanstalige chauffeur", "Stops voor foto's, lunch en bezienswaardigheden onderweg", "Meerdaagse routes via de Dadesvallei, de Todrakloof of de Zizvallei", "Terugtransfer naar elke stad of luchthaven"],
     airportsTitle: "Luchthavens die wij bedienen",
     timeLabel: "Rijtijd naar Merzouga",
     note: "Tijden zijn bij benadering. Lange ritten kunnen worden opgesplitst in een privétour van 2 of 3 dagen met een overnachting onderweg.",
   },
 
   posts: {
+    "errachidia-airport-to-merzouga": {
+      slug: "luchthaven-errachidia-merzouga",
+      title: "Luchthaven Errachidia naar Merzouga: vluchten, transfer en woestijnkamp",
+      desc: "Errachidia, de luchthaven het dichtst bij Merzouga: nieuwe directe vlucht van Vueling vanuit Barcelona, vluchten uit Casablanca en Marrakech en privétransfer naar ons kamp.",
+      intro: "De luchthaven van Errachidia ligt maar ongeveer twee uur rijden van de duinen van Erg Chebbi. Met de nieuwe directe vlucht vanuit Barcelona is het nu de makkelijkste weg naar ons kamp in Merzouga. Dit moet je weten.",
+      body: `
+<h2>De luchthaven het dichtst bij de duinen</h2>
+<p>De luchthaven Moulay Ali Cherif in Errachidia (code ERH) ligt zo'n 130 km van Merzouga, ongeveer 2 uur rijden via Erfoud. Ter vergelijking: vanuit Marrakech rijd je 9 tot 10 uur en vanuit Fez 7 tot 8 uur (bekijk alle <a href="{transfers}">transfertijden</a>).</p>
+<h2>Welke vluchten landen in Errachidia</h2>
+<p>Vueling opent een <strong>directe vlucht van Barcelona naar Errachidia</strong>; de eerste vlucht staat gepland op 30 december 2026, in het begin twee keer per week. Royal Air Maroc vliegt vanuit Casablanca en Ryanair vanuit Marrakech, en in sommige seizoenen zijn er vluchten vanuit Parijs. Dagen en tijden veranderen: controleer ze altijd bij de maatschappij.</p>
+<h2>Je privétransfer naar het kamp</h2>
+<p>Onze chauffeur wacht bij aankomst met een bordje met je naam en rijdt je door de Ziz-vallei en Erfoud naar Merzouga. Bij zonsondergang kom je op een <a href="{act:camel-trek-sunset-merzouga}">kameel</a> aan in het kamp; na een late vlucht brengen we je met de 4x4 direct naar je tent. De terugtransfer stemmen we af op je vlucht.</p>
+<h2>Ideeën voor een kort verblijf</h2>
+<p>Met twee nachten heb je een hele dag in de woestijn: een <a href="{act:4x4-desert-tour-merzouga}">4x4-tour</a> met een <a href="{act:nomad-family-visit}">nomadenfamilie</a>, <a href="{act:gnawa-music-khamlia}">gnawa-muziek in Khamlia</a>, <a href="{act:quad-atv-merzouga}">quad</a> of <a href="{act:buggy-merzouga}">buggy</a> en een <a href="{act:private-dinner-dunes}">privédiner in de duinen</a>. Lees ook <a href="{post:things-to-do-in-merzouga}">wat te doen in Merzouga</a> en <a href="{post:merzouga-in-winter}">Merzouga in de winter</a>.</p>
+<h2>Luchthaven Errachidia in het kort</h2>
+<ul><li>Ongeveer 130 km en 2 uur rijden naar Merzouga</li><li>Directe vlucht van Vueling vanuit Barcelona vanaf 30 december 2026</li><li>Vluchten vanuit Casablanca en Marrakech</li><li>Privétransfer met stops, in de woestijn per 4x4</li><li>Aankomst in het kamp per kameel of per 4x4</li></ul>
+<p>Stuur ons je vluchttijden en het aantal nachten in de woestijn: <a href="{contact}">schrijf ons</a> en wij regelen de transfer en je verblijf in ons <a href="{camp}">luxe kamp</a>.</p>`,
+    },
     "things-to-do-in-merzouga": {
       slug: "wat-te-doen-in-merzouga",
       title: "12 dingen om te doen in Merzouga en de duinen van Erg Chebbi",
