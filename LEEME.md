@@ -38,3 +38,11 @@ IMPORTANTE: las jaimas (tent-luxury.jpg, tent-royal.jpg, tent-family.jpg, dinner
 - Yandex Webmaster: pega el código en `config.yandexVerification` (`src/data.js`)
 - IndexNow: la clave está en `config.indexNowKey`; al publicar en Netlify, `netlify/plugins/indexnow` avisa a Yandex y Bing de las páginas nuevas o cambiadas
 - `llms.txt` se genera solo al compilar
+
+## Artículos largos y páginas de experiencias
+- Textos: `src/content/<idioma>/<clave>.md` (Markdown con cabecera: slug, título, meta description…). Los 10 idiomas son obligatorios.
+- Lista, foto principal, fecha y artículos relacionados: `src/articles.js`. Textos de botones, portada de "Experiencias" y nombres de las fotos: `src/articles-text.js`.
+- Fotos: `images/webp/<foto>.webp` y `<foto>-sm.webp`; al compilar se publican con un nombre propio en cada idioma.
+- `images/no-publicar/`: fotos que no se publican (llevan una marca de agua que no debe aparecer en la web).
+- Antes de publicar: `node src/check-content.mjs`, `node src/build.js` y `node src/check-site.mjs`.
+- No se escribe ningún precio: solo "Precio a consultar".

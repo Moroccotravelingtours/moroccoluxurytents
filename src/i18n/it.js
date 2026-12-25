@@ -335,13 +335,13 @@ export default {
       intro: "Il Marocco ha due grandi mari di dune del Sahara: l'Erg Chebbi vicino a Merzouga e l'Erg Chigaga oltre M'Hamid. Sono entrambi bellissimi, ma offrono un'esperienza diversa. Ecco un confronto onesto del nostro team.",
       body: `
 <h2>Erg Chebbi (Merzouga)</h2>
-<p>L'Erg Chebbi è il mare di dune più famoso del Marocco, con dune dorate alte fino a circa 150 metri. Una strada asfaltata arriva fino al bordo delle dune, quindi si arriva comodamente in auto e poi al campo in 4x4 o in cammello. Intorno c'è molto da scoprire: famiglie nomadi, il villaggio gnawa di Khamlia, il mercato di Rissani e i fossili di Erfoud. Dista circa 9–10 ore di strada da Marrakech, circa 7 ore da Fes, o un'ora dall'aeroporto di Errachidia.</p>
+<p>L'Erg Chebbi è il mare di dune più famoso del Marocco, con dune dorate alte fino a circa 150 metri. Una strada asfaltata arriva fino al bordo delle dune, quindi si arriva comodamente in auto e poi al campo in 4x4 o in cammello. Intorno c'è molto da scoprire: famiglie nomadi, il villaggio gnawa di Khamlia, il mercato di Rissani e i fossili di Erfoud. Dista circa 9–10 ore di strada da Marrakech, circa 7 ore da Fes, o circa 2 ore dall'aeroporto di Errachidia.</p>
 <h2>Erg Chigaga (M'Hamid)</h2>
 <p>L'Erg Chigaga è più selvaggio e isolato. Da M'Hamid El Ghizlane, alla fine della valle del Draa, servono circa due ore di pista in 4x4 per raggiungere le dune. Ci sono meno campi e meno persone, e la sensazione di isolamento è forte. Da Marrakech il viaggio è lungo e di solito si divide in due giorni.</p>
 <h2>Quale fa per te?</h2>
 <p>Scegli l'<strong>Erg Chebbi</strong> se vuoi le dune più alte, un accesso facile, campi di lusso confortevoli e tante attività: <a href="{act:camel-trek-sunset-merzouga}">cammelli</a>, <a href="{act:quad-atv-merzouga}">quad</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:4x4-desert-tour-merzouga}">4x4</a> e cultura. Si inserisce perfettamente in un itinerario tra Marrakech e Fes. Scegli l'<strong>Erg Chigaga</strong> se cerchi soprattutto l'isolamento e non ti pesano i lunghi tratti di pista. Leggi anche <a href="{post:how-to-get-to-merzouga}">come arrivare a Merzouga</a>.</p>
 <h2>Erg Chebbi o Erg Chigaga in breve</h2>
-<ul><li>Dune: Erg Chebbi più alte (fino a circa 150 m); Erg Chigaga vasto e selvaggio</li><li>Accesso: Erg Chebbi su strada asfaltata; Erg Chigaga a circa 2 ore di pista da M'Hamid</li><li>Attività: molte all'Erg Chebbi; meno all'Erg Chigaga</li><li>Aeroporti: Errachidia a un'ora da Merzouga; Zagora e Ouarzazate per l'Erg Chigaga</li></ul>
+<ul><li>Dune: Erg Chebbi più alte (fino a circa 150 m); Erg Chigaga vasto e selvaggio</li><li>Accesso: Erg Chebbi su strada asfaltata; Erg Chigaga a circa 2 ore di pista da M'Hamid</li><li>Attività: molte all'Erg Chebbi; meno all'Erg Chigaga</li><li>Aeroporti: Errachidia a circa 2 ore da Merzouga; Zagora e Ouarzazate per l'Erg Chigaga</li></ul>
 <p>Il nostro campo è tra le dune dell'Erg Chebbi. <a href="{contact}">Scrivici</a> e organizziamo la tua notte nel Sahara.</p>`,
     },
     "how-to-choose-luxury-desert-camp-merzouga": {

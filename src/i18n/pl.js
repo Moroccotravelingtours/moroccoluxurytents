@@ -335,13 +335,13 @@ export default {
       intro: "Maroko ma dwa wielkie morza wydm Sahary: Erg Chebbi koło Merzougi i Erg Chigaga za M'Hamid. Oba są piękne, ale dają inne przeżycia. Oto uczciwe porównanie naszego zespołu.",
       body: `
 <h2>Erg Chebbi (Merzouga)</h2>
-<p>Erg Chebbi to najsłynniejsze morze wydm w Maroku, ze złotymi wydmami do około 150 metrów wysokości. Asfaltowa droga prowadzi aż na skraj wydm, więc dojeżdża się wygodnie samochodem, a dalej do obozu samochodem 4x4 lub na wielbłądzie. Wokół jest wiele do odkrycia: rodziny nomadów, wioska gnawa Khamlia, targ w Rissani i skamieniałości z Erfoud. Z Marrakeszu to około 9–10 godzin jazdy, z Fezu około 7 godzin, a z lotniska w Errachidii około godziny.</p>
+<p>Erg Chebbi to najsłynniejsze morze wydm w Maroku, ze złotymi wydmami do około 150 metrów wysokości. Asfaltowa droga prowadzi aż na skraj wydm, więc dojeżdża się wygodnie samochodem, a dalej do obozu samochodem 4x4 lub na wielbłądzie. Wokół jest wiele do odkrycia: rodziny nomadów, wioska gnawa Khamlia, targ w Rissani i skamieniałości z Erfoud. Z Marrakeszu to około 9–10 godzin jazdy, z Fezu około 7 godzin, a z lotniska w Errachidii około 2 godzin.</p>
 <h2>Erg Chigaga (M'Hamid)</h2>
 <p>Erg Chigaga jest dzikszy i bardziej odległy. Z M'Hamid El Ghizlane, na końcu doliny Draa, jedzie się około dwóch godzin bezdrożami samochodem 4x4. Jest tu mniej obozów i mniej ludzi, a poczucie odosobnienia jest silne. Z Marrakeszu to długa podróż, zwykle rozłożona na dwa dni.</p>
 <h2>Który dla Ciebie?</h2>
 <p>Wybierz <strong>Erg Chebbi</strong>, jeśli chcesz najwyższych wydm, łatwego dojazdu, wygodnych luksusowych obozów i wielu atrakcji: <a href="{act:camel-trek-sunset-merzouga}">wielbłądy</a>, <a href="{act:quad-atv-merzouga}">quady</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:4x4-desert-tour-merzouga}">4x4</a> i kultura. Idealnie pasuje do trasy między Marrakeszem a Fezem. Wybierz <strong>Erg Chigaga</strong>, jeśli szukasz przede wszystkim odosobnienia i nie przeszkadzają Ci długie przejazdy bezdrożami. Przeczytaj też <a href="{post:how-to-get-to-merzouga}">jak dojechać do Merzougi</a>.</p>
 <h2>Erg Chebbi czy Erg Chigaga w skrócie</h2>
-<ul><li>Wydmy: Erg Chebbi wyższe (do około 150 m); Erg Chigaga rozległy i dziki</li><li>Dojazd: Erg Chebbi drogą asfaltową; Erg Chigaga około 2 godzin bezdrożami z M'Hamid</li><li>Atrakcje: wiele przy Erg Chebbi; mniej przy Erg Chigaga</li><li>Lotniska: Errachidia około godziny od Merzougi; Zagora i Warzazat dla Erg Chigaga</li></ul>
+<ul><li>Wydmy: Erg Chebbi wyższe (do około 150 m); Erg Chigaga rozległy i dziki</li><li>Dojazd: Erg Chebbi drogą asfaltową; Erg Chigaga około 2 godzin bezdrożami z M'Hamid</li><li>Atrakcje: wiele przy Erg Chebbi; mniej przy Erg Chigaga</li><li>Lotniska: Errachidia około 2 godzin od Merzougi; Zagora i Warzazat dla Erg Chigaga</li></ul>
 <p>Nasz obóz leży wśród wydm Erg Chebbi. <a href="{contact}">Napisz do nas</a>, a pomożemy zaplanować noc na Saharze.</p>`,
     },
     "how-to-choose-luxury-desert-camp-merzouga": {

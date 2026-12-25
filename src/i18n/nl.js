@@ -335,13 +335,13 @@ export default {
       intro: "Marokko heeft twee grote duinzeeën: Erg Chebbi bij Merzouga en Erg Chigaga voorbij M'Hamid. Beide zijn prachtig, maar de beleving is anders. Hier een eerlijke vergelijking van ons team.",
       body: `
 <h2>Erg Chebbi (Merzouga)</h2>
-<p>Erg Chebbi is de bekendste duinzee van Marokko, met gouden duinen tot ongeveer 150 meter hoog. Een asfaltweg loopt tot aan de rand van de duinen, dus je komt comfortabel met de auto aan en gaat dan per 4x4 of kameel naar het kamp. Er is veel te ontdekken: nomadenfamilies, het gnawa-dorp Khamlia, de markt van Rissani en de fossielen van Erfoud. Het is ongeveer 9–10 uur rijden vanaf Marrakech, zo'n 7 uur vanaf Fez of 1 uur vanaf de luchthaven van Errachidia.</p>
+<p>Erg Chebbi is de bekendste duinzee van Marokko, met gouden duinen tot ongeveer 150 meter hoog. Een asfaltweg loopt tot aan de rand van de duinen, dus je komt comfortabel met de auto aan en gaat dan per 4x4 of kameel naar het kamp. Er is veel te ontdekken: nomadenfamilies, het gnawa-dorp Khamlia, de markt van Rissani en de fossielen van Erfoud. Het is ongeveer 9–10 uur rijden vanaf Marrakech, zo'n 7 uur vanaf Fez of zo'n 2 uur vanaf de luchthaven van Errachidia.</p>
 <h2>Erg Chigaga (M'Hamid)</h2>
 <p>Erg Chigaga is wilder en afgelegener. Vanaf M'Hamid El Ghizlane, aan het einde van de Draa-vallei, rijd je ongeveer twee uur offroad met een 4x4 naar de duinen. Er zijn minder kampen en minder mensen, en het gevoel van afzondering is sterk. Vanuit Marrakech is het een lange reis, meestal verdeeld over twee dagen.</p>
 <h2>Welke past bij jou?</h2>
 <p>Kies <strong>Erg Chebbi</strong> voor de hoogste duinen, een makkelijke aanreis, comfortabele luxe kampen en veel activiteiten: <a href="{act:camel-trek-sunset-merzouga}">kamelen</a>, <a href="{act:quad-atv-merzouga}">quad</a>, <a href="{act:buggy-merzouga}">buggy</a>, <a href="{act:4x4-desert-tour-merzouga}">4x4</a> en cultuur. Het past perfect in een route tussen Marrakech en Fez. Kies <strong>Erg Chigaga</strong> als afzondering voor jou het belangrijkst is en lange offroadritten je niet storen. Lees ook <a href="{post:how-to-get-to-merzouga}">hoe kom je in Merzouga</a>.</p>
 <h2>Erg Chebbi of Erg Chigaga in het kort</h2>
-<ul><li>Duinen: Erg Chebbi hoger (tot ongeveer 150 m); Erg Chigaga uitgestrekt en wild</li><li>Bereikbaarheid: Erg Chebbi via asfaltweg; Erg Chigaga ongeveer 2 uur offroad vanaf M'Hamid</li><li>Activiteiten: veel bij Erg Chebbi; minder bij Erg Chigaga</li><li>Luchthavens: Errachidia op 1 uur van Merzouga; Zagora en Ouarzazate voor Erg Chigaga</li></ul>
+<ul><li>Duinen: Erg Chebbi hoger (tot ongeveer 150 m); Erg Chigaga uitgestrekt en wild</li><li>Bereikbaarheid: Erg Chebbi via asfaltweg; Erg Chigaga ongeveer 2 uur offroad vanaf M'Hamid</li><li>Activiteiten: veel bij Erg Chebbi; minder bij Erg Chigaga</li><li>Luchthavens: Errachidia op zo'n 2 uur van Merzouga; Zagora en Ouarzazate voor Erg Chigaga</li></ul>
 <p>Ons kamp ligt in de duinen van Erg Chebbi. <a href="{contact}">Stuur ons een bericht</a> en we plannen je nacht in de Sahara.</p>`,
     },
     "how-to-choose-luxury-desert-camp-merzouga": {

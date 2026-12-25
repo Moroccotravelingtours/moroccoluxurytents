@@ -17,6 +17,8 @@ import zh from "./i18n/zh.js";
 import ru from "./i18n/ru.js";
 import { PAY } from "./payment-text.js";
 import crypto from "node:crypto";
+import { newPosts, experiences, relOld, relAct, readContent, render, photo, photoFile, writePhotos } from "./articles.js";
+import { AX } from "./articles-text.js";
 
 // ---------- idiomas ----------
 // Para añadir un idioma: crea src/i18n/<código>.js (copia fr.js) y añádelo aquí.
@@ -132,11 +134,20 @@ const fitTitle = (name, suffixes) => { for (const sx of suffixes) if ((name + sx
 
 // slugs de actividades y artículos en cada idioma (en/es usan el slug inglés de siempre)
 activities.forEach(a => { a.slugs = { en: a.slug, es: activitySlugsEs[a.slug] || a.slug }; });
-posts.forEach(p => { p.slugs = { en: p.slug, es: p.slugEs }; });
+posts.forEach(p => { p.slugs = { en: p.slug, es: p.slugEs }; p.rel = relOld[p.slug] || []; });
+// artículos largos y páginas de experiencias (src/content, en Markdown)
+for (const p of [...newPosts, ...experiences]) {
+  p.slugs = {};
+  for (const l of LANGS) { p[l] = readContent(l, p.slug); p.slugs[l] = p[l].slug; }
+}
+posts.unshift(...newPosts);
+for (const l of LANGS) if (new Set(posts.map(p => p.slugs[l] ?? p.slug + "?")).size !== posts.length) throw new Error(`Slugs de artículos repetidos en ${l}`);
 const R = Object.fromEntries(LANGS.map(l => [l, {
   ...BASE[l],
   act: s => `${BASE[l].acts}${activities.find(a => a.slug === s).slugs[l]}/`,
   post: p => `${BASE[l].blog}${p.slugs[l]}/`,
+  exps: AX[l].exps,
+  exp: s => `${AX[l].exps}${experiences.find(e => e.slug === s).slugs[l]}/`,
 }]));
 // página de colaboraciones con bloggers (src/collab-text.js)
 for (const l of LANGS) R[l].collab = COLLAB[l].path;
@@ -154,7 +165,8 @@ const legal = (lang) => legalText(privacyLang(lang), { brand: config.brand, site
 const links = (lang, html) => html
   .replace(/\{act:([a-z0-9-]+)\}/g, (_, s) => R[lang].act(s))
   .replace(/\{post:([a-z0-9-]+)\}/g, (_, s) => R[lang].post(posts.find(p => p.slug === s)))
-  .replace(/\{(acts|contact|camp|transfers|blog|home|russia|guide)\}/g, (_, k) => { if (!R[lang][k]) throw new Error(`Enlace {${k}} no existe en ${lang}`); return R[lang][k]; });
+  .replace(/\{exp:([a-z0-9-]+)\}/g, (_, s) => R[lang].exp(s))
+  .replace(/\{(exps|acts|contact|camp|transfers|blog|home|russia|guide)\}/g, (_, k) => { if (!R[lang][k]) throw new Error(`Enlace {${k}} no existe en ${lang}`); return R[lang][k]; });
 
 // ---------- cargar traducciones ----------
 const EXTRA = {}; // páginas propias de un idioma: EXTRA[lang][clave]
@@ -170,14 +182,14 @@ for (const [lang, tr] of Object.entries(TR)) {
   transfers[lang] = tr.transfers;
   // páginas que solo existen en este idioma (p. ej. /ru/sahara-iz-rossii/)
   for (const [k, pg] of Object.entries(tr.pages || {})) { R[lang][k] = pg.path; (EXTRA[lang] ||= {})[k] = pg; }
-  posts.forEach(p => {
+  posts.filter(p => !p.long).forEach(p => {
     const d = tr.posts[p.slug];
     if (!d) throw new Error(`Falta el artículo ${p.slug} en ${lang}.js`);
     p[lang] = d; p.slugs[lang] = d.slug;
   });
 }
 // resolver enlaces después de conocer todos los slugs
-for (const lang of Object.keys(TR)) posts.forEach(p => { p[lang] = { ...p[lang], body: links(lang, p[lang].body) }; });
+for (const lang of Object.keys(TR)) posts.filter(p => !p.long).forEach(p => { p[lang] = { ...p[lang], body: links(lang, p[lang].body) }; });
 for (const lang of Object.keys(TR)) {
   if (T[lang].extra) T[lang].extra = Object.fromEntries(Object.entries(T[lang].extra).map(([k, v]) => [k, links(lang, v)]));
   for (const pg of Object.values(EXTRA[lang] || {})) pg.sections = pg.sections.map(x => ({ ...x, p: (x.p || []).map(y => links(lang, y)), items: (x.items || []).map(y => links(lang, y)), after: x.after ? links(lang, x.after) : "" }));
@@ -193,6 +205,7 @@ function pathFor(key, lang) {
   const [k, s] = key.split(":");
   if (k === "page") return EXTRA[lang][s].path;
   if (k === "act") return R[lang].act(s);
+  if (k === "exp") return R[lang].exp(s);
   if (k === "post") return R[lang].post(posts.find(p => p.slug === s));
   return R[lang][k];
 }
@@ -200,10 +213,14 @@ function pathFor(key, lang) {
 // ---------- utilidades ----------
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const unsplash = (id, w) => `https://unsplash.com/photos/${id}/download?force=true&w=${w}`;
-function img(key, alt, w = 1200, cls = "", eager = false) {
+function img(key, alt, w = 1200, cls = "", eager = false, lang = "en") {
+  if (!photos[key]) return photo(lang, key, alt, { eager, sizes: w > 1000 ? "100vw" : "(max-width:720px) 92vw, 400px" });
   const p = photos[key];
   return `<img class="${cls}" src="/images/${p.file}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${unsplash(p.unsplash, w)}'}else{this.style.opacity=0}">`;
 }
+// imagen para redes sociales: siempre una foto propia publicada en /images (si la clave es de Unsplash, las dunas)
+const hasLocal = f => fs.existsSync(path.join(root, "images", f));
+const ogUrl = (key, lang) => config.domain + (photos[key] ? `/images/${hasLocal(photos[key].file) ? photos[key].file : "4x4-2.jpg"}` : `/images/${key}.jpg`);
 const wa = (lang, text) => `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(text || T[lang].waHello)}`;
 const shortName = d => d.menu || d.name.split(" (")[0].split(" in the")[0].split(" en las")[0];
 
@@ -250,11 +267,11 @@ const trackingTags = (lang) => trackingOn
   : "";
 
 // ---------- layout ----------
-function layout({ lang, title, desc, key, body, schema, ogImage = "hero", noindex = false, head = "" }) {
+function layout({ lang, title, desc, key, body, schema, ogImage = "hero", noindex = false, head = "", ogType = "website" }) {
   // SEO: Google corta los títulos hacia los 60 caracteres -> si es largo, se quita el nombre de la marca del final
   if (title.length > 60) title = title.replace(/\s*[|–—-]\s*Morocco Luxury Tents$/, "").replace(/\s*[|–—-]\s*Merzouga$/, "");
-  // y las descripciones se cortan en una palabra completa, a 158 caracteres como máximo
-  if (desc && desc.length > 155) desc = desc.slice(0, 154).replace(/\s+\S*$/, "").replace(/[,;:]$/, "") + "…";
+  // y las descripciones se cortan en una palabra completa, a 160 caracteres como máximo
+  if (desc && desc.length > 160) desc = desc.slice(0, 157).replace(/\s+\S*$/, "").replace(/[,;:]$/, "") + "…";
   const t = T[lang], r = R[lang];
   const pathname = key === "404" ? "/404.html" : pathFor(key, lang);
   const url = config.domain + pathname;
@@ -271,15 +288,19 @@ function layout({ lang, title, desc, key, body, schema, ogImage = "hero", noinde
 <meta name="description" content="${esc(desc)}">
 ${noindex ? '<meta name="robots" content="noindex">\n' : ""}<link rel="canonical" href="${url}">
 ${hreflangs}
-<meta property="og:type" content="website">
+<meta property="og:type" content="${ogType}">
 <meta property="og:site_name" content="${config.brand}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:locale" content="${t.locale}">
 ${LANGS.filter(l => l !== lang).map(l => `<meta property="og:locale:alternate" content="${T[l].locale}">`).join("\n")}
-<meta property="og:image" content="${unsplash(photos[ogImage].unsplash, 1200)}">
+<meta property="og:image" content="${ogUrl(ogImage, lang)}">
+<meta property="og:image:alt" content="${esc(title)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(desc)}">
+<meta name="twitter:image" content="${ogUrl(ogImage, lang)}">
 <meta name="theme-color" content="#1c140d">
 <meta name="facebook-domain-verification" content="b3r9hwkxx46ptgv0x0hoq2pr77i6pw">
 ${head}
@@ -302,7 +323,7 @@ ${trackingTags(lang)}
       ${navLink(r.home, t.nav.home)}
       ${navLink(r.camp, t.nav.camp)}
       ${navLink(r.acts, t.nav.acts)}
-      <a href="${r.home}#experiences">${t.nav.exp}</a>
+      <div class="nav-drop">${navLink(r.exps, t.nav.exp)}<ul>${experiences.map(e => `<li>${navLink(r.exp(e.slug), esc(e[lang].nav))}</li>`).join("")}</ul></div>
       ${navLink(r.blog, t.blogLabel || "Blog")}
       ${navLink(r.contact, t.nav.contact)}
       ${langMenu}
@@ -330,6 +351,7 @@ ${body}
         <li><a href="${wa(lang)}" target="_blank" rel="noopener">WhatsApp ${config.whatsappDisplay}</a></li>
         <li><a href="mailto:${config.email}">${config.email}</a></li>
         <li>${t.address || config.address}</li>
+        ${experiences.map(e => `<li><a href="${r.exp(e.slug)}">${esc(e[lang].nav)}</a></li>`).join("")}
         <li><a href="${r.transfers}">${transfers[lang].title}</a></li>
         <li><a href="${r.collab}">${COLLAB[lang].nav}</a></li>
       </ul>
@@ -364,9 +386,49 @@ const card = (a, lang) => {
 };
 
 const postCard = (p, lang) => `<a class="act-card reveal" href="${R[lang].post(p)}">
-  <div class="act-img">${img(p.photo, p[lang].title, 800)}</div>
-  <div class="act-body"><h3>${p[lang].title}</h3><p>${p[lang].intro}</p><span class="meta">${T[lang].readMore} →</span></div>
+  <div class="act-img">${img(p.photo, p[lang].title, 800, "", false, lang)}</div>
+  <div class="act-body"><h3>${p[lang].title}</h3><p>${p.long ? esc(p[lang].desc) : p[lang].intro}</p><span class="meta">${T[lang].readMore} →</span></div>
 </a>`;
+
+const expCard = (e, lang) => `<a class="act-card reveal" href="${R[lang].exp(e.slug)}">
+  <div class="act-img">${img(e.photo, e[lang].title, 800, "", false, lang)}</div>
+  <div class="act-body"><h3>${esc(e[lang].nav)}</h3><p>${esc(e[lang].short)}</p><span class="meta">${AX[lang].price} · ${AX[lang].see} →</span></div>
+</a>`;
+// lista de guías relacionadas (enlaces internos con el título como texto)
+const relatedList = (lang, keys) => keys?.length ? `<nav class="rel-guides" aria-label="${esc(AX[lang].related)}"><h2>${AX[lang].related}</h2><ul>${keys.map(k => {
+  if (k.startsWith("e:")) { const e = experiences.find(x => x.slug === k.slice(2)); return `<li><a href="${R[lang].exp(e.slug)}">${esc(e[lang].title)}</a></li>`; }
+  const p = posts.find(x => x.slug === k); if (!p) throw new Error(`Artículo relacionado desconocido: ${k}`);
+  return `<li><a href="${R[lang].post(p)}">${p.long ? esc(p[lang].title) : p[lang].title}</a></li>`;
+}).join("")}</ul></nav>` : "";
+const bookBlock = (lang, subject) => `<aside class="post-cta"><p class="price">${AX[lang].price}</p><p>${AX[lang].priceText}</p><div class="btns"><a class="btn btn-gold" href="${wa(lang, T[lang].waInterest + subject)}" target="_blank" rel="noopener">${icon("wa", 20)} ${T[lang].whatsapp}</a><a class="btn btn-ghost" href="${R[lang].contact}">${AX[lang].form}</a></div></aside>`;
+const crumbs = (lang, items) => `<nav class="crumbs" aria-label="Breadcrumb"><ol>${items.map(([n, u]) => `<li>${u ? `<a href="${u}">${esc(n)}</a>` : `<span aria-current="page">${esc(n)}</span>`}</li>`).join("")}</ol></nav>`;
+const crumbSchema = items => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, ...(u ? { item: config.domain + u } : {}) })) });
+const publisher = { "@type": "Organization", name: config.brand, url: config.domain, logo: { "@type": "ImageObject", url: config.domain + "/images/tent-suite.jpg" } };
+// página larga (artículo o experiencia): migas, índice, texto, FAQ, reserva y guías relacionadas
+function longPage(lang, p, { key, url, crumbItems, schemaExtra = [], articleType }) {
+  const d = p[lang], book = bookBlock(lang, d.title);
+  const x = render(links(lang, d.md), { lang, cta: book });
+  return layout({
+    lang, title: d.metaTitle, desc: d.desc, key, ogImage: p.photo, ogType: "article",
+    schema: [{ "@context": "https://schema.org", "@type": articleType, headline: d.title, description: d.desc, datePublished: p.date || "2026-12-25", dateModified: p.date || "2026-12-25", inLanguage: META[lang].hreflang, image: [config.domain + photoFile(lang, p.photo) + ".webp"], mainEntityOfPage: config.domain + url, author: { "@type": "Organization", name: config.brand, url: config.domain }, publisher },
+      { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: x.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+      crumbSchema(crumbItems), ...schemaExtra],
+    body: `<section class="page-hero">
+  <div class="hero-bg">${photo(lang, p.photo, d.title, { eager: true, sizes: "100vw" })}</div>
+  <div class="wrap page-hero-inner">${crumbs(lang, crumbItems)}
+    <h1>${esc(d.title)}</h1>
+    <p class="lead">${esc(d.intro)}</p>
+  </div>
+</section>
+<section class="section"><article class="wrap narrow prose long">
+<nav class="toc" aria-label="${esc(AX[lang].toc)}"><h2>${AX[lang].toc}</h2><ol>${x.toc.map(([id, h]) => `<li><a href="#${id}">${h.replace(/<[^>]+>/g, "")}</a></li>`).join("")}</ol></nav>
+${x.body}
+${x.faqHtml}
+${book}
+${relatedList(lang, p.rel)}
+</article></section>`,
+  });
+}
 
 const galleryBlock = (lang, n) => `<section class="section">
   <div class="wrap">
@@ -516,6 +578,9 @@ ${galleryBlock(lang, 6)}
   <div class="wrap">
     <div class="head reveal"><p class="kicker kdark">${t.expKicker}</p><h2>${t.expTitle}</h2><p>${t.expText}</p></div>
     <div class="grid-3">${packages.map(p => `<article class="pack reveal"><div class="pack-img">${img(p.photo, p[lang].name, 900)}</div><div class="pack-body"><h3>${p[lang].name}</h3><ul>${p[lang].items.map(i => `<li>${icon("check", 16)} ${i}</li>`).join("")}</ul><a class="btn btn-dark btn-sm" href="${wa(lang, t.waInterest + p[lang].name)}" target="_blank" rel="noopener">${t.enquire}</a></div></article>`).join("")}</div>
+    <div class="head reveal deserts"><h2>${AX[lang].desertsTitle}</h2></div>
+    <div class="grid-3">${experiences.map(e => expCard(e, lang)).join("")}</div>
+    <div class="center"><a class="btn btn-dark" href="${r.exps}">${t.nav.exp}</a></div>
   </div>
 </section>
 
@@ -577,6 +642,32 @@ ${galleryBlock(lang, gallery.length)}
 ${cta(lang)}`,
   }));
 
+  // EXPERIENCIAS: portada + una página por desierto
+  const hub = AX[lang].hub, hubCrumbs = [[t.nav.home, r.home], [t.nav.exp]];
+  add(r.exps, lang, "exps", layout({
+    lang, title: hub.metaTitle, desc: hub.desc, key: "exps", ogImage: "tent-suite-3",
+    schema: [{ "@context": "https://schema.org", "@type": "ItemList", itemListElement: experiences.map((e, i) => ({ "@type": "ListItem", position: i + 1, url: config.domain + r.exp(e.slug), name: e[lang].title })) }, crumbSchema(hubCrumbs)],
+    body: `<section class="page-hero">
+  <div class="hero-bg">${photo(lang, "4x4-2", hub.title, { eager: true, sizes: "100vw" })}</div>
+  <div class="wrap page-hero-inner">${crumbs(lang, hubCrumbs)}<h1>${hub.title}</h1><p class="lead">${hub.intro}</p></div>
+</section>
+<section class="section"><div class="wrap">
+  <div class="head reveal"><p class="kicker kdark">${t.placeName || "Merzouga"}</p><h2>${t.expTitle}</h2><p>${t.expText}</p></div>
+  <div class="grid-3">${packages.map((p, i) => `<article class="pack reveal"><div class="pack-img">${photo(lang, ["tent-luxury", "4x4-3", "tent-suite-5"][i], p[lang].name, { sizes: "(max-width:720px) 92vw, 400px" })}</div><div class="pack-body"><h3>${p[lang].name}</h3><ul>${p[lang].items.map(x => `<li>${icon("check", 16)} ${x}</li>`).join("")}</ul><a class="btn btn-dark btn-sm" href="${wa(lang, t.waInterest + p[lang].name)}" target="_blank" rel="noopener">${t.enquire}</a></div></article>`).join("")}</div>
+  <div class="center"><a class="btn btn-dark" href="${r.camp}">${t.nav.camp}</a></div>
+</div></section>
+<section class="section sand"><div class="wrap">
+  <div class="head reveal"><h2>${AX[lang].desertsTitle}</h2></div>
+  <div class="grid-3">${experiences.map(e => expCard(e, lang)).join("")}</div>
+</div></section>
+<section class="section"><div class="wrap narrow prose">${bookBlock(lang, t.nav.exp)}
+${relatedList(lang, ["glamping-in-morocco", "zagora-or-merzouga", "marrakech-to-merzouga-desert-tour", "fes-to-merzouga-desert-tour", "how-many-days-in-merzouga", "merzouga-luxury-desert-camp-cost"])}</div></section>`,
+  }));
+  for (const e of experiences) add(r.exp(e.slug), lang, `exp:${e.slug}`, longPage(lang, e, {
+    key: `exp:${e.slug}`, url: r.exp(e.slug), articleType: "Article", crumbItems: [[t.nav.home, r.home], [t.nav.exp, r.exps], [e[lang].nav]],
+    schemaExtra: [{ "@context": "https://schema.org", "@type": "TouristTrip", name: e[lang].title, description: e[lang].short, itinerary: { "@type": "Place", name: e.place }, provider: { "@type": "Organization", name: config.brand, url: config.domain } }],
+  }));
+
   // ACTIVITIES LIST
   add(r.acts, lang, "acts", layout({
     lang, title: t.actsPageTitle, desc: t.actsPageDesc, key: "acts", ogImage: "quad",
@@ -607,6 +698,7 @@ ${cta(lang)}`,
       <ul class="checks">${d.highlights.map(h => `<li>${icon("check", 18)} ${h}</li>`).join("")}</ul>
       ${t.actInfo ? `<h2>${t.actInfoTitle}</h2><ul class="info-list">${t.actInfo.map(x => `<li>${x}</li>`).join("")}</ul>` : ""}
       ${a.gallery ? `<div class="gallery act-gal">${a.gallery.map((f, i) => `<a class="g-item" href="/images/${f}" target="_blank" rel="noopener"><img src="/images/${f}" alt="${esc(d.name)} ${i + 1}" loading="lazy" decoding="async"></a>`).join("")}</div>` : ""}
+      ${relatedList(lang, relAct[a.slug])}
     </div>
     <aside class="book-box reveal">
       <span class="act-icon big">${icon(a.icon, 30)}</span>
@@ -643,14 +735,16 @@ ${t.extra?.blog || ""}
 ${cta(lang)}`,
   }));
   posts.forEach((p, i) => {
+    if (p.long) return add(r.post(p), lang, `post:${p.slug}`, longPage(lang, p, { key: `post:${p.slug}`, url: r.post(p), articleType: "BlogPosting", crumbItems: [[t.nav.home, r.home], [t.blogLabel || "Blog", r.blog], [p[lang].title]] }));
     const d = p[lang];
     const others = posts.filter(x => x !== p).slice(0, 3);
     add(r.post(p), lang, `post:${p.slug}`, layout({
       lang, title: d.metaTitle || fitTitle(d.title, [" | " + config.brand]), desc: d.desc, key: `post:${p.slug}`, ogImage: p.photo,
-      schema: [{ "@context": "https://schema.org", "@type": "BlogPosting", headline: d.title, description: d.desc, datePublished: p.date, dateModified: p.date, inLanguage: META[lang].hreflang, image: unsplash(photos[p.photo].unsplash, 1200), mainEntityOfPage: config.domain + r.post(p), author: { "@type": "Organization", name: config.brand }, publisher: { "@type": "Organization", name: config.brand, url: config.domain } },
+      schema: [{ "@context": "https://schema.org", "@type": "BlogPosting", headline: d.title, description: d.desc, datePublished: p.date, dateModified: "2026-12-25", inLanguage: META[lang].hreflang, image: ogUrl(p.photo, lang), mainEntityOfPage: config.domain + r.post(p), author: { "@type": "Organization", name: config.brand }, publisher: { "@type": "Organization", name: config.brand, url: config.domain } },
         { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: t.nav.home, item: config.domain + r.home }, { "@type": "ListItem", position: 2, name: t.blogLabel || "Blog", item: config.domain + r.blog }, { "@type": "ListItem", position: 3, name: d.title }] }],
       body: `${pageHero(p.photo, `<a href="${r.blog}">${t.blogLabel || "Blog"}</a> · ${t.placeName || "Merzouga"}`, d.title, d.intro)}
 <section class="section"><article class="wrap narrow prose reveal">${d.body}
+${relatedList(lang, p.rel)}
 <div class="post-cta"><h3>${t.ctaTitle}</h3><p>${t.ctaText}</p><a class="btn btn-gold" href="${wa(lang)}" target="_blank" rel="noopener">${icon("wa", 20)} ${t.whatsapp}</a></div>
 </article></section>
 <section class="section sand"><div class="wrap"><div class="head"><h2>${t.blogLabel || "Blog"}</h2></div><div class="grid-3">${others.map(x => postCard(x, lang)).join("")}</div></div></section>`,
@@ -670,7 +764,7 @@ ${cta(lang)}`,
       <div class="row"><label>${f.name}<input name="name" required autocomplete="name"></label><label>${f.email}<input type="email" name="email" required autocomplete="email"></label></div>
       <div class="row"><label>${f.phone}<input name="phone" autocomplete="tel"></label><label>${f.guests}<input type="number" min="1" name="guests"></label></div>
       <label>${f.dates}<input name="dates" placeholder="${esc(t.datesPh)}"></label>
-      <fieldset><legend>${f.interest}</legend><div class="chips">${activities.map(a => `<label class="chip"><input type="checkbox" name="activities" value="${esc(a[lang].name)}"><span>${a[lang].name.split(" (")[0]}</span></label>`).join("")}</div></fieldset>
+      <fieldset><legend>${f.interest}</legend><div class="chips">${activities.map(a => `<label class="chip"><input type="checkbox" name="activities" value="${esc(a[lang].name)}"><span>${a[lang].name.split(" (")[0]}</span></label>`).join("")}${experiences.map(e => `<label class="chip"><input type="checkbox" name="activities" value="${esc(e[lang].nav)}"><span>${esc(e[lang].nav)}</span></label>`).join("")}</div></fieldset>
       <div class="row"><label>${pay.form}<select name="payment"><option value="">—</option>${pay.options.map(o => `<option>${esc(o)}</option>`).join("")}</select></label><label class="chip chip-guide"><input type="checkbox" name="russian-guide" value="yes"><span>${pay.guide}</span></label></div>
       <label>${f.message}<textarea name="message" rows="5"></textarea></label>
       <button class="btn btn-gold" type="submit">${f.send}</button>
@@ -761,7 +855,8 @@ fs.copyFileSync(path.join(root, "src/styles.css"), path.join(out, "styles.css"))
 fs.copyFileSync(path.join(root, "src/tracking.js"), path.join(out, "tracking.js"));
 fs.mkdirSync(path.join(out, "images"), { recursive: true });
 const imgSrc = path.join(root, "images");
-if (fs.existsSync(imgSrc)) for (const f of fs.readdirSync(imgSrc)) fs.copyFileSync(path.join(imgSrc, f), path.join(out, "images", f));
+if (fs.existsSync(imgSrc)) for (const f of fs.readdirSync(imgSrc)) if (/\.[a-z]+$/i.test(f)) fs.copyFileSync(path.join(imgSrc, f), path.join(out, "images", f));
+writePhotos(out, LANGS);
 fs.writeFileSync(path.join(out, "images/README.txt"), "Pon aquí tus fotos con estos nombres (JPG, ~1600 px de ancho):\n" + Object.values(photos).map(p => "- " + p.file).join("\n") + "\nSi una foto no existe, la web usa una foto libre de Unsplash.\n");
 fs.writeFileSync(path.join(out, "favicon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="8" fill="#1c140d"/><path d="M6 31 L20 9 L34 31 Z M20 9 V31 M14.5 31 L20 23 L25.5 31" fill="none" stroke="#c9a25a" stroke-width="2"/></svg>`);
 fs.writeFileSync(path.join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${config.domain}/sitemap.xml\n`);
@@ -774,7 +869,7 @@ fs.writeFileSync(path.join(out, "404.html"), layout({ lang: "en", title: "Page n
 // ---------- llms.txt (resumen del sitio para asistentes de IA) ----------
 const pageTitle = html => (html.match(/<title>([^<]*)<\/title>/) || [])[1]?.replace(/&amp;/g, "&").replace(/&quot;/g, '"') || "";
 const pageDesc = html => (html.match(/<meta name="description" content="([^"]*)"/) || [])[1]?.replace(/&amp;/g, "&").replace(/&quot;/g, '"') || "";
-const llmsMain = ["home", "camp", "acts", "transfers", "contact", "blog", "about", "terms"];
+const llmsMain = ["home", "camp", "exps", "acts", "transfers", "contact", "blog", "about", "terms"];
 fs.writeFileSync(path.join(out, "llms.txt"), `# ${config.brand}
 
 > Luxury desert camp in the Erg Chebbi dunes of Merzouga (Sahara, Morocco): private luxury tents with private bathrooms and air conditioning, quad, buggy, 4x4, enduro motorbike and camel activities, and private airport transfers (Errachidia, Ouarzazate, Marrakech, Fes, Casablanca). Trade name of STE CORAZON DE MARRUECOS SARL, Merzouga. Prices on request (tailor-made). Payment: bank transfer, card, Wise, PayPal, or cash in EUR or USD. Russian-speaking guide on request, subject to availability.
@@ -784,7 +879,7 @@ Languages: ${LANGS.map(l => `${META[l].label} (${config.domain}${R[l].home})`).j
 
 ${LANGS.map(l => `## ${META[l].label}
 
-${pages.filter(([, , pl, k]) => pl === l && (llmsMain.includes(k) || k.startsWith("page:"))).map(([p, html]) => `- [${pageTitle(html)}](${config.domain + p}): ${pageDesc(html)}`).join("\n")}
+${pages.filter(([, , pl, k]) => pl === l && (llmsMain.includes(k) || k.startsWith("page:") || k.startsWith("exp:"))).map(([p, html]) => `- [${pageTitle(html)}](${config.domain + p}): ${pageDesc(html)}`).join("\n")}
 ${pages.filter(([, , pl, k]) => pl === l && k.startsWith("act:")).length ? `- ${T[l].nav.acts}: ${pages.filter(([, , pl, k]) => pl === l && k.startsWith("act:")).map(([p, html]) => `[${pageTitle(html).split(" | ")[0]}](${config.domain + p})`).join(", ")}` : ""}
 - ${T[l].blogLabel || "Blog"}: ${pages.filter(([, , pl, k]) => pl === l && k.startsWith("post:")).map(([p, html]) => `[${pageTitle(html).split(" | ")[0]}](${config.domain + p})`).join(", ")}`).join("\n\n")}
 `);
