@@ -140,7 +140,7 @@ Um sonha com as dunas e o outro detesta tendas? Normalmente a dúvida desaparece
 ## Lua de mel no deserto de Marrocos: perguntas frequentes
 
 ### Merzouga é um bom destino de lua de mel?
-Sim. Tem as dunas mais altas de Marrocos, atividades privadas e tendas de luxo com casa de banho própria, tudo num ambiente muito sossegado.
+Sim. Tem algumas das dunas mais altas de Marrocos, atividades privadas e tendas de luxo com casa de banho própria, tudo num ambiente muito sossegado.
 
 ### Podemos ter um jantar privado nas dunas?
 Sim. Preparamos uma mesa para dois com tapetes e lanternas. Peçam ao reservar, para podermos levar tudo o que é preciso.

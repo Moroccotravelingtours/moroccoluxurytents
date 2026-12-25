@@ -138,7 +138,7 @@ Una notte, arrivando nel pomeriggio e ripartendo dopo colazione, basta per il tr
 Perché richiede diverse ore di luce. Con una notte proponiamo un giro in 4x4 tra le dune al mattino, prima della partenza.
 
 ### Vale la pena visitare Merzouga?
-Sì, ha le dune più alte e accessibili del Marocco e intorno una cultura locale ricchissima.
+Sì, ha alcune delle dune più alte e accessibili del Marocco e intorno una cultura locale ricchissima.
 
 ### Si può visitare Merzouga senza dormirci?
 Puoi prenotare solo le attività, ma i momenti più belli sono il tramonto, la notte e l'alba. Senza dormire lì te ne perdi almeno due.

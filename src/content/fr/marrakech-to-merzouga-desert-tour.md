@@ -3,7 +3,7 @@ slug: circuit-marrakech-merzouga-desert
 title: Circuit Marrakech – Merzouga : 3 ou 4 jours jusqu'au Sahara
 metaTitle: Circuit Marrakech Merzouga : 3 ou 4 jours dans le désert
 desc: Circuit Marrakech Merzouga expliqué jour par jour : itinéraires de 3 et 4 jours, temps de route, meilleurs arrêts, où dormir et lequel choisir.
-intro: Un circuit Marrakech – Merzouga traverse le Haut Atlas, les kasbahs de Ouarzazate et les grandes gorges du sud avant de s'achever dans les plus hautes dunes du Maroc. Voici comment se déroulent les versions de 3 et de 4 jours, avec de vrais temps de route et des conseils honnêtes.
+intro: Un circuit Marrakech – Merzouga traverse le Haut Atlas, les kasbahs de Ouarzazate et les grandes gorges du sud avant de s'achever dans des dunes parmi les plus hautes du Maroc. Voici comment se déroulent les versions de 3 et de 4 jours, avec de vrais temps de route et des conseils honnêtes.
 ---
 ## Quelle distance entre Marrakech et Merzouga ?
 

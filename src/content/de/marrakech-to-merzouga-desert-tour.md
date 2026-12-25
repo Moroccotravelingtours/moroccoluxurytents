@@ -3,7 +3,7 @@ slug: wuestentour-marrakesch-merzouga
 title: Wüstentour ab Marrakesch nach Merzouga: 3 oder 4 Tage in die Sahara
 metaTitle: Wüstentour ab Marrakesch nach Merzouga: 3 oder 4 Tage
 desc: Wüstentour ab Marrakesch nach Merzouga Tag für Tag: Routen mit 3 und 4 Tagen, Fahrzeiten, die schönsten Stopps, Übernachtung und welche Tour zu Ihnen passt.
-intro: Eine Wüstentour ab Marrakesch nach Merzouga führt über den Hohen Atlas, zu den Kasbahs von Ouarzazate und durch die großen Schluchten des Südens bis zu den höchsten Dünen Marokkos. So funktionieren die Varianten mit 3 und 4 Tagen, mit realistischen Fahrzeiten und ehrlichen Ratschlägen.
+intro: Eine Wüstentour ab Marrakesch nach Merzouga führt über den Hohen Atlas, zu den Kasbahs von Ouarzazate und durch die großen Schluchten des Südens bis zu einigen der höchsten Dünen Marokkos. So funktionieren die Varianten mit 3 und 4 Tagen, mit realistischen Fahrzeiten und ehrlichen Ratschlägen.
 ---
 ## Wie weit ist Merzouga von Marrakesch entfernt?
 

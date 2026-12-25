@@ -3,7 +3,7 @@ slug: wycieczka-na-pustynie-z-marrakeszu
 title: Wycieczka na pustynię z Marrakeszu do Merzougi: 3 czy 4 dni?
 metaTitle: Wycieczka na pustynię z Marrakeszu do Merzougi: 3–4 dni
 desc: Wycieczka na pustynię z Marrakeszu do Merzougi dzień po dniu: trasa na 3 i 4 dni, czas jazdy, najlepsze postoje, nocleg i jak wybrać odpowiednią wersję.
-intro: Wycieczka na pustynię z Marrakeszu prowadzi przez Atlas Wysoki, kasby Warzazatu i wielkie wąwozy południa aż do najwyższych wydm Maroka, w Merzoudze. Oto jak wyglądają wersje 3- i 4-dniowa, z prawdziwymi czasami jazdy i szczerymi radami.
+intro: Wycieczka na pustynię z Marrakeszu prowadzi przez Atlas Wysoki, kasby Warzazatu i wielkie wąwozy południa aż do jednych z najwyższych wydm Maroka, w Merzoudze. Oto jak wyglądają wersje 3- i 4-dniowa, z prawdziwymi czasami jazdy i szczerymi radami.
 ---
 ## Jak daleko jest z Marrakeszu do Merzougi?
 

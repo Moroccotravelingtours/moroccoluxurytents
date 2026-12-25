@@ -140,7 +140,7 @@ Para el cielo nocturno, elegid fechas cercanas a la luna nueva. Las tenéis en [
 ## Luna de miel en el desierto de Marruecos: preguntas frecuentes
 
 ### ¿Merzouga es un buen sitio para una luna de miel?
-Sí. Tiene las dunas más altas de Marruecos, actividades privadas y jaimas de lujo con baño propio, todo en un entorno muy tranquilo.
+Sí. Tiene algunas de las dunas más altas de Marruecos, actividades privadas y jaimas de lujo con baño propio, todo en un entorno muy tranquilo.
 
 ### ¿Podemos tener una cena privada en las dunas?
 Sí. Preparamos una mesa para dos con alfombras y farolillos. Pídelo al reservar para que podamos llevar todo lo necesario.

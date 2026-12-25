@@ -140,7 +140,7 @@ One of you dreams of the dunes and the other hates tents? Usually the doubt disa
 ## Honeymoon in the Morocco desert: FAQ
 
 ### Is Merzouga good for a honeymoon?
-Yes. It has the highest dunes in Morocco, private activities and luxury tents with their own bathroom, all in a very quiet setting.
+Yes. It has some of the highest dunes in Morocco, private activities and luxury tents with their own bathroom, all in a very quiet setting.
 
 ### Can we have a private dinner in the dunes?
 Yes. We prepare a table for two with rugs and lanterns. Ask when you book, so that we can bring everything needed.

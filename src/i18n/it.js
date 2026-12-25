@@ -51,7 +51,7 @@ export default {
       title: "Escursione in quad a Merzouga, dune dell'Erg Chebbi | Morocco Luxury Tents",
       desc: "Quad a Merzouga: 1 ora, 2 ore o giro al tramonto tra le dune dell'Erg Chebbi, con guida privata, casco e tè alla menta.",
       name: "Quad tra le dune dell'Erg Chebbi",
-      short: "Guida quad potenti sulle dune dorate più alte del Sahara marocchino.",
+      short: "Guida quad potenti su alcune delle dune dorate più alte del Sahara marocchino.",
       duration: "1 h · 2 h · al tramonto",
       level: "Tutti i livelli",
       body: [

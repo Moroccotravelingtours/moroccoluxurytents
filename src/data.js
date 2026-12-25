@@ -18,38 +18,39 @@ export const config = {
   indexNowKey: "52484224a968f75425223a109855f94a",
 };
 
-// Fotos: el sitio intenta primero el archivo local /images/<archivo>.
-// Si no existe, usa la foto libre de Unsplash indicada (licencia Unsplash).
-// Para poner tus fotos: copia tu foto en /images con el mismo nombre.
+// Fotos: si existe /images/<file>, la web usa solo esa foto (la tuya).
+// Si todavía no existe, prueba la de Unsplash y, si no carga, pone "mientras":
+// una foto real del campamento. Lista de las que faltan: FOTOS-PENDIENTES.md
+// Para poner tus fotos: copia tu foto en /images con el mismo nombre que "file".
 export const photos = {
-  hero:      { file: "hero.jpg",      unsplash: "sMV0Rv4UKKY" },
-  dunes:     { file: "dunes.jpg",     unsplash: "yWbxfKurMH0" },
-  dunes2:    { file: "dunes-2.jpg",   unsplash: "FVv0P5O6PC0" },
-  camel:     { file: "camel.jpg",     unsplash: "NhlKx6Uvm3E" },
-  camel2:    { file: "camel-2.jpg",   unsplash: "pVx6kKTJz9Y" },
-  camel3:    { file: "camel-3.jpg",   unsplash: "nqqH7np9JGk" },
-  camel4:    { file: "camel-4.jpg",   unsplash: "oXNUbXuEpbQ" },
-  camel5:    { file: "camel-5.jpg",   unsplash: "pZh7PCw9gEo" },
-  quad:      { file: "quad.jpg",      unsplash: "Zsqbptb_j-Y" },
-  quad2:     { file: "quad-2.jpg",    unsplash: "Sbt5ZEVPFFg" },
-  jeep:      { file: "4x4.jpg",       unsplash: "cqY3LKBqidM" },
-  moto:      { file: "motorbike.jpg", unsplash: "WZPjP5QO8js" },
-  moto2:     { file: "motorbike-2.jpg", unsplash: "QXlggc7lO8c" },
-  buggy:     { file: "buggy.jpg",     unsplash: "vwEzotHfXZc" },
-  sandboard: { file: "sandboarding.jpg", unsplash: "qcRQ2Ehx6Q8" },
-  stars:     { file: "stars.jpg",     unsplash: "ogMsEsdsOXA" },
-  stars2:    { file: "stars-2.jpg",   unsplash: "XaidrBZfEwU" },
-  souk:      { file: "souk.jpg",      unsplash: "l50OANxqQXE" },
-  spices:    { file: "spices.jpg",    unsplash: "tDKIGOPfB-0" },
-  transfer:  { file: "transfer.jpg",  unsplash: "cqY3LKBqidM" },
-  restaurant:{ file: "restaurant.jpg", unsplash: "XaidrBZfEwU" },
-  restaurant2:{ file: "restaurant-2.jpg", unsplash: "XaidrBZfEwU" },
+  hero:      { file: "hero.jpg",      unsplash: "sMV0Rv4UKKY", mientras: "tent-suite-2.jpg" },
+  dunes:     { file: "dunes.jpg",     unsplash: "yWbxfKurMH0", mientras: "tent-family-2.jpg" },
+  dunes2:    { file: "dunes-2.jpg",   unsplash: "FVv0P5O6PC0", mientras: "tent-family.jpg" },
+  camel:     { file: "camel.jpg",     unsplash: "NhlKx6Uvm3E", mientras: "4x4-2.jpg" },
+  camel2:    { file: "camel-2.jpg",   unsplash: "pVx6kKTJz9Y", mientras: "tent-suite.jpg" },
+  camel3:    { file: "camel-3.jpg",   unsplash: "nqqH7np9JGk", mientras: "tent-suite-5.jpg" },
+  camel4:    { file: "camel-4.jpg",   unsplash: "oXNUbXuEpbQ", mientras: "tent-beds-ac.jpg" },
+  camel5:    { file: "camel-5.jpg",   unsplash: "pZh7PCw9gEo", mientras: "4x4-2.jpg" },
+  quad:      { file: "quad.jpg",      unsplash: "Zsqbptb_j-Y", mientras: "4x4-3.jpg" },
+  quad2:     { file: "quad-2.jpg",    unsplash: "Sbt5ZEVPFFg", mientras: "4x4-3.jpg" },
+  jeep:      { file: "4x4.jpg" },
+  moto:      { file: "motorbike.jpg", unsplash: "WZPjP5QO8js", mientras: "transfer.jpg" },
+  moto2:     { file: "motorbike-2.jpg", unsplash: "QXlggc7lO8c", mientras: "transfer.jpg" },
+  buggy:     { file: "buggy.jpg",     unsplash: "vwEzotHfXZc", mientras: "4x4-4.jpg" },
+  sandboard: { file: "sandboarding.jpg", unsplash: "qcRQ2Ehx6Q8", mientras: "tent-suite-3.jpg" },
+  stars:     { file: "stars.jpg",     unsplash: "ogMsEsdsOXA", mientras: "tent-suite-4.jpg" },
+  stars2:    { file: "stars-2.jpg",   unsplash: "XaidrBZfEwU", mientras: "tent-group.jpg" },
+  souk:      { file: "souk.jpg",      unsplash: "l50OANxqQXE", mientras: "restaurant-3.jpg" },
+  spices:    { file: "spices.jpg",    unsplash: "tDKIGOPfB-0", mientras: "restaurant-3.jpg" },
+  transfer:  { file: "transfer.jpg" },
+  restaurant:{ file: "restaurant.jpg" },
+  restaurant2:{ file: "restaurant-2.jpg" },
   // Fotos del campamento (fotos reales)
-  tent1:     { file: "tent-luxury.jpg",  unsplash: "yWbxfKurMH0" },
-  tent2:     { file: "tent-family-3.jpg", unsplash: "sMV0Rv4UKKY" },
-  tent3:     { file: "tent-triple.jpg",  unsplash: "FVv0P5O6PC0" },
-  tent4:     { file: "tent-suite-6.jpg", unsplash: "sMV0Rv4UKKY" },
-  dinner:    { file: "dinner.jpg",       unsplash: "XaidrBZfEwU" },
+  tent1:     { file: "tent-luxury.jpg" },
+  tent2:     { file: "tent-family-3.jpg" },
+  tent3:     { file: "tent-triple.jpg" },
+  tent4:     { file: "tent-suite-6.jpg" },
+  dinner:    { file: "dinner.jpg",       unsplash: "XaidrBZfEwU", mientras: "restaurant-2.jpg" },
 };
 
 // ============================================================
@@ -63,7 +64,7 @@ export const activities = [
     featured: true,
     en: {
       name: "Quad Biking (ATV) in the Erg Chebbi Dunes",
-      short: "Ride powerful quads across the highest golden dunes of the Moroccan Sahara.",
+      short: "Ride powerful quads across some of the highest golden dunes of the Moroccan Sahara.",
       duration: "1 h · 2 h · sunset ride",
       level: "All levels",
       body: [
@@ -74,7 +75,7 @@ export const activities = [
     },
     es: {
       name: "Quads (ATV) en las dunas de Erg Chebbi",
-      short: "Conduce quads potentes por las dunas doradas más altas del Sáhara marroquí.",
+      short: "Conduce quads potentes por algunas de las dunas doradas más altas del Sáhara marroquí.",
       duration: "1 h · 2 h · ruta al atardecer",
       level: "Todos los niveles",
       body: [

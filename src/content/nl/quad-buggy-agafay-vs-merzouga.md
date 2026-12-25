@@ -3,7 +3,7 @@ slug: quad-buggy-agafay-of-merzouga
 title: Quad en buggy in Agafay of Merzouga: wat kiest u?
 metaTitle: Quad en buggy rijden in Agafay of Merzouga: wat kiest u?
 desc: Quad en buggy rijden in Agafay of Merzouga: terrein, moeilijkheid, veiligheid, rijbewijs, benodigde tijd en prijsfactoren vergeleken, voor de juiste keuze.
-intro: Quad en buggy rijden in Agafay of Merzouga is een echt dilemma: stenen heuvels op veertig minuten van Marrakech, of de hoogste duinen van Marokko na een lange reis. De voertuigen lijken op elkaar, de belevenis niet. Hier is de vergelijking.
+intro: Quad en buggy rijden in Agafay of Merzouga is een echt dilemma: stenen heuvels op veertig minuten van Marrakech, of enkele van de hoogste duinen van Marokko na een lange reis. De voertuigen lijken op elkaar, de belevenis niet. Hier is de vergelijking.
 ---
 ## Agafay of Merzouga: het korte antwoord
 

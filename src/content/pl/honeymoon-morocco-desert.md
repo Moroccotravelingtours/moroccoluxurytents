@@ -140,7 +140,7 @@ Jedno z Was marzy o wydmach, a drugie nie znosi namiotów? Wątpliwości zwykle 
 ## Podróż poślubna do Maroka na pustynię: najczęstsze pytania
 
 ### Czy Merzouga nadaje się na podróż poślubną?
-Tak. Są tu najwyższe wydmy Maroka, prywatne atrakcje i luksusowe namioty z własną łazienką, a wszystko w bardzo spokojnym otoczeniu.
+Tak. Są tu jedne z najwyższych wydm Maroka, prywatne atrakcje i luksusowe namioty z własną łazienką, a wszystko w bardzo spokojnym otoczeniu.
 
 ### Czy możemy zjeść prywatną kolację na wydmach?
 Tak. Przygotowujemy stolik dla dwojga z dywanami i lampionami. Poproście o to przy rezerwacji, żebyśmy mogli przywieźć wszystko, co potrzebne.

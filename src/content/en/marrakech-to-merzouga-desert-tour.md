@@ -3,7 +3,7 @@ slug: marrakech-to-merzouga-desert-tour
 title: Marrakech to Merzouga Desert Tour: 3 or 4 Days to the Sahara
 metaTitle: Marrakech to Merzouga Desert Tour: 3 or 4 Days Guide
 desc: Marrakech to Merzouga desert tour explained day by day: the 3 and 4 day routes, driving times, best stops, where to sleep and which one to choose.
-intro: A Marrakech to Merzouga desert tour crosses the High Atlas, the kasbahs of Ouarzazate and the great gorges of the south before ending in the highest dunes of Morocco. Here is how the 3 day and 4 day versions work, with real driving times and honest advice.
+intro: A Marrakech to Merzouga desert tour crosses the High Atlas, the kasbahs of Ouarzazate and the great gorges of the south before ending in some of the highest dunes of Morocco. Here is how the 3 day and 4 day versions work, with real driving times and honest advice.
 ---
 ## How far is Merzouga from Marrakech?
 

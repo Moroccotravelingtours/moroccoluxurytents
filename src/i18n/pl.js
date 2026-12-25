@@ -51,7 +51,7 @@ export default {
       title: "Quady w Merzoudze – wydmy Erg Chebbi | Morocco Luxury Tents",
       desc: "Quady w Merzoudze: 1 godzina, 2 godziny lub przejażdżka o zachodzie słońca po wydmach Erg Chebbi, z prywatnym przewodnikiem, kaskiem i herbatą miętową.",
       name: "Quady na wydmach Erg Chebbi",
-      short: "Poprowadź mocny quad po najwyższych złotych wydmach marokańskiej Sahary.",
+      short: "Poprowadź mocny quad po jednych z najwyższych złotych wydm marokańskiej Sahary.",
       duration: "1 godz. · 2 godz. · zachód słońca",
       level: "Każdy poziom",
       body: [

@@ -138,7 +138,7 @@ Eine Nacht mit Ankunft am Nachmittag und Abreise nach dem Frühstück reicht fü
 Weil er mehrere Stunden Tageslicht braucht. Bei einer Nacht bieten wir am Morgen vor der Abreise eine 4x4-Fahrt durch die Dünen an.
 
 ### Lohnt sich Merzouga?
-Ja, hier finden Sie die höchsten und am besten erreichbaren Dünen Marokkos und rundherum eine reiche lokale Kultur.
+Ja, hier finden Sie einige der höchsten und am besten erreichbaren Dünen Marokkos und rundherum eine reiche lokale Kultur.
 
 ### Kann ich Merzouga ohne Übernachtung besuchen?
 Sie können Aktivitäten einzeln buchen, aber die schönsten Momente sind Sonnenuntergang, Nacht und Sonnenaufgang. Ohne Übernachtung verpassen Sie mindestens zwei davon.

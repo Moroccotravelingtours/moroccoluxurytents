@@ -138,7 +138,7 @@ One night, arriving in the afternoon and leaving after breakfast, is enough for 
 Because it needs several hours of daylight. With one night we offer a 4x4 ride through the dunes in the morning before you leave.
 
 ### Is Merzouga worth it?
-Yes, it has the highest and most accessible dunes in Morocco and a rich local culture around them.
+Yes, it has some of the highest and most accessible dunes in Morocco and a rich local culture around them.
 
 ### Can I visit Merzouga without staying overnight?
 You can book activities alone, but the best moments are sunset, night and sunrise. Without sleeping there you miss at least two of them.

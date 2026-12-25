@@ -30,9 +30,10 @@ for (const [u, h] of pages) {
     if (/\{(post|act|exp|camp|contact)/.test(x)) errs.add(`${u}: enlace sin resolver ${x}`);
     if (x.startsWith(D)) x = x.slice(D.length); if (!/^[/#]/.test(x)) continue;
     const [p, a] = x.split("#"), q = p.split("?")[0];
-    if (q && !exists(q)) { if (!/\/images\/[\w-]+\.jpg$/.test(q)) errs.add(`${u}: enlace roto ${x}`); } // las fotos .jpg antiguas usan Unsplash si faltan
+    if (q && !exists(q)) errs.add(`${u}: enlace roto ${x}`);
     if (!q && a && !ids.has(decodeURIComponent(a))) errs.add(`${u}: ancla rota #${a}`);
   }
+  for (const [tag] of h.matchAll(/<img [^>]*src="https?:[^>]*>/g)) { const f = tag.match(/this\.src='([^']+)'/)?.[1]; if (!f || !exists(f)) errs.add(`${u}: foto externa sin foto propia de reserva`); }
   for (const [hl, to] of canon.get(u)) if (hl !== "x-default" && !(canon.get(to) || []).some(([, b]) => b === u)) errs.add(`${u}: hreflang ${hl} sin retorno`);
   if (!sm.includes(`<loc>${D}${u}</loc>`)) errs.add(`${u}: falta en sitemap`);
   for (const m of h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) try { JSON.parse(m[1]); } catch { errs.add(`${u}: schema no válido`); }

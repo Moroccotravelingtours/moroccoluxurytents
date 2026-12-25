@@ -216,7 +216,10 @@ const unsplash = (id, w) => `https://unsplash.com/photos/${id}/download?force=tr
 function img(key, alt, w = 1200, cls = "", eager = false, lang = "en") {
   if (!photos[key]) return photo(lang, key, alt, { eager, sizes: w > 1000 ? "100vw" : "(max-width:720px) 92vw, 400px" });
   const p = photos[key];
-  return `<img class="${cls}" src="/images/${p.file}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${unsplash(p.unsplash, w)}'}else{this.style.opacity=0}">`;
+  const attrs = `class="${cls}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"`;
+  if (hasLocal(p.file)) return `<img src="/images/${p.file}" ${attrs}>`;
+  // foto pendiente: Unsplash y, si no carga, una foto real del campamento (con su propio alt)
+  return `<img src="${esc(unsplash(p.unsplash, w))}" ${attrs} onerror="this.onerror=null;this.alt=document.body.dataset.alt;this.src='/images/${p.mientras}'">`;
 }
 // imagen para redes sociales: siempre una foto propia publicada en /images (si la clave es de Unsplash, las dunas)
 const hasLocal = f => fs.existsSync(path.join(root, "images", f));
@@ -312,7 +315,7 @@ ${head}
 ${(schema || []).map(s => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join("\n")}
 ${trackingTags(lang)}
 </head>
-<body>
+<body data-alt="${esc(T[lang].galTitle)}">
 <header class="site-header" id="top">
   <div class="wrap header-inner">
     <a class="logo" href="${r.home}" aria-label="${config.brand}">
@@ -506,7 +509,7 @@ const businessSchema = lang => ({
   description: T[lang].homeDesc,
   telephone: "+" + config.whatsapp,
   email: config.email,
-  image: unsplash(photos.hero.unsplash, 1200),
+  image: ogUrl("hero", lang),
   priceRange: "$$$",
   address: { "@type": "PostalAddress", addressLocality: "Merzouga", addressRegion: "Drâa-Tafilalet", postalCode: "52202", addressCountry: "MA" },
   parentOrganization: { "@type": "Organization", name: "STE CORAZON DE MARRUECOS SARL", legalName: "STE CORAZON DE MARRUECOS SARL", identifier: "ICE 003244926000017", address: { "@type": "PostalAddress", streetAddress: "Ksar El Khamlia", addressLocality: "Merzouga", postalCode: "52202", addressRegion: "Errachidia", addressCountry: "MA" } },
@@ -857,7 +860,7 @@ fs.mkdirSync(path.join(out, "images"), { recursive: true });
 const imgSrc = path.join(root, "images");
 if (fs.existsSync(imgSrc)) for (const f of fs.readdirSync(imgSrc)) if (/\.[a-z]+$/i.test(f)) fs.copyFileSync(path.join(imgSrc, f), path.join(out, "images", f));
 writePhotos(out, LANGS);
-fs.writeFileSync(path.join(out, "images/README.txt"), "Pon aquí tus fotos con estos nombres (JPG, ~1600 px de ancho):\n" + Object.values(photos).map(p => "- " + p.file).join("\n") + "\nSi una foto no existe, la web usa una foto libre de Unsplash.\n");
+fs.writeFileSync(path.join(out, "images/README.txt"), "Pon aquí tus fotos con estos nombres (JPG, ~1600 px de ancho):\n" + Object.values(photos).map(p => "- " + p.file).join("\n") + "\nSi una foto no existe, la web usa una de Unsplash y, si no carga, una foto real del campamento.\n");
 fs.writeFileSync(path.join(out, "favicon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="8" fill="#1c140d"/><path d="M6 31 L20 9 L34 31 Z M20 9 V31 M14.5 31 L20 23 L25.5 31" fill="none" stroke="#c9a25a" stroke-width="2"/></svg>`);
 fs.writeFileSync(path.join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${config.domain}/sitemap.xml\n`);
 const today = new Date().toISOString().slice(0, 10);

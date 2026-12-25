@@ -3,7 +3,7 @@ slug: excursao-deserto-marraquexe-merzouga
 title: Excursão de Marraquexe a Merzouga: 3 ou 4 dias até ao Saara
 metaTitle: Excursão de Marraquexe a Merzouga: 3 ou 4 dias, o guia
 desc: Excursão de Marraquexe a Merzouga explicada dia a dia: rotas de 3 e 4 dias, horas de estrada, melhores paragens, onde dormir e que opção escolher.
-intro: Uma excursão de Marraquexe a Merzouga atravessa o Alto Atlas, as kasbahs de Ouarzazate e as grandes gargantas do sul antes de terminar nas dunas mais altas de Marrocos. Explicamos como funcionam as versões de 3 e de 4 dias, com tempos de estrada reais e conselhos sinceros.
+intro: Uma excursão de Marraquexe a Merzouga atravessa o Alto Atlas, as kasbahs de Ouarzazate e as grandes gargantas do sul antes de terminar em algumas das dunas mais altas de Marrocos. Explicamos como funcionam as versões de 3 e de 4 dias, com tempos de estrada reais e conselhos sinceros.
 ---
 ## A que distância fica Merzouga de Marraquexe?
 

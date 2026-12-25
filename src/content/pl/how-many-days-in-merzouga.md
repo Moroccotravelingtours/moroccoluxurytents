@@ -138,7 +138,7 @@ Jedna noc, z przyjazdem po południu i wyjazdem po śniadaniu, wystarczy na zach
 Bo wymaga kilku godzin dziennego światła. Przy jednej nocy proponujemy przejażdżkę 4x4 po wydmach rano, przed wyjazdem.
 
 ### Czy warto jechać do Merzougi?
-Tak, ma najwyższe i najłatwiej dostępne wydmy w Maroku, a wokół nich bogatą lokalną kulturę.
+Tak, ma jedne z najwyższych i najłatwiej dostępnych wydm w Maroku, a wokół nich bogatą lokalną kulturę.
 
 ### Czy można odwiedzić Merzougę bez noclegu?
 Możesz zarezerwować same atrakcje, ale najpiękniejsze są zachód słońca, noc i wschód. Bez noclegu ominą Cię co najmniej dwa z tych trzech momentów.

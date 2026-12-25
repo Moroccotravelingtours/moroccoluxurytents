@@ -3,7 +3,7 @@ slug: quad-buggy-agafay-ou-merzouga
 title: Quad e buggy em Agafay ou Merzouga: qual escolher?
 metaTitle: Quad e buggy em Agafay ou Merzouga: qual é o melhor?
 desc: Quad e buggy em Agafay ou Merzouga? Comparamos terreno, dificuldade, segurança, carta de condução, tempo e o que influencia o preço, para escolher bem.
-intro: Quad e buggy em Agafay ou Merzouga é um verdadeiro dilema: colinas de pedra a quarenta minutos de Marraquexe ou as dunas mais altas de Marrocos depois de uma longa viagem. As máquinas são parecidas, a experiência não. Aqui fica a comparação.
+intro: Quad e buggy em Agafay ou Merzouga é um verdadeiro dilema: colinas de pedra a quarenta minutos de Marraquexe ou algumas das dunas mais altas de Marrocos depois de uma longa viagem. As máquinas são parecidas, a experiência não. Aqui fica a comparação.
 ---
 ## Agafay ou Merzouga: a resposta curta
 

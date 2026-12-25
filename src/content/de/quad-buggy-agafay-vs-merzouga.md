@@ -3,7 +3,7 @@ slug: quad-buggy-agafay-oder-merzouga
 title: Quad und Buggy in Agafay oder Merzouga: Was passt zu Ihnen?
 metaTitle: Quad und Buggy in Agafay oder Merzouga: der Vergleich
 desc: Quad und Buggy in Agafay oder Merzouga: Gelände, Schwierigkeit, Sicherheit, Führerschein, Zeitbedarf und Preisfaktoren im Vergleich für Ihre Wüstentour.
-intro: Quad und Buggy in Agafay oder Merzouga, das ist eine echte Zwickmühle: Steinhügel vierzig Minuten von Marrakesch oder die höchsten Dünen Marokkos nach einer langen Anreise. Die Fahrzeuge ähneln sich, das Erlebnis nicht. Hier ist der Vergleich.
+intro: Quad und Buggy in Agafay oder Merzouga, das ist eine echte Zwickmühle: Steinhügel vierzig Minuten von Marrakesch oder einige der höchsten Dünen Marokkos nach einer langen Anreise. Die Fahrzeuge ähneln sich, das Erlebnis nicht. Hier ist der Vergleich.
 ---
 ## Agafay oder Merzouga: die kurze Antwort
 

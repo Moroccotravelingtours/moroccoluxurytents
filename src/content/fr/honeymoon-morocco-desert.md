@@ -140,7 +140,7 @@ L'un rêve de dunes et l'autre déteste les tentes ? Le doute disparaît en gén
 ## Voyage de noces au Maroc dans le désert : questions fréquentes
 
 ### Merzouga est-elle une bonne destination pour un voyage de noces ?
-Oui. On y trouve les plus hautes dunes du Maroc, des activités privées et des tentes de luxe avec leur propre salle de bain, le tout dans un cadre très calme.
+Oui. On y trouve des dunes parmi les plus hautes du Maroc, des activités privées et des tentes de luxe avec leur propre salle de bain, le tout dans un cadre très calme.
 
 ### Peut-on avoir un dîner privé dans les dunes ?
 Oui. Nous préparons une table pour deux avec tapis et lanternes. Demandez-le à la réservation, pour que nous puissions apporter tout le nécessaire.

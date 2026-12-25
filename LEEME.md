@@ -23,7 +23,7 @@ Añádelo en inglés y español (`src/data.js` o `src/blog.js`) **y también** e
 
 ## Fotos
 Sube tus fotos a la carpeta `images/` del repositorio de GitHub (botón "Add file > Upload files"), con los nombres de `images/LEEME.txt`. Netlify publica los cambios solo.
-Si una foto no existe, la web muestra una foto libre de Unsplash.
+Si una foto no existe, la web prueba una de Unsplash y, si no carga, pone una foto real del campamento. Lista de las que faltan: `FOTOS-PENDIENTES.md`.
 IMPORTANTE: las jaimas (tent-luxury.jpg, tent-royal.jpg, tent-family.jpg, dinner.jpg) deben ser fotos REALES de tu campamento.
 
 ## Publicar

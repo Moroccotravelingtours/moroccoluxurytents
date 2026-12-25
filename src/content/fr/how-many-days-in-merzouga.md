@@ -138,7 +138,7 @@ Une nuit, avec arrivée l'après-midi et départ après le petit-déjeuner, suff
 Parce qu'elle demande plusieurs heures de jour. Avec une nuit, nous proposons une balade en 4x4 dans les dunes le matin avant votre départ.
 
 ### Merzouga vaut-elle le détour ?
-Oui, elle a les dunes les plus hautes et les plus accessibles du Maroc, et une riche culture locale tout autour.
+Oui, elle a des dunes parmi les plus hautes et les plus accessibles du Maroc, et une riche culture locale tout autour.
 
 ### Peut-on visiter Merzouga sans y dormir ?
 Vous pouvez réserver seulement des activités, mais les plus beaux moments sont le coucher du soleil, la nuit et le lever du soleil. Sans y dormir, vous en manquez au moins deux.

@@ -51,7 +51,7 @@ export default {
       title: "Quad fahren in Merzouga – Erg Chebbi Dünen | Morocco Luxury Tents",
       desc: "Quad fahren in Merzouga: 1 Std., 2 Std. oder Sonnenuntergangstour durch die Dünen des Erg Chebbi, mit privatem Guide, Helm und Minztee.",
       name: "Quad fahren in den Dünen des Erg Chebbi",
-      short: "Fahren Sie starke Quads über die höchsten goldenen Dünen der marokkanischen Sahara.",
+      short: "Fahren Sie starke Quads über einige der höchsten goldenen Dünen der marokkanischen Sahara.",
       duration: "1 Std. · 2 Std. · Sonnenuntergang",
       level: "Alle Niveaus",
       body: [

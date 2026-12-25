@@ -51,7 +51,7 @@ export default {
       title: "Passeio de moto-quatro (quad) em Merzouga | Morocco Luxury Tents",
       desc: "Passeio de quad em Merzouga: 1 h, 2 h ou ao pôr do sol nas dunas de Erg Chebbi, com guia privado, capacete e chá de menta.",
       name: "Moto-quatro (quad) nas dunas de Erg Chebbi",
-      short: "Conduza moto-quatros potentes pelas dunas douradas mais altas do Saara marroquino.",
+      short: "Conduza moto-quatros potentes por algumas das dunas douradas mais altas do Saara marroquino.",
       duration: "1 h · 2 h · ao pôr do sol",
       level: "Todos os níveis",
       body: [

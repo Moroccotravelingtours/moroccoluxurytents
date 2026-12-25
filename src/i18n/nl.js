@@ -51,7 +51,7 @@ export default {
       title: "Quad rijden in Merzouga, duinen van Erg Chebbi | Morocco Luxury Tents",
       desc: "Quad rijden in Merzouga: 1 uur, 2 uur of een tocht bij zonsondergang door de duinen van Erg Chebbi, met privégids, helm en muntthee.",
       name: "Quad rijden in de duinen van Erg Chebbi",
-      short: "Rijd met krachtige quads over de hoogste gouden duinen van de Marokkaanse Sahara.",
+      short: "Rijd met krachtige quads over enkele van de hoogste gouden duinen van de Marokkaanse Sahara.",
       duration: "1 uur · 2 uur · zonsondergang",
       level: "Alle niveaus",
       body: [

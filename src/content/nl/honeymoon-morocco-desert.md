@@ -140,7 +140,7 @@ Droomt een van u van de duinen en haat de ander tenten? Meestal verdwijnt de twi
 ## Huwelijksreis in de woestijn van Marokko: veelgestelde vragen
 
 ### Is Merzouga geschikt voor een huwelijksreis?
-Ja. Het heeft de hoogste duinen van Marokko, privéactiviteiten en luxetenten met eigen badkamer, en dat alles in een heel rustige omgeving.
+Ja. Het heeft enkele van de hoogste duinen van Marokko, privéactiviteiten en luxetenten met eigen badkamer, en dat alles in een heel rustige omgeving.
 
 ### Kunnen we privé dineren in de duinen?
 Ja. We dekken een tafel voor twee met tapijten en lantaarns. Vraag het bij het boeken, dan kunnen we alles meenemen wat nodig is.

@@ -3,7 +3,7 @@ slug: quady-w-maroku-agafay-czy-merzouga
 title: Quady w Maroku i buggy: Agafay czy Merzouga – co wybrać?
 metaTitle: Quady w Maroku i buggy: Agafay czy Merzouga? Porównanie
 desc: Quady w Maroku i buggy: Agafay czy Merzouga? Porównujemy teren, trudność, bezpieczeństwo, prawo jazdy, potrzebny czas i czynniki wpływające na cenę.
-intro: Quady w Maroku i buggy – Agafay czy Merzouga? To prawdziwy dylemat: kamieniste wzgórza czterdzieści minut od Marrakeszu albo najwyższe wydmy w kraju po długiej podróży. Maszyny są podobne, wrażenia zupełnie inne. Oto porównanie.
+intro: Quady w Maroku i buggy – Agafay czy Merzouga? To prawdziwy dylemat: kamieniste wzgórza czterdzieści minut od Marrakeszu albo jedne z najwyższych wydm w kraju po długiej podróży. Maszyny są podobne, wrażenia zupełnie inne. Oto porównanie.
 ---
 ## Agafay czy Merzouga: krótka odpowiedź
 

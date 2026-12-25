@@ -138,7 +138,7 @@ Uma noite, chegando à tarde e partindo depois do pequeno-almoço, chega para o 
 Porque precisa de várias horas de luz. Com uma noite oferecemos um passeio de 4x4 pelas dunas de manhã, antes de partir.
 
 ### Merzouga vale a pena?
-Sim, tem as dunas mais altas e acessíveis de Marrocos e uma cultura local muito rica à volta.
+Sim, tem algumas das dunas mais altas e acessíveis de Marrocos e uma cultura local muito rica à volta.
 
 ### Posso visitar Merzouga sem lá dormir?
 Pode reservar só atividades, mas os melhores momentos são o pôr do sol, a noite e o nascer do sol. Sem dormir lá, perde pelo menos dois deles.

@@ -140,7 +140,7 @@ Uno dei due sogna le dune e l'altro odia le tende? Di solito il dubbio sparisce 
 ## Viaggio di nozze nel deserto del Marocco: domande frequenti
 
 ### Merzouga è adatta a un viaggio di nozze?
-Sì. Ha le dune più alte del Marocco, attività private e tende di lusso con bagno proprio, il tutto in un luogo molto tranquillo.
+Sì. Ha alcune delle dune più alte del Marocco, attività private e tende di lusso con bagno proprio, il tutto in un luogo molto tranquillo.
 
 ### Possiamo fare una cena privata tra le dune?
 Sì. Prepariamo un tavolo per due con tappeti e lanterne. Chiedilo alla prenotazione, così possiamo portare tutto il necessario.

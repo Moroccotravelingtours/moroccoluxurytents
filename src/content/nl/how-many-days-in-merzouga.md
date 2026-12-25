@@ -138,7 +138,7 @@ Eén nacht, met aankomst in de middag en vertrek na het ontbijt, is genoeg voor 
 Omdat ze meerdere uren daglicht vraagt. Met één nacht bieden we 's ochtends voor uw vertrek een 4x4-rit door de duinen.
 
 ### Is Merzouga de moeite waard?
-Ja, het heeft de hoogste en best bereikbare duinen van Marokko, met een rijke lokale cultuur eromheen.
+Ja, het heeft enkele van de hoogste en best bereikbare duinen van Marokko, met een rijke lokale cultuur eromheen.
 
 ### Kan ik Merzouga bezoeken zonder te overnachten?
 U kunt activiteiten los boeken, maar de mooiste momenten zijn de zonsondergang, de nacht en de zonsopgang. Zonder overnachting mist u er minstens twee.

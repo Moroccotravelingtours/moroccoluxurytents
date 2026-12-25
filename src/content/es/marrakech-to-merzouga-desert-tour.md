@@ -3,7 +3,7 @@ slug: tour-desierto-marrakech-merzouga
 title: Tour al desierto desde Marrakech a Merzouga: 3 o 4 días en el Sáhara
 metaTitle: Tour al desierto desde Marrakech a Merzouga: 3 o 4 días
 desc: Tour al desierto desde Marrakech a Merzouga día a día: rutas de 3 y 4 días, horas de coche, mejores paradas, dónde dormir y qué versión te conviene más.
-intro: Un tour al desierto desde Marrakech a Merzouga cruza el Alto Atlas, las kasbahs de Ouarzazate y las grandes gargantas del sur antes de terminar en las dunas más altas de Marruecos. Te contamos cómo son las versiones de 3 y 4 días, con horas de coche reales y consejos sinceros.
+intro: Un tour al desierto desde Marrakech a Merzouga cruza el Alto Atlas, las kasbahs de Ouarzazate y las grandes gargantas del sur antes de terminar en algunas de las dunas más altas de Marruecos. Te contamos cómo son las versiones de 3 y 4 días, con horas de coche reales y consejos sinceros.
 ---
 ## ¿A qué distancia está Merzouga de Marrakech?
 

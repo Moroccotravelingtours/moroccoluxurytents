@@ -3,7 +3,7 @@ slug: woestijntour-marrakech-merzouga
 title: Woestijntour van Marrakech naar Merzouga: 3 of 4 dagen Sahara
 metaTitle: Woestijntour Marrakech naar Merzouga in 3 of 4 dagen
 desc: Woestijntour van Marrakech naar Merzouga, dag voor dag uitgelegd: routes van 3 en 4 dagen, rijtijden, mooiste stops, waar u slaapt en welke u kiest.
-intro: Een woestijntour van Marrakech naar Merzouga gaat over de Hoge Atlas, langs de kasbahs van Ouarzazate en de grote kloven van het zuiden, en eindigt in de hoogste duinen van Marokko. Zo werken de versies van 3 en 4 dagen, met echte rijtijden en eerlijk advies.
+intro: Een woestijntour van Marrakech naar Merzouga gaat over de Hoge Atlas, langs de kasbahs van Ouarzazate en de grote kloven van het zuiden, en eindigt in enkele van de hoogste duinen van Marokko. Zo werken de versies van 3 en 4 dagen, met echte rijtijden en eerlijk advies.
 ---
 ## Hoe ver is Merzouga van Marrakech?
 

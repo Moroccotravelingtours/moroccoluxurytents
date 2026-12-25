@@ -140,7 +140,7 @@ Einer von Ihnen träumt von den Dünen, der andere hasst Zelte? Meist verfliegt 
 ## Flitterwochen in der Wüste Marokkos: häufige Fragen
 
 ### Eignet sich Merzouga für die Flitterwochen?
-Ja. Hier stehen die höchsten Dünen Marokkos, dazu kommen private Aktivitäten und Luxuszelte mit eigenem Bad, alles in sehr ruhiger Umgebung.
+Ja. Hier stehen einige der höchsten Dünen Marokkos, dazu kommen private Aktivitäten und Luxuszelte mit eigenem Bad, alles in sehr ruhiger Umgebung.
 
 ### Können wir privat in den Dünen zu Abend essen?
 Ja. Wir decken einen Tisch für zwei mit Teppichen und Laternen. Fragen Sie bei der Buchung, damit wir alles Nötige mitbringen können.

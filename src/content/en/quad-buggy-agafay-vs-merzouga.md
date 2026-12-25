@@ -3,7 +3,7 @@ slug: quad-buggy-agafay-vs-merzouga
 title: Quad and Buggy in Agafay vs Merzouga: Which One to Choose?
 metaTitle: Quad and Buggy in Agafay vs Merzouga: Which to Choose?
 desc: Quad and buggy in Agafay vs Merzouga: terrain, difficulty, safety, licence, time needed and price factors compared, to choose the right desert ride.
-intro: Quad and buggy in Agafay vs Merzouga is a real dilemma: stone hills forty minutes from Marrakech, or the highest dunes in Morocco after a long journey. The machines look alike, but the experience does not. Here is the comparison.
+intro: Quad and buggy in Agafay vs Merzouga is a real dilemma: stone hills forty minutes from Marrakech, or some of the highest dunes in Morocco after a long journey. The machines look alike, but the experience does not. Here is the comparison.
 ---
 ## Agafay or Merzouga: the short answer
 
